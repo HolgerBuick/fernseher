@@ -62,3 +62,10 @@ body.drin header{display:none}body.drin main{padding-top:8px}
 #auto{display:flex;gap:8px;align-items:center;font-size:13px}#auto input{width:20px;height:20px;flex:none;accent-color:var(--akzent)}
 #filme{list-style:none;margin:8px 0;padding:0}#filme li{display:flex;gap:6px;margin-bottom:6px}#filme .film{flex:1;min-width:0;text-align:left}#filme small{display:block;color:var(--leise);font-size:12px}#belegt{color:var(--leise);font-size:13px;margin:6px 0}
 @media(max-height:420px){#behalten{margin-top:2px}#behalten span{display:none}}
+/* Hell oder dunkel (aussehen.js): Das Gerät mit seinem Rahmen und das Bild bleiben, hell wird alles drumherum. */
+html[data-theme=light]{color-scheme:light;--grund:#eef1f8;--flaeche:#fff;--rand:#c6cfe2;--text:#1b2234;--leise:#545f78;--akzent:#9a5a00}
+html[data-theme=light] body{background:radial-gradient(90% 60% at 30% 0,#fff,transparent 70%),var(--grund)}
+html[data-theme=light] .blatt{background:#fffc}
+html[data-theme=light] :is(#reiter button[aria-pressed=true],#liste button[aria-current=true],#themen button[aria-current=true]){background:#fdefd3}
+html[data-theme=light] :is(#gehaeuse,#bild){--leise:#9aa0b8;--akzent:#ffb347;color:#eceef5}
+html[data-theme=light] [data-rahmen=weiss] #marke{color:#3a3f4d}

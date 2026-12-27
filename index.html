@@ -5,7 +5,8 @@
 <title>Fernseher</title>
 <meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte und Medizin von YouTube, Wikimedia Commons und dem Internet Archive.">
 <meta name="theme-color" content="#0c0d12">
-<link rel="stylesheet" href="style.css?v=5"><link rel="manifest" href="manifest.webmanifest">
+<script src="aussehen.js?v=6"></script>
+<link rel="stylesheet" href="style.css?v=6"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body data-rahmen="heute" data-reiter="programm">
 <header><h1>Fernseher</h1>
@@ -13,6 +14,7 @@
 <dialog id="menue" aria-label="Menü">
  <div class="kopf"><h2>Fernseher</h2><button type="button" id="menuZu" aria-label="Schließen">✕</button></div>
  <div id="app" hidden><h3>Als App aufs Gerät</h3><p id="appwort"></p><button id="einrichten" hidden>⤓ App laden</button></div>
+ <h3>Hell oder dunkel</h3><div class="wahlen" role="group" aria-label="Hell oder dunkel"><button type="button" data-aussehen="dunkel">Dunkel</button><button type="button" data-aussehen="hell">Hell</button><button type="button" data-aussehen="auto">Wie Handy</button></div>
  <p>Programm und Infos gehen auch ohne Internet, gespeicherte Filme auch (unter „Videos“). YouTube braucht eine Verbindung.</p>
  <p><a href="hinweise.html">Impressum · Datenschutz · Rechte</a></p>
 </dialog>
@@ -37,6 +39,7 @@
   <ul id="filme"></ul><p id="belegt"></p><button type="button" id="leeren" hidden>Alle löschen</button>
 </section>
 <section id="design" class="blatt">
+ <h3>Hell oder dunkel (alle Apps)</h3><div class="wahlen" role="group" aria-label="Hell oder dunkel"><button type="button" data-aussehen="dunkel">Dunkel</button><button type="button" data-aussehen="hell">Hell</button><button type="button" data-aussehen="auto">Wie Handy</button></div>
  <h3>Rahmen</h3><div id="d-rahmen" class="wahlen"></div>
  <h3>Schrift auf dem Rahmen</h3><div id="d-schild" class="wahlen"></div>
  <input id="d-text" type="text" maxlength="30" placeholder="Eigener Text, z. B. Opas Fernseher" aria-label="Eigener Text auf dem Rahmen">
@@ -45,5 +48,5 @@
 </section>
 <section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><input id="frage" type="search" placeholder="Suchen …" aria-label="Im Programm suchen"></div><div id="themen" role="group" aria-label="Thema" hidden></div><ol id="liste"></ol></section>
 </main>
-<script src="speicher.js?v=5"></script><script src="app.js?v=5"></script>
+<script src="speicher.js?v=6"></script><script src="app.js?v=6"></script>
 </body></html>
