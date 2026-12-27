@@ -11,7 +11,7 @@
 
 ## Gehört zum Baukasten
 Auch **Neues** zählt: Neue Ereignisse mit Video in ChronoGlobe und neue Begriffe in der Lern-App kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
-Der Knopf 🧱 oben rechts (Klasse `bk-knopf`) sieht in allen Apps gleich aus und verhält sich gleich: dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
+Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren“, hell/dunkel): Sie sehen gleich aus und verhalten sich gleich, so auch der Lego-Knopf oben rechts (Klasse `bk-knopf`): dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
 
 `HolgerBuick/baukasten` verbindet Radio, ChronoGlobe, Lern-App, HumanMed und den Fernseher; Module sprechen nur mit ihm, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
 Von hier nutzt er die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.

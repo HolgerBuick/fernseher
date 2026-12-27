@@ -192,13 +192,12 @@ let angebot = null;
 const eingerichtet = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 function appStand(fertig = eingerichtet()) {
   $('app').hidden = DRIN || fertig;
-  $('einrichten').hidden = !angebot;
-  $('appwort').textContent = angebot ? 'Mit eigenem Symbol auf dem Startbildschirm. Videos brauchen weiter Internet.'
-    : /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.'
-      : 'Im Menü des Browsers (⋮) „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.';
+  $('appwort').textContent = 'Mit eigenem Symbol auf dem Startbildschirm. Videos brauchen weiter Internet.';
 }
+const wegZurApp = () => /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.'
+  : 'Im Menü des Browsers (⋮) „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.';
 async function richteEin() {
-  if (!angebot) return;
+  if (!angebot) { $('appwort').textContent = wegZurApp(); return; }
   const a = angebot; angebot = null;
   await a.prompt(); appStand((await a.userChoice).outcome === 'accepted');
 }
