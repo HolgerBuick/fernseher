@@ -7,7 +7,45 @@ document.body.classList.toggle('drin', DRIN);
 $('kasten').hidden = DRIN;
 
 const YT = 'https://www.youtube-nocookie.com';
-let SENDUNGEN = [], nach = new Map(), jetzt = null, nummer = 0, suchlauf = 0;
+let SENDUNGEN = [], nach = new Map(), jetzt = null, nummer = 0, suchlauf = 0, laeuft = null;
+
+// ---- Design: Rahmen und Schild, je Gerät gemerkt
+const DESIGN = {
+  rahmen: [['auto', 'Passend zum Jahr'], ['gemaelde', 'Gold'], ['roehre', 'Holz'], ['farbe', 'Siebziger'], ['stummfilm', 'Kino-Vorhang'], ['heute', 'Schwarz'], ['weiss', 'Weiß'], ['ohne', 'Ohne Rahmen']],
+  schild: [['quelle', 'Quelle (z. B. YouTube)'], ['titel', 'Titel'], ['eigen', 'Eigener Text'], ['aus', 'Nichts']],
+  schrift: [['modern', 'Modern', 'system-ui,sans-serif'], ['klassisch', 'Klassisch', 'Georgia,"Times New Roman",serif'], ['hand', 'Schreibschrift', '"Dancing Script","Segoe Script",cursive'], ['maschine', 'Schreibmaschine', 'ui-monospace,"Courier New",monospace']],
+  knoepfe: [['an', 'Zeigen'], ['aus', 'Ausblenden']],
+};
+const design = { rahmen: 'auto', schild: 'quelle', schrift: 'modern', knoepfe: 'an', text: '' };
+try { Object.assign(design, JSON.parse(localStorage.getItem('fernseher:design'))); } catch { /* dann der Anfang */ }
+
+function schild() {
+  const t = design.schild === 'eigen' ? design.text : design.schild === 'titel' ? jetzt?.name : laeuft && QUELLE[laeuft.q];
+  $('marke').textContent = t || 'Fernseher';
+}
+function schmuecke() {
+  const b = document.body;
+  b.dataset.rahmen = design.rahmen === 'auto' ? zeitstil(jetzt?.jahr) : design.rahmen;
+  b.dataset.schild = design.schild; b.dataset.knoepfe = design.knoepfe;
+  b.style.setProperty('--schrift', (DESIGN.schrift.find(s => s[0] === design.schrift) || DESIGN.schrift[0])[2]);
+  $('d-text').hidden = design.schild !== 'eigen';
+  for (const [was, l] of Object.entries(DESIGN)) [...$('d-' + was).children].forEach((k, i) => k.setAttribute('aria-pressed', design[was] === l[i][0]));
+  schild();
+}
+function merke() { try { localStorage.setItem('fernseher:design', JSON.stringify(design)); } catch { /* gilt bis zum Schließen */ } schmuecke(); }
+function baueDesign() {
+  for (const [was, l] of Object.entries(DESIGN)) $('d-' + was).replaceChildren(...l.map(([wert, name]) => el('button', { textContent: name, onclick: () => { design[was] = wert; merke(); } })));
+  $('d-text').value = design.text;
+  $('d-text').oninput = () => { design.text = $('d-text').value; merke(); };
+  schmuecke();
+}
+
+// ---- Bereiche unter dem Gerät
+function reiter(name) {
+  document.body.dataset.reiter = name;
+  for (const k of $('reiter').children) k.setAttribute('aria-pressed', k.dataset.reiter === name);
+  if (name === 'programm') markiere();
+}
 
 /** Selbst gemerkte Videos, je Ding, nur auf diesem Gerät. */
 const gemerkt = (() => { try { return JSON.parse(localStorage.getItem('fernseher:eigen')) || {}; } catch { return {}; } })();
@@ -44,7 +82,7 @@ function el(tag, eigenschaften = {}, ...kinder) {
 function spiele(v, los) {
   let e;
   if (!v) {
-    e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Darunter kannst du eines suchen.' : 'Wähl etwas aus dem Programm.'));
+    e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Mehr“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
   } else if (v.q === 'datei' || v.q === 'commons') {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, src: v.url, poster: v.vorschau || '' });
     if (!v.vorschau) e.removeAttribute('poster');
@@ -58,7 +96,7 @@ function spiele(v, los) {
     if (v.q === 'youtube') e.onload = () => e.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', YT);
   }
   $('bild').replaceChildren(e);
-  $('marke').textContent = v ? QUELLE[v.q] : 'Fernseher';
+  laeuft = v; schild();
   const q = $('quelle');
   q.replaceChildren();
   if (v) q.append([v.titel, v.von, v.lizenz].filter(Boolean).join(' · ') + ' · ', el('a', { href: seite(v), target: '_blank', rel: 'noopener' }, `Bei ${QUELLE[v.q]} ansehen`));
@@ -77,8 +115,7 @@ function kanaele() {
 /** Eine Sendung einschalten. melden: von Hand gewählt, die Seite drumherum soll es erfahren. */
 function zeige(s, { los = false, melden = false } = {}) {
   jetzt = s; nummer = 0; suchlauf++;
-  document.body.dataset.zeit = zeitstil(s.jahr);
-  $('info').hidden = false;
+  $('angaben').hidden = false; $('nichts').hidden = true; $('ytsuche').hidden = false;
   $('jahr').textContent = jahrText(s.jahr);
   $('titel').textContent = s.name;
   $('chips').textContent = [s.thema, gruppenname(s.gruppe)].filter(Boolean).join(' · ');
@@ -87,7 +124,7 @@ function zeige(s, { los = false, melden = false } = {}) {
   $('ytsuche').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + (s.jahr == null ? ' erklärt' : ' Doku'));
   $('link').value = '';
   const l = videos(s);
-  spiele(l[0], los); kanaele(); markiere();
+  spiele(l[0], los); schmuecke(); kanaele(); markiere();
   // Was nicht im Programm steht, behält seinen Namen in der Adresse, damit Neuladen und Teilen gehen
   const raute = '#' + s.id + (s.gruppe ? '' : '?name=' + encodeURIComponent(s.name));
   if (location.hash.split('?')[0] !== raute.split('?')[0]) history.replaceState(null, '', raute);
@@ -105,7 +142,7 @@ function liste() {
   sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 300);
   $('liste').replaceChildren(...sichtbar.map(s => {
     const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).length ? el('em', {}, '▶') : null);
-    b.onclick = () => { zeige(s, { los: true, melden: true }); if (innerWidth <= 800) scrollTo({ top: 0, behavior: 'smooth' }); };
+    b.onclick = () => { zeige(s, { los: true, melden: true }); };
     return el('li', {}, b);
   }));
   markiere();
@@ -114,7 +151,7 @@ function markiere() {
   [...$('liste').children].forEach((li, i) => {
     li.firstChild.setAttribute('aria-current', sichtbar[i] === jetzt);
     // die laufende Sendung steht sichtbar im Programm; gerollt wird nur die Liste, nie die Seite
-    if (sichtbar[i] === jetzt) { const l = $('liste'), oben = li.offsetTop - l.offsetTop; if (oben < l.scrollTop || oben + li.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = oben - 40; }
+    if (sichtbar[i] === jetzt) { const l = $('liste'), oben = li.offsetTop; if (oben < l.scrollTop || oben + li.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = oben - 40; }
   });
 }
 /** Vor oder zurück im Programm der Gruppe. nurVideos: beim Nacheinander-Abspielen zählt nur, was auch läuft. */
@@ -172,7 +209,7 @@ async function suche() {
   $('suchen').hidden = !fehler;
   $('funde').replaceChildren(...funde.map(v => {
     const b = el('button', {}, v.vorschau ? el('img', { src: v.vorschau, alt: '', loading: 'lazy' }) : null, el('span', {}, el('small', {}, QUELLE[v.q]), v.titel));
-    b.onclick = () => { spiele(v, true); scrollTo({ top: 0, behavior: 'smooth' }); };
+    b.onclick = () => spiele(v, true);
     return b;
   }));
 }
@@ -193,7 +230,7 @@ $('eigen').onsubmit = e => {
   if (!v || !jetzt) { $('stand').textContent = 'Diese Adresse kann ich nicht abspielen. Es gehen YouTube, Vimeo, Internet Archive und Videodateien (mp4, webm).'; return; }
   (gemerkt[schluessel(jetzt)] ||= []).unshift(v);
   try { localStorage.setItem('fernseher:eigen', JSON.stringify(gemerkt)); } catch { /* ohne Speicher gilt es bis zum Schließen */ }
-  nummer = 0; spiele(v, true); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
+  nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
 };
 $('gruppe').onchange = () => { $('frage').value = ''; liste(); };
 $('frage').oninput = liste;
@@ -207,17 +244,19 @@ function ausLink() {
   if (!s && name) s = { id, name, gruppe: '', videos: [] };
   if (!s) return;
   if (s.gruppe) { $('gruppe').value = s.gruppe; $('frage').value = ''; liste(); }
-  if (s !== jetzt) zeige(s);
+  if (s !== jetzt) { zeige(s); if (document.body.dataset.reiter === 'programm') reiter('info'); }
 }
 
 async function start() {
-  spiele(null);
+  for (const k of $('reiter').children) k.onclick = () => reiter(k.dataset.reiter);
+  baueDesign(); reiter('programm'); spiele(null);
   try {
     const p = await holen('programm.json');
     gruppen = p.gruppen; SENDUNGEN = p.sendungen; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
   } catch { $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
   $('gruppe').replaceChildren(...gruppen.map(g => el('option', { value: g.id, textContent: g.name })));
   liste(); ausLink();
+  addEventListener('resize', markiere);
   addEventListener('hashchange', ausLink);
   anSeite('bereit');
 }

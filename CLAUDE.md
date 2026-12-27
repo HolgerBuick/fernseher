@@ -5,6 +5,7 @@
 - Programm: `programm.json` ist erzeugt, nie von Hand ändern. Quellen: ChronoGlobe (Geschichte), Lern-App (Medizin), `videos.json` (von Hand). Neu bauen: `python3 tools/baue_programm.py` (mit `--hier` aus den Ordnern daneben).
 - Vor dem Push: `node tests/smoke.js`.
 - Bei Änderungen an App-Dateien oder am Programm die Version erhöhen (`?v=` in `index.html`, `SHELL` und Liste in `sw.js`).
+- Am Handy passt alles auf einen Bildschirm: Das Gerät steht oben, nur der Bereich darunter rollt. Design (Rahmen, Schild, Schrift) wählt man in der App (`DESIGN` in `app.js`).
 - Allgemein bleiben: Die App kennt Dinge nur als `paket/kennung` und Namen. Nichts fest auf Geschichte oder Medizin einbauen.
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
 

@@ -5,25 +5,36 @@
 <title>Fernseher</title>
 <meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte und Medizin von YouTube, Wikimedia Commons und dem Internet Archive.">
 <meta name="theme-color" content="#0c0d12">
-<link rel="stylesheet" href="style.css?v=1"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css?v=2"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
-<body data-zeit="heute">
+<body data-rahmen="heute" data-reiter="programm">
 <header><h1>Fernseher</h1>
 <a class="bk-knopf" id="kasten" target="_blank" rel="noopener" aria-label="Im Baukasten öffnen" title="Im Baukasten öffnen" href="https://holgerbuick.github.io/baukasten/?apps=fernseher">🧱</a></header>
 <main>
 <section id="geraet">
- <div id="gehaeuse"><div id="bild"></div><div id="leiste"><span id="marke"></span><i></i><i></i></div></div>
+ <div id="gehaeuse"><div id="bild"></div><div id="leiste"><i></i><span id="marke"></span><i></i></div></div>
  <div id="tasten"><button id="davor" aria-label="Voriges Programm" title="Voriges Programm">‹</button><button id="weiter" aria-label="Nächstes Programm" title="Nächstes Programm">›</button><button id="folge" aria-pressed="false">▶▶ Nacheinander</button><button id="voll" aria-label="Vollbild" title="Vollbild">⛶</button><button id="teilen">Teilen</button></div>
 </section>
-<section id="info" hidden>
- <p id="jahr"></p><h2 id="titel"></h2><p id="chips"></p><p id="text"></p>
- <div id="kanaele"></div><p id="quelle"></p>
- <div id="suche"><h3>Mehr Videos zu diesem Thema</h3><button id="suchen">Wikimedia Commons und Internet Archive durchsuchen</button><p id="stand" role="status"></p><div id="funde" class="karten"></div>
-  <p><a id="ytsuche" target="_blank" rel="noopener">Auf YouTube suchen</a></p>
+<nav id="reiter" aria-label="Bereiche"><button data-reiter="programm">Programm</button><button data-reiter="info">Info</button><button data-reiter="mehr">Mehr</button><button data-reiter="design">Design</button></nav>
+<section id="info" class="blatt">
+ <p id="nichts">Wähl etwas aus dem Programm.</p>
+ <div id="angaben" hidden><p id="jahr"></p><h2 id="titel"></h2><p id="chips"></p><p id="text"></p>
+  <div id="kanaele"></div><p id="quelle"></p></div>
+ <footer><a href="hinweise.html">Impressum · Datenschutz · Rechte</a></footer>
+</section>
+<section id="mehr" class="blatt">
+ <div id="suche"><button id="suchen" hidden>Wikimedia Commons und Internet Archive durchsuchen</button><p id="stand" role="status">Erst etwas aus dem Programm wählen.</p><div id="funde" class="karten"></div>
+  <p><a id="ytsuche" target="_blank" rel="noopener" hidden>Auf YouTube suchen</a></p>
   <form id="eigen"><input id="link" type="url" placeholder="Video-Adresse einfügen" aria-label="Video-Adresse einfügen"><button>Merken</button></form></div>
 </section>
-<section id="programm"><h3>Programm</h3><div id="wahl"><select id="gruppe" aria-label="Thema"></select><input id="frage" type="search" placeholder="Suchen …" aria-label="Im Programm suchen"></div><ol id="liste"></ol></section>
+<section id="design" class="blatt">
+ <h3>Rahmen</h3><div id="d-rahmen" class="wahlen"></div>
+ <h3>Schrift auf dem Rahmen</h3><div id="d-schild" class="wahlen"></div>
+ <input id="d-text" type="text" maxlength="30" placeholder="Eigener Text, z. B. Opas Fernseher" aria-label="Eigener Text auf dem Rahmen">
+ <h3>Schriftart</h3><div id="d-schrift" class="wahlen"></div>
+ <h3>Knöpfe am Rahmen</h3><div id="d-knoepfe" class="wahlen"></div>
+</section>
+<section id="programm" class="blatt"><div id="wahl"><select id="gruppe" aria-label="Thema"></select><input id="frage" type="search" placeholder="Suchen …" aria-label="Im Programm suchen"></div><ol id="liste"></ol></section>
 </main>
-<footer><a href="hinweise.html">Impressum · Datenschutz · Rechte</a></footer>
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body></html>

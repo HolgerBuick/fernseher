@@ -23,21 +23,28 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.locator('#liste button:has(em)').first().click();
     assert((await p.locator('#bild iframe').getAttribute('src')).startsWith('https://www.youtube-nocookie.com/embed/'), 'YouTube im Gerät');
     assert(await p.locator('#titel').textContent(), 'Titel');
-    const breit = await p.evaluate(() => document.documentElement.scrollWidth); assert(breit <= breite, `nichts läuft seitlich heraus (${breit} > ${breite})`);
+    const [breit, hoch] = await p.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]); assert(breit <= breite && hoch <= hoehe, `alles auf einem Bildschirm (${breit}x${hoch} in ${breite}x${hoehe})`);
+    for (const s of ['#gehaeuse', '#tasten', '#reiter']) { const k = await p.locator(s).boundingBox(); assert(k.y + k.height <= hoehe && k.x + k.width <= breite + 1, `${s} ganz sichtbar`); }
     // Medizin ohne Video: die freien Quellen werden gefragt
     await p.selectOption('#gruppe', 'digestive-system'); await p.locator('#liste button').first().click();
-    await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
+    await p.click('#reiter [data-reiter=mehr]'); await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
     await p.locator('#funde button').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
     // Unbekanntes Ding aus dem Baukasten: Name genügt
     await p.goto(ort + '#molekuele/atp?name=ATP'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'ATP'); assert(p.url().includes('name=ATP'));
+    // Design: Rahmen und eigener Text, bleibt nach dem Neuladen
+    await p.click('#reiter [data-reiter=design]'); await p.click('#d-rahmen button:text("Holz")'); await p.click('#d-schild button:text("Eigener Text")'); await p.fill('#d-text', 'Opas Fernseher'); await p.click('#d-schrift button:text("Schreibschrift")');
+    await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' }); assert.strictEqual(await p.getAttribute('body', 'data-rahmen'), 'roehre'); assert.strictEqual(await p.textContent('#marke'), 'Opas Fernseher');
     // Eigenes Video merken
+    await p.click('#reiter [data-reiter=mehr]');
     await p.fill('#link', 'https://youtu.be/dQw4w9WgXcQ'); await p.click('#eigen button');
     assert((await p.locator('#bild iframe').getAttribute('src')).includes('dQw4w9WgXcQ'), 'Gemerktes läuft');
     await p.goto(ort + '#cardiovascular-system/heart'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'Herz');
     assert((await p.locator('#bild iframe').getAttribute('src')).includes('archive.org/embed/HeartThe1950'));
-    if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.waitForTimeout(400); await p.evaluate(() => scrollTo(0, 0)); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` }); }
+    await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' });
+    if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.reload(); await p.waitForTimeout(600); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` });
+      await p.click('#reiter [data-reiter=design]'); await p.screenshot({ path: `${process.argv[2]}/design-${breite}.png` }); }
     await p.close();
   }
   await browser.close(); server.close();
