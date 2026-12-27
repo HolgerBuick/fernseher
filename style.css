@@ -57,3 +57,8 @@ body.drin header{display:none}body.drin main{padding-top:8px}
 /* Halber Bildschirm im Baukasten: Gerät und Knöpfe ganz sichtbar, der Rest darunter zum Rollen */
 @media(max-height:420px) and (max-width:599px){body.drin main{padding-top:4px}body.drin #gehaeuse{width:min(100%,calc((100dvh - 60px)*16/9));min-width:0;padding:4px}body.drin #leiste{display:none}body.drin #tasten{margin-top:6px}}
 #gehaeuse:fullscreen{width:100%;border-radius:0;padding:0;background:#000;display:flex;flex-direction:column;justify-content:center}#gehaeuse:fullscreen #leiste{display:none}#gehaeuse:fullscreen #bild{aspect-ratio:auto;flex:1;border-radius:0;box-shadow:none}
+/* Filme auf dem Gerät */
+#behalten{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px;color:var(--leise)}#behalten button{padding:4px 12px;font-size:13px}
+#auto{display:flex;gap:8px;align-items:center;font-size:13px}#auto input{width:20px;height:20px;flex:none;accent-color:var(--akzent)}
+#filme{list-style:none;margin:8px 0;padding:0}#filme li{display:flex;gap:6px;margin-bottom:6px}#filme .film{flex:1;min-width:0;text-align:left}#filme small{display:block;color:var(--leise);font-size:12px}#belegt{color:var(--leise);font-size:13px;margin:6px 0}
+@media(max-height:420px){#behalten{margin-top:2px}#behalten span{display:none}}

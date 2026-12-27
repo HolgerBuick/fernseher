@@ -1,5 +1,5 @@
-// Netz zuerst, damit neue Stände sofort ankommen; ohne Netz aus dem Speicher. Videos brauchen immer Internet.
-const SHELL = 'fernseher-4', DATEIEN = ['./', 'style.css?v=4', 'app.js?v=4', 'programm.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+// Netz zuerst, damit neue Stände sofort ankommen; ohne Netz aus dem Speicher. Gespeicherte Filme verwaltet speicher.js.
+const SHELL = 'fernseher-5', DATEIEN = ['./', 'style.css?v=5', 'app.js?v=5', 'speicher.js?v=5', 'programm.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(SHELL).then(c => c.addAll(DATEIEN))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('fernseher-') && k !== SHELL).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

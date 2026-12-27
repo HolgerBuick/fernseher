@@ -1,7 +1,7 @@
 # Fernseher
 
 - Entwickelt und veröffentlicht wird nur auf `main` (GitHub Pages). Keine weiteren Zweige.
-- Code: `app.js`, `style.css`, `index.html`. Ohne Bibliotheken.
+- Code: `app.js`, `speicher.js` (Filme auf dem Gerät, Speicher `fernsehfilme`: nie mit `fernseher-` benennen, sonst räumt `sw.js` ihn weg), `style.css`, `index.html`. Ohne Bibliotheken.
 - Programm: `programm.json` ist erzeugt, nie von Hand ändern. Quellen: ChronoGlobe (Geschichte), Lern-App (Medizin), `videos.json` (von Hand). Neu bauen: `python3 tools/baue_programm.py` (mit `--hier` aus den Ordnern daneben).
 - Vor dem Push: `node tests/smoke.js`.
 - Bei Änderungen an App-Dateien oder am Programm die Version erhöhen (`?v=` in `index.html`, `SHELL` und Liste in `sw.js`).

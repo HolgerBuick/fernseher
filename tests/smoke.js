@@ -15,6 +15,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     const p = await browser.newPage({ viewport: { width: breite, height: hoehe }, serviceWorkers: 'block' });
     p.on('pageerror', e => fehler.push(e.message)); p.on('console', m => m.type() === 'error' && /Content Security|Uncaught/.test(m.text()) && fehler.push(m.text()));
     await p.route(/^https:/, r => { const u = r.request().url();
+      if (u.endsWith('probe.webm')) return r.fulfill({ body: Buffer.alloc(5000), contentType: 'video/webm', headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('commons.wikimedia.org/w/api')) return r.fulfill({ json: COMMONS, headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
@@ -33,6 +34,12 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.locator('#funde button').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
+    // Freier Film: beim Ansehen behalten, ohne Netz abspielen, löschen
+    await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('playing')));
+    await p.waitForSelector('#filme li'); assert((await p.textContent('#behalten')).includes('Auf dem Gerät'), 'behalten');
+    await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('ended'))); assert((await p.textContent('#behalten')).includes('Behalten'), 'Frage nach dem Film');
+    await p.context().setOffline(true); await p.locator('#filme .film').click(); await p.waitForFunction(() => document.querySelector('#bild video')?.src.startsWith('blob:')); await p.context().setOffline(false);
+    await p.locator('#filme li button:text("Löschen")').click(); await p.waitForSelector('#filme li', { state: 'detached' });
     // Unbekanntes Ding aus dem Baukasten: Name genügt
     await p.goto(ort + '#molekuele/atp?name=ATP'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'ATP'); assert(p.url().includes('name=ATP'));
     // Design: Rahmen und eigener Text, bleibt nach dem Neuladen

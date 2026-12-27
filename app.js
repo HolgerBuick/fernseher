@@ -50,7 +50,11 @@ function reiter(name) {
 /** Selbst gemerkte Videos, je Ding, nur auf diesem Gerät. */
 const gemerkt = (() => { try { return JSON.parse(localStorage.getItem('fernseher:eigen')) || {}; } catch { return {}; } })();
 const schluessel = s => s.id || s.name;
-const videos = s => (gemerkt[schluessel(s)] || []).concat(s.videos);
+function videos(s) {
+  const l = (gemerkt[schluessel(s)] || []).concat(s.videos), schon = new Set(l.map(Filme.kennung));
+  // Gespeichertes aus der Suche bleibt bei seinem Ding, auch ohne Netz
+  return l.concat(Filme.alle().filter(f => f.ding && f.ding === s.id && !schon.has(f.kennung)).map(f => f.video));
+}
 
 /** Aus einer eingefügten Adresse ein Video machen: YouTube, Vimeo, Internet Archive oder eine Videodatei. */
 function ausAdresse(text) {
@@ -81,14 +85,21 @@ function el(tag, eigenschaften = {}, ...kinder) {
 /** Das Video ins Gerät legen. `los`: gleich starten. */
 function spiele(v, los) {
   let e;
-  if (v && !navigator.onLine) {
-    e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Videos brauchen Internet. Alles zum Nachlesen steht unter „Info“.'));
+  const eigen = Filme.da(v);
+  if (v && !navigator.onLine && !eigen) {
+    e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Dieses Video braucht Internet. Alles zum Nachlesen steht unter „Info“.'));
   } else if (!v) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Mehr“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
-  } else if (v.q === 'datei' || v.q === 'commons') {
-    e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, src: v.url, poster: v.vorschau || '' });
-    if (!v.vorschau) e.removeAttribute('poster');
-    e.onended = zuEnde;
+  } else if (eigen || v.q === 'datei' || v.q === 'commons') {
+    e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, poster: v.vorschau || '' });
+    if (!v.vorschau || !navigator.onLine) e.removeAttribute('poster');
+    if (eigen) Filme.hole(v).then(u => { if (u && e.isConnected) e.src = u; else if (u) URL.revokeObjectURL(u); else if (laeuft === v) spiele(v, los); });
+    else {
+      e.src = v.url;
+      const ding = jetzt;
+      e.onplaying = () => { if (Filme.auto() && !Filme.mobil()) Filme.lade(v, ding, true).catch(() => {}); };
+    }
+    e.onended = () => { maleBehalten(true); zuEnde(); };
   } else {
     const auto = los ? 'autoplay=1' : 'autoplay=0';
     const src = v.q === 'youtube' ? `${YT}/embed/${v.id}?enablejsapi=1&playsinline=1&${auto}`
@@ -97,12 +108,40 @@ function spiele(v, los) {
     e = el('iframe', { title: v.titel || jetzt.name, allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen', allowFullscreen: true, src });
     if (v.q === 'youtube') e.onload = () => e.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', YT);
   }
+  const alt = $('bild').querySelector('video[src^="blob:"]');
+  if (alt) URL.revokeObjectURL(alt.src);
   $('bild').replaceChildren(e);
-  laeuft = v; schild();
+  laeuft = v; schild(); maleBehalten();
   const q = $('quelle');
   q.replaceChildren();
   if (v) q.append([v.titel, v.von, v.lizenz].filter(Boolean).join(' · ') + ' · ', el('a', { href: seite(v), target: '_blank', rel: 'noopener' }, `Bei ${QUELLE[v.q]} ansehen`));
 }
+
+// ---- Auf dem Gerät
+let fertigGesehen = null;
+const knopf = (text, onclick) => el('button', { type: 'button', textContent: text, onclick });
+const speichern = (v, ding) => Filme.lade(v, ding).catch(() => { $('behalten').replaceChildren(el('span', {}, 'Das Speichern hat nicht geklappt.'), knopf('Noch einmal', () => speichern(v, ding))); });
+/** Die Zeile unter dem Gerät zum laufenden Video. zuEndeGesehen: dann fragen, ob es bleiben soll. */
+function maleBehalten(zuEndeGesehen) {
+  const v = laeuft, box = $('behalten'), ding = jetzt;
+  if (zuEndeGesehen) fertigGesehen = v && Filme.kennung(v);
+  box.hidden = !Filme.kann(v);
+  if (box.hidden) return;
+  const k = Filme.kennung(v), f = Filme.da(v), anteil = Filme.laufend.get(k);
+  if (anteil !== undefined) box.replaceChildren(el('span', { role: 'status' }, `Wird gespeichert … ${Math.round(anteil * 100)} %`), knopf('Abbrechen', () => Filme.loesche(k)));
+  else if (!f) box.replaceChildren(knopf('⤓ Aufs Gerät', () => speichern(v, ding)));
+  else if (f.neu && fertigGesehen === k) box.replaceChildren(el('span', {}, `Film liegt auf dem Gerät (${mb(f.groesse)}).`), knopf('Behalten', () => Filme.behalte(k)), knopf('Löschen', () => Filme.loesche(k)));
+  else box.replaceChildren(el('span', {}, `✓ Auf dem Gerät (${mb(f.groesse)})`), knopf('Löschen', () => Filme.loesche(k)));
+}
+function maleFilme() {
+  const l = Filme.alle();
+  $('filme').replaceChildren(...l.map(f => el('li', {},
+    el('button', { type: 'button', className: 'film', onclick: () => { const s = nach.get(f.ding); if (s) zeige(s); else jetzt = null; spiele(f.video, true); } }, el('span', {}, f.name), el('small', {}, `${f.video.titel} · ${mb(f.groesse)}`)),
+    knopf('Löschen', () => Filme.loesche(f.kennung)))));
+  $('belegt').textContent = l.length ? `Zusammen ${mb(Filme.summe())}.` : 'Noch nichts gespeichert. Das geht bei freien Filmen (Wikimedia, Internet Archive), nicht bei YouTube.';
+  $('leeren').hidden = !l.length;
+}
+Filme.bei(() => { maleBehalten(); maleFilme(); if (!Filme.laufend.size) liste(); });
 
 function kanaele() {
   const l = videos(jetzt);
@@ -126,7 +165,8 @@ function zeige(s, { los = false, melden = false } = {}) {
   $('ytsuche').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + (s.jahr == null ? ' erklärt' : ' Doku'));
   $('link').value = '';
   const l = videos(s);
-  spiele(l[0], los); schmuecke(); kanaele(); markiere();
+  if (!navigator.onLine) nummer = Math.max(0, l.findIndex(v => Filme.da(v)));
+  spiele(l[nummer], los); schmuecke(); kanaele(); markiere();
   // Was nicht im Programm steht, behält seinen Namen in der Adresse, damit Neuladen und Teilen gehen
   const raute = '#' + s.id + (s.gruppe ? '' : '?name=' + encodeURIComponent(s.name));
   if (location.hash.split('?')[0] !== raute.split('?')[0]) history.replaceState(null, '', raute);
@@ -173,7 +213,7 @@ function liste() {
   const g = $('gruppe').value, f = glatt($('frage').value.trim());
   sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 300);
   $('liste').replaceChildren(...sichtbar.map(s => {
-    const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).length ? el('em', {}, '▶') : null);
+    const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
     return el('li', {}, b);
   }));
@@ -269,6 +309,9 @@ $('frage').oninput = () => { klappe(false); liste(); };
 addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
 $('einrichten').onclick = richteEin;
+$('autowahl').checked = Filme.auto();
+$('autowahl').onchange = () => Filme.setzeAuto($('autowahl').checked);
+$('leeren').onclick = async () => { if (confirm(`Alle gespeicherten Filme löschen (${mb(Filme.summe())})?`)) for (const f of [...Filme.alle()]) await Filme.loesche(f.kennung); };
 $('menuAuf').onclick = () => $('menue').showModal();
 $('menuZu').onclick = () => $('menue').close();
 
@@ -293,13 +336,14 @@ async function start() {
   } catch { $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
   $('themen').replaceChildren(...gruppen.map(g => el('button', { value: g.id, textContent: g.name, onclick: () => { waehleGruppe(g.id); klappe(false); liste(); $('liste').scrollTop = 0; $('gruppe').focus(); } })));
   waehleGruppe(gruppen[0]?.id);
-  liste(); ausLink();
+  liste(); ausLink(); maleFilme();
+  if (Filme.summe() > 500e6) { $('behalten').hidden = false; $('behalten').replaceChildren(el('span', {}, `Gespeicherte Filme: ${mb(Filme.summe())}.`), knopf('Aufräumen', () => reiter('mehr'))); }
   addEventListener('resize', markiere);
   addEventListener('hashchange', ausLink);
   anSeite('bereit');
 }
 start();
-addEventListener('online', () => laeuft && spiele(laeuft));
+addEventListener('online', () => laeuft && !Filme.da(laeuft) && spiele(laeuft));
 // Offline: Der Speicher (sw.js) hält App und Programm. Wer uns einbettet, erfährt, wann alles da ist (dort VERTRAG.md, „Fremde Seiten“)
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').then(async r => {
   const w = r.installing || r.waiting || r.active;
