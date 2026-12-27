@@ -1,0 +1,28 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; media-src https:; frame-src https://www.youtube-nocookie.com https://archive.org https://player.vimeo.com; connect-src 'self' https://commons.wikimedia.org https://archive.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fernseher</title>
+<meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte und Medizin von YouTube, Wikimedia Commons und dem Internet Archive.">
+<meta name="theme-color" content="#0c0d12">
+<link rel="stylesheet" href="style.css?v=1"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
+<body data-zeit="heute">
+<header><h1>Fernseher</h1>
+<a class="bk-knopf" id="kasten" target="_blank" rel="noopener" aria-label="Im Baukasten öffnen" title="Im Baukasten öffnen" href="https://holgerbuick.github.io/baukasten/?apps=fernseher">🧱</a></header>
+<main>
+<section id="geraet">
+ <div id="gehaeuse"><div id="bild"></div><div id="leiste"><span id="marke"></span><i></i><i></i></div></div>
+ <div id="tasten"><button id="davor" aria-label="Voriges Programm" title="Voriges Programm">‹</button><button id="weiter" aria-label="Nächstes Programm" title="Nächstes Programm">›</button><button id="folge" aria-pressed="false">▶▶ Nacheinander</button><button id="voll" aria-label="Vollbild" title="Vollbild">⛶</button><button id="teilen">Teilen</button></div>
+</section>
+<section id="info" hidden>
+ <p id="jahr"></p><h2 id="titel"></h2><p id="chips"></p><p id="text"></p>
+ <div id="kanaele"></div><p id="quelle"></p>
+ <div id="suche"><h3>Mehr Videos zu diesem Thema</h3><button id="suchen">Wikimedia Commons und Internet Archive durchsuchen</button><p id="stand" role="status"></p><div id="funde" class="karten"></div>
+  <p><a id="ytsuche" target="_blank" rel="noopener">Auf YouTube suchen</a></p>
+  <form id="eigen"><input id="link" type="url" placeholder="Video-Adresse einfügen" aria-label="Video-Adresse einfügen"><button>Merken</button></form></div>
+</section>
+<section id="programm"><h3>Programm</h3><div id="wahl"><select id="gruppe" aria-label="Thema"></select><input id="frage" type="search" placeholder="Suchen …" aria-label="Im Programm suchen"></div><ol id="liste"></ol></section>
+</main>
+<script src="app.js?v=1"></script>
+</body></html>

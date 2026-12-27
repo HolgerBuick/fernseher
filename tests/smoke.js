@@ -1,0 +1,45 @@
+// Prüft den Fernseher im Browser, ohne Internet: node tests/smoke.js
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), assert = require('assert');
+const WURZEL = path.dirname(__dirname);
+const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const server = http.createServer((q, a) => {
+  let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
+  fs.readFile(path.join(WURZEL, p), (f, d) => { if (f) { a.writeHead(404); return a.end(); } a.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'text/plain' }); a.end(d); });
+});
+const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', videoinfo: [{ url: 'https://upload.wikimedia.org/probe.webm', mime: 'video/webm', thumburl: 'https://upload.wikimedia.org/probe.jpg', descriptionurl: 'https://commons.wikimedia.org/wiki/File:Probe.webm', extmetadata: { Artist: { value: '<a>Terra X</a>' }, LicenseShortName: { value: 'CC BY 4.0' } } }] } } } };
+
+(async () => {
+  await new Promise(r => server.listen(0, r));
+  const ort = `http://localhost:${server.address().port}/`, browser = await chromium.launch(), fehler = [];
+  for (const [breite, hoehe] of [[1440, 810], [390, 780], [800, 360]]) {
+    const p = await browser.newPage({ viewport: { width: breite, height: hoehe }, serviceWorkers: 'block' });
+    p.on('pageerror', e => fehler.push(e.message)); p.on('console', m => m.type() === 'error' && /Content Security|Uncaught/.test(m.text()) && fehler.push(m.text()));
+    await p.route(/^https:/, r => { const u = r.request().url();
+      if (u.includes('commons.wikimedia.org/w/api')) return r.fulfill({ json: COMMONS, headers: { 'access-control-allow-origin': '*' } });
+      if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
+      return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
+    await p.goto(ort); await p.waitForSelector('#liste button');
+    assert(await p.locator("#kasten").isVisible(), "Baukasten-Knopf");
+    await p.locator('#liste button:has(em)').first().click();
+    assert((await p.locator('#bild iframe').getAttribute('src')).startsWith('https://www.youtube-nocookie.com/embed/'), 'YouTube im Gerät');
+    assert(await p.locator('#titel').textContent(), 'Titel');
+    const breit = await p.evaluate(() => document.documentElement.scrollWidth); assert(breit <= breite, `nichts läuft seitlich heraus (${breit} > ${breite})`);
+    // Medizin ohne Video: die freien Quellen werden gefragt
+    await p.selectOption('#gruppe', 'digestive-system'); await p.locator('#liste button').first().click();
+    await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
+    await p.locator('#funde button').first().click();
+    assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
+    assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
+    // Unbekanntes Ding aus dem Baukasten: Name genügt
+    await p.goto(ort + '#molekuele/atp?name=ATP'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'ATP'); assert(p.url().includes('name=ATP'));
+    // Eigenes Video merken
+    await p.fill('#link', 'https://youtu.be/dQw4w9WgXcQ'); await p.click('#eigen button');
+    assert((await p.locator('#bild iframe').getAttribute('src')).includes('dQw4w9WgXcQ'), 'Gemerktes läuft');
+    await p.goto(ort + '#cardiovascular-system/heart'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'Herz');
+    assert((await p.locator('#bild iframe').getAttribute('src')).includes('archive.org/embed/HeartThe1950'));
+    if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.waitForTimeout(400); await p.evaluate(() => scrollTo(0, 0)); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` }); }
+    await p.close();
+  }
+  await browser.close(); server.close();
+  assert.deepStrictEqual(fehler, []); console.log('Alles gut.');
+})().catch(e => { console.error(e.message); process.exit(1); });

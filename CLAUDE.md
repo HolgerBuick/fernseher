@@ -1,0 +1,16 @@
+# Fernseher
+
+- Entwickelt und veröffentlicht wird nur auf `main` (GitHub Pages). Keine weiteren Zweige.
+- Code: `app.js`, `style.css`, `index.html`. Ohne Bibliotheken.
+- Programm: `programm.json` ist erzeugt, nie von Hand ändern. Quellen: ChronoGlobe (Geschichte), Lern-App (Medizin), `videos.json` (von Hand). Neu bauen: `python3 tools/baue_programm.py` (mit `--hier` aus den Ordnern daneben).
+- Vor dem Push: `node tests/smoke.js`.
+- Bei Änderungen an App-Dateien oder am Programm die Version erhöhen (`?v=` in `index.html`, `SHELL` und Liste in `sw.js`).
+- Allgemein bleiben: Die App kennt Dinge nur als `paket/kennung` und Namen. Nichts fest auf Geschichte oder Medizin einbauen.
+- Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
+
+## Gehört zum Baukasten
+Auch **Neues** zählt: Neue Ereignisse mit Video in ChronoGlobe und neue Begriffe in der Lern-App kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
+Der Knopf 🧱 oben rechts (Klasse `bk-knopf`) sieht in allen Apps gleich aus und verhält sich gleich: dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
+
+`HolgerBuick/baukasten` verbindet Radio, ChronoGlobe, Lern-App, HumanMed und den Fernseher; Module sprechen nur mit ihm, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
+Von hier nutzt er die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.

@@ -1,0 +1,225 @@
+"use strict";
+// Der Fernseher: zeigt zu einem Ding „paket/kennung“ sein Video. Er läuft allein und im Baukasten (dort VERTRAG.md, „Fremde Seiten“).
+const $ = id => document.getElementById(id);
+const DRIN = parent !== window;
+const anSeite = (method, params = {}) => { if (DRIN) parent.postMessage({ jsonrpc: '2.0', method, params }, '*'); };
+document.body.classList.toggle('drin', DRIN);
+$('kasten').hidden = DRIN;
+
+const YT = 'https://www.youtube-nocookie.com';
+let SENDUNGEN = [], nach = new Map(), jetzt = null, nummer = 0, suchlauf = 0;
+
+/** Selbst gemerkte Videos, je Ding, nur auf diesem Gerät. */
+const gemerkt = (() => { try { return JSON.parse(localStorage.getItem('fernseher:eigen')) || {}; } catch { return {}; } })();
+const schluessel = s => s.id || s.name;
+const videos = s => (gemerkt[schluessel(s)] || []).concat(s.videos);
+
+/** Aus einer eingefügten Adresse ein Video machen: YouTube, Vimeo, Internet Archive oder eine Videodatei. */
+function ausAdresse(text) {
+  let u; try { u = new URL(text.trim()); } catch { return null; }
+  if (u.protocol !== 'https:') return null;
+  const host = u.hostname.replace(/^(www|m)\./, ''), teile = u.pathname.split('/').filter(Boolean);
+  const von = 'selbst gemerkt';
+  if (host === 'youtu.be' || host === 'youtube.com') {
+    const id = host === 'youtu.be' ? teile[0] : u.searchParams.get('v') || (['embed', 'shorts', 'live'].includes(teile[0]) && teile[1]);
+    return /^[\w-]{11}$/.test(id || '') ? { q: 'youtube', id, titel: 'YouTube-Video', von } : null;
+  }
+  if (host === 'vimeo.com') return /^\d+$/.test(teile[0] || '') ? { q: 'vimeo', id: teile[0], titel: 'Vimeo-Video', von } : null;
+  if (host === 'archive.org') return ['details', 'embed'].includes(teile[0]) && /^[\w.-]+$/.test(teile[1] || '') ? { q: 'archive', id: teile[1], titel: teile[1], von } : null;
+  return /\.(mp4|webm|m4v)$/i.test(u.pathname) ? { q: 'datei', url: u.href, titel: decodeURIComponent(teile.at(-1)), von } : null;
+}
+
+const jahrText = j => j == null ? '' : j < 0 ? `${-j} v. Chr.` : String(j);
+const zeitstil = j => j == null || j >= 1990 ? 'heute' : j < 1890 ? 'gemaelde' : j < 1930 ? 'stummfilm' : j < 1968 ? 'roehre' : 'farbe';
+const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', datei: 'Videodatei' };
+const seite = v => v.seite || (v.q === 'youtube' ? `https://www.youtube.com/watch?v=${v.id}` : v.q === 'vimeo' ? `https://vimeo.com/${v.id}` : v.q === 'archive' ? `https://archive.org/details/${v.id}` : v.url);
+
+function el(tag, eigenschaften = {}, ...kinder) {
+  const e = Object.assign(document.createElement(tag), eigenschaften);
+  e.append(...kinder.filter(k => k != null && k !== ''));
+  return e;
+}
+
+/** Das Video ins Gerät legen. `los`: gleich starten. */
+function spiele(v, los) {
+  let e;
+  if (!v) {
+    e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Darunter kannst du eines suchen.' : 'Wähl etwas aus dem Programm.'));
+  } else if (v.q === 'datei' || v.q === 'commons') {
+    e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, src: v.url, poster: v.vorschau || '' });
+    if (!v.vorschau) e.removeAttribute('poster');
+    e.onended = zuEnde;
+  } else {
+    const auto = los ? 'autoplay=1' : 'autoplay=0';
+    const src = v.q === 'youtube' ? `${YT}/embed/${v.id}?enablejsapi=1&playsinline=1&${auto}`
+      : v.q === 'vimeo' ? `https://player.vimeo.com/video/${v.id}?${auto}`
+        : `https://archive.org/embed/${encodeURIComponent(v.id)}`;
+    e = el('iframe', { title: v.titel || jetzt.name, allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen', allowFullscreen: true, src });
+    if (v.q === 'youtube') e.onload = () => e.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', YT);
+  }
+  $('bild').replaceChildren(e);
+  $('marke').textContent = v ? QUELLE[v.q] : 'Fernseher';
+  const q = $('quelle');
+  q.replaceChildren();
+  if (v) q.append([v.titel, v.von, v.lizenz].filter(Boolean).join(' · ') + ' · ', el('a', { href: seite(v), target: '_blank', rel: 'noopener' }, `Bei ${QUELLE[v.q]} ansehen`));
+}
+
+function kanaele() {
+  const l = videos(jetzt);
+  $('kanaele').replaceChildren(...(l.length < 2 ? [] : l.map((v, i) => {
+    const b = el('button', { textContent: `${i + 1} · ${QUELLE[v.q]}${v.sprache ? ' ' + v.sprache.toUpperCase() : ''}` });
+    b.setAttribute('aria-pressed', i === nummer);
+    b.onclick = () => { nummer = i; spiele(v, true); kanaele(); };
+    return b;
+  })));
+}
+
+/** Eine Sendung einschalten. melden: von Hand gewählt, die Seite drumherum soll es erfahren. */
+function zeige(s, { los = false, melden = false } = {}) {
+  jetzt = s; nummer = 0; suchlauf++;
+  document.body.dataset.zeit = zeitstil(s.jahr);
+  $('info').hidden = false;
+  $('jahr').textContent = jahrText(s.jahr);
+  $('titel').textContent = s.name;
+  $('chips').textContent = [s.thema, gruppenname(s.gruppe)].filter(Boolean).join(' · ');
+  $('text').textContent = s.text || '';
+  $('funde').replaceChildren(); $('stand').textContent = ''; $('suchen').hidden = false;
+  $('ytsuche').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + (s.jahr == null ? ' erklärt' : ' Doku'));
+  $('link').value = '';
+  const l = videos(s);
+  spiele(l[0], los); kanaele(); markiere();
+  // Was nicht im Programm steht, behält seinen Namen in der Adresse, damit Neuladen und Teilen gehen
+  const raute = '#' + s.id + (s.gruppe ? '' : '?name=' + encodeURIComponent(s.name));
+  if (location.hash.split('?')[0] !== raute.split('?')[0]) history.replaceState(null, '', raute);
+  $('kasten').href = 'https://holgerbuick.github.io/baukasten/?apps=fernseher' + (s.id ? '#' + s.id : '');
+  if (melden && s.id) anSeite('gewaehlt', { id: s.id });
+  if (!l.length && navigator.onLine) suche();
+}
+
+// ---- Programm (die Liste)
+let gruppen = [], sichtbar = [];
+const gruppenname = g => gruppen.find(x => x.id === g)?.name;
+const glatt = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+function liste() {
+  const g = $('gruppe').value, f = glatt($('frage').value.trim());
+  sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 300);
+  $('liste').replaceChildren(...sichtbar.map(s => {
+    const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).length ? el('em', {}, '▶') : null);
+    b.onclick = () => { zeige(s, { los: true, melden: true }); if (innerWidth <= 800) scrollTo({ top: 0, behavior: 'smooth' }); };
+    return el('li', {}, b);
+  }));
+  markiere();
+}
+function markiere() {
+  [...$('liste').children].forEach((li, i) => {
+    li.firstChild.setAttribute('aria-current', sichtbar[i] === jetzt);
+    // die laufende Sendung steht sichtbar im Programm; gerollt wird nur die Liste, nie die Seite
+    if (sichtbar[i] === jetzt) { const l = $('liste'), oben = li.offsetTop - l.offsetTop; if (oben < l.scrollTop || oben + li.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = oben - 40; }
+  });
+}
+/** Vor oder zurück im Programm der Gruppe. nurVideos: beim Nacheinander-Abspielen zählt nur, was auch läuft. */
+function blaettere(schritt, nurVideos) {
+  const l = SENDUNGEN.filter(s => s === jetzt || (s.gruppe === (jetzt?.gruppe || $('gruppe').value) && (!nurVideos || videos(s).length)));
+  if (!l.length) return;
+  const i = l.indexOf(jetzt), ziel = i < 0 ? l[0] : l[i + schritt] || (nurVideos ? null : l[(i + schritt + l.length) % l.length]);
+  if (ziel) zeige(ziel, { los: true, melden: true });
+}
+function zuEnde() { if ($('folge').getAttribute('aria-pressed') === 'true') blaettere(1, true); }
+addEventListener('message', e => {
+  const r = $('bild').querySelector('iframe');
+  if (!r || e.source !== r.contentWindow || e.origin !== YT) return;
+  let m; try { m = JSON.parse(e.data); } catch { return; }
+  const stand = m.event === 'onStateChange' ? m.info : m.info?.playerState;
+  if (stand === 0 && !r.dataset.aus) { r.dataset.aus = '1'; zuEnde(); } else if (stand === 1) delete r.dataset.aus;
+});
+
+// ---- Weitere Quellen: Wikimedia Commons (freie Videos, u. a. Terra X) und Internet Archive
+const holen = async u => { const r = await fetch(u); if (!r.ok) throw Error(r.status); return r.json(); };
+const ohneHtml = t => new DOMParser().parseFromString(t || '', 'text/html').body.textContent.trim().slice(0, 80);
+async function commons(wort) {
+  const p = new URLSearchParams({ action: 'query', format: 'json', origin: '*', generator: 'search', gsrnamespace: 6, gsrlimit: 8, gsrsearch: `${wort} filetype:video`,
+    prop: 'videoinfo', viprop: 'url|mime|extmetadata|derivatives', viurlwidth: 320 });
+  const j = await holen('https://commons.wikimedia.org/w/api.php?' + p);
+  return Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).flatMap(s => {
+    const i = s.videoinfo?.[0]; if (!i) return [];
+    // Eine verkleinerte Fassung reicht und läuft überall besser als das Original
+    const klein = (i.derivatives || []).filter(d => /^video\/(webm|mp4)/.test(d.type) && d.height <= 720).sort((a, b) => b.height - a.height)[0];
+    const url = klein?.src || (/(webm|mp4)$/.test(i.mime) ? i.url : null); if (!url) return [];
+    return [{ q: 'commons', url, vorschau: i.thumburl, seite: i.descriptionurl, titel: s.title.replace(/^File:|\.\w+$/g, ''), von: ohneHtml(i.extmetadata?.Artist?.value), lizenz: i.extmetadata?.LicenseShortName?.value }];
+  });
+}
+// Nur ausgesuchte Sammlungen (Lehrfilme, Wochenschauen, NASA): Im ganzen Archiv steht auch Ungeeignetes, etwa zu Suchworten aus der Anatomie
+const ARCHIVE_SAMMLUNGEN = 'prelinger OR academic_films OR nasa OR universal_newsreels';
+async function archiv(wort) {
+  const sauber = wort.replace(/[^\p{L}\p{N} -]/gu, ' ').trim();
+  const p = new URLSearchParams({ q: `title:(${sauber}) AND mediatype:movies AND collection:(${ARCHIVE_SAMMLUNGEN})`, rows: 8, output: 'json' });
+  for (const f of ['identifier', 'title', 'creator']) p.append('fl[]', f);
+  p.append('sort[]', 'downloads desc');
+  const j = await holen('https://archive.org/advancedsearch.php?' + p);
+  return (j.response?.docs || []).map(d => ({ q: 'archive', id: d.identifier, vorschau: `https://archive.org/services/img/${encodeURIComponent(d.identifier)}`, titel: String(d.title), von: String(d.creator || '') }));
+}
+async function suche() {
+  if (!jetzt) return;
+  const lauf = ++suchlauf, s = jetzt, ohneKlammer = t => (t || '').replace(/\s*\(.*?\)/g, '').trim();
+  const de = ohneKlammer(s.name), en = ohneKlammer(s.en);
+  $('suchen').hidden = true; $('stand').textContent = 'Suche …';
+  const anfragen = [commons(de), ...(en && en !== de ? [commons(en)] : []), archiv(en || de)];
+  const antworten = await Promise.allSettled(anfragen);
+  if (lauf !== suchlauf) return;
+  const da = new Set(), funde = antworten.flatMap(a => a.value || []).filter(v => !da.has(v.url || v.id) && da.add(v.url || v.id));
+  const fehler = antworten.filter(a => a.status === 'rejected').length;
+  $('stand').textContent = funde.length ? 'Automatisch gefunden, nicht geprüft.' : fehler ? 'Die Suche hat nicht geantwortet. Später noch einmal.' : 'Dort gibt es dazu nichts.';
+  $('suchen').hidden = !fehler;
+  $('funde').replaceChildren(...funde.map(v => {
+    const b = el('button', {}, v.vorschau ? el('img', { src: v.vorschau, alt: '', loading: 'lazy' }) : null, el('span', {}, el('small', {}, QUELLE[v.q]), v.titel));
+    b.onclick = () => { spiele(v, true); scrollTo({ top: 0, behavior: 'smooth' }); };
+    return b;
+  }));
+}
+
+// ---- Bedienung
+$('davor').onclick = () => blaettere(-1);
+$('weiter').onclick = () => blaettere(1);
+$('folge').onclick = () => $('folge').setAttribute('aria-pressed', $('folge').getAttribute('aria-pressed') !== 'true');
+$('voll').onclick = () => document.fullscreenElement ? document.exitFullscreen() : $('gehaeuse').requestFullscreen?.().catch(() => {});
+$('teilen').onclick = async () => {
+  const url = location.href;
+  try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); $('teilen').textContent = 'Kopiert'; setTimeout(() => $('teilen').textContent = 'Teilen', 2000); } } catch { /* abgebrochen */ }
+};
+$('suchen').onclick = suche;
+$('eigen').onsubmit = e => {
+  e.preventDefault();
+  const v = ausAdresse($('link').value);
+  if (!v || !jetzt) { $('stand').textContent = 'Diese Adresse kann ich nicht abspielen. Es gehen YouTube, Vimeo, Internet Archive und Videodateien (mp4, webm).'; return; }
+  (gemerkt[schluessel(jetzt)] ||= []).unshift(v);
+  try { localStorage.setItem('fernseher:eigen', JSON.stringify(gemerkt)); } catch { /* ohne Speicher gilt es bis zum Schließen */ }
+  nummer = 0; spiele(v, true); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
+};
+$('gruppe').onchange = () => { $('frage').value = ''; liste(); };
+$('frage').oninput = liste;
+
+/** Die Adresse sagt, was laufen soll: #paket/kennung, dazu ?name=… für alles, was der Fernseher nicht selbst kennt. */
+function ausLink() {
+  const [roh, rest] = location.hash.slice(1).split('?');
+  let id = roh; try { id = decodeURIComponent(roh); } catch { /* so lassen */ }
+  const name = new URLSearchParams(rest).get('name');
+  let s = nach.get(id);
+  if (!s && name) s = { id, name, gruppe: '', videos: [] };
+  if (!s) return;
+  if (s.gruppe) { $('gruppe').value = s.gruppe; $('frage').value = ''; liste(); }
+  if (s !== jetzt) zeige(s);
+}
+
+async function start() {
+  spiele(null);
+  try {
+    const p = await holen('programm.json');
+    gruppen = p.gruppen; SENDUNGEN = p.sendungen; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
+  } catch { $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
+  $('gruppe').replaceChildren(...gruppen.map(g => el('option', { value: g.id, textContent: g.name })));
+  liste(); ausLink();
+  addEventListener('hashchange', ausLink);
+  anSeite('bereit');
+}
+start();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js');

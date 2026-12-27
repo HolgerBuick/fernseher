@@ -1,1 +1,12 @@
-# fernseher
+# Fernseher
+
+Ein Fernseher zum Lernen: **https://holgerbuick.github.io/fernseher/**
+
+- **Programm:** Weltgeschichte (mit ausgesuchten Videos aus ChronoGlobe) und Medizin (die Begriffe der Lern-App).
+- **Quellen:** YouTube, Wikimedia Commons (darunter freie Terra-X-Ausschnitte), Internet Archive (Lehrfilme, Wochenschauen, NASA), eigene Adressen (auch Vimeo, mp4, webm).
+- **Automatische Funde** sind als „nicht geprüft“ gekennzeichnet. Beim Internet Archive wird nur in ausgesuchten Sammlungen gesucht.
+- Das Gerät sieht je nach Jahr anders aus: Gemälderahmen, Stummfilmkino, Röhre, Farbfernseher, Bildschirm.
+- Läuft allein oder im [Baukasten](https://holgerbuick.github.io/baukasten/?apps=fernseher).
+
+## Videos eintragen
+In `videos.json` unter `paket/kennung`, dann `python3 tools/baue_programm.py`. In der App selbst gemerkte Videos bleiben auf dem jeweiligen Gerät.
