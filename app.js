@@ -81,7 +81,9 @@ function el(tag, eigenschaften = {}, ...kinder) {
 /** Das Video ins Gerät legen. `los`: gleich starten. */
 function spiele(v, los) {
   let e;
-  if (!v) {
+  if (v && !navigator.onLine) {
+    e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Videos brauchen Internet. Alles zum Nachlesen steht unter „Info“.'));
+  } else if (!v) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Mehr“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
   } else if (v.q === 'datei' || v.q === 'commons') {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, src: v.url, poster: v.vorschau || '' });
@@ -149,14 +151,14 @@ function waehleGruppe(id) {
 let angebot = null;
 const eingerichtet = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 function appStand(fertig = eingerichtet()) {
-  $('laden').hidden = $('app').hidden = DRIN || fertig;
+  $('app').hidden = DRIN || fertig;
   $('einrichten').hidden = !angebot;
   $('appwort').textContent = angebot ? 'Mit eigenem Symbol auf dem Startbildschirm. Videos brauchen weiter Internet.'
     : /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.'
       : 'Im Menü des Browsers (⋮) „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.';
 }
 async function richteEin() {
-  if (!angebot) return reiter('mehr');
+  if (!angebot) return;
   const a = angebot; angebot = null;
   await a.prompt(); appStand((await a.userChoice).outcome === 'accepted');
 }
@@ -266,7 +268,9 @@ $('gruppe').onclick = () => klappe($('themen').hidden);
 $('frage').oninput = () => { klappe(false); liste(); };
 addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
-$('laden').onclick = $('einrichten').onclick = richteEin;
+$('einrichten').onclick = richteEin;
+$('menuAuf').onclick = () => $('menue').showModal();
+$('menuZu').onclick = () => $('menue').close();
 
 /** Die Adresse sagt, was laufen soll: #paket/kennung, dazu ?name=… für alles, was der Fernseher nicht selbst kennt. */
 function ausLink() {
@@ -295,4 +299,10 @@ async function start() {
   anSeite('bereit');
 }
 start();
-if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js');
+addEventListener('online', () => laeuft && spiele(laeuft));
+// Offline: Der Speicher (sw.js) hält App und Programm. Wer uns einbettet, erfährt, wann alles da ist (dort VERTRAG.md, „Fremde Seiten“)
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').then(async r => {
+  const w = r.installing || r.waiting || r.active;
+  if (w.state !== 'activated') await new Promise((ja, nein) => w.addEventListener('statechange', () => w.state === 'activated' ? ja() : w.state === 'redundant' && nein(Error('nicht gespeichert'))));
+  anSeite('offline', { fertig: 1, gesamt: 1 });
+}).catch(() => anSeite('offline', { fehler: true }));
