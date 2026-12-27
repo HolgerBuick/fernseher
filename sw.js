@@ -1,5 +1,5 @@
 // Netz zuerst, damit neue Stände sofort ankommen; ohne Netz aus dem Speicher. Videos brauchen immer Internet.
-const SHELL = 'fernseher-2', DATEIEN = ['./', 'style.css?v=2', 'app.js?v=2', 'programm.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const SHELL = 'fernseher-3', DATEIEN = ['./', 'style.css?v=3', 'app.js?v=3', 'programm.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(SHELL).then(c => c.addAll(DATEIEN))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('fernseher-') && k !== SHELL).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

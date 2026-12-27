@@ -133,6 +133,36 @@ function zeige(s, { los = false, melden = false } = {}) {
   if (!l.length && navigator.onLine) suche();
 }
 
+// ---- Themenwahl (eigenes Aufklappfeld; das des Geräts passt nicht zum Fernseher)
+function klappe(auf) {
+  $('themen').hidden = !auf; $('liste').hidden = auf; $('gruppe').setAttribute('aria-expanded', auf);
+  if (auf) $('themen').querySelector('[aria-current=true]')?.focus(); else markiere();
+}
+function waehleGruppe(id) {
+  const g = gruppen.find(x => x.id === id);
+  if (!g) return;
+  $('gruppe').value = id; $('gruppenwort').textContent = g.name; $('frage').value = '';
+  for (const k of $('themen').children) k.setAttribute('aria-current', k.value === id);
+}
+
+// ---- Als App aufs Gerät
+let angebot = null;
+const eingerichtet = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+function appStand(fertig = eingerichtet()) {
+  $('laden').hidden = $('app').hidden = DRIN || fertig;
+  $('einrichten').hidden = !angebot;
+  $('appwort').textContent = angebot ? 'Mit eigenem Symbol auf dem Startbildschirm. Videos brauchen weiter Internet.'
+    : /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.'
+      : 'Im Menü des Browsers (⋮) „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.';
+}
+async function richteEin() {
+  if (!angebot) return reiter('mehr');
+  const a = angebot; angebot = null;
+  await a.prompt(); appStand((await a.userChoice).outcome === 'accepted');
+}
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); angebot = e; appStand(false); });
+addEventListener('appinstalled', () => { angebot = null; appStand(true); });
+
 // ---- Programm (die Liste)
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
@@ -232,8 +262,11 @@ $('eigen').onsubmit = e => {
   try { localStorage.setItem('fernseher:eigen', JSON.stringify(gemerkt)); } catch { /* ohne Speicher gilt es bis zum Schließen */ }
   nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
 };
-$('gruppe').onchange = () => { $('frage').value = ''; liste(); };
-$('frage').oninput = liste;
+$('gruppe').onclick = () => klappe($('themen').hidden);
+$('frage').oninput = () => { klappe(false); liste(); };
+addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
+$('laden').onclick = $('einrichten').onclick = richteEin;
 
 /** Die Adresse sagt, was laufen soll: #paket/kennung, dazu ?name=… für alles, was der Fernseher nicht selbst kennt. */
 function ausLink() {
@@ -243,18 +276,19 @@ function ausLink() {
   let s = nach.get(id);
   if (!s && name) s = { id, name, gruppe: '', videos: [] };
   if (!s) return;
-  if (s.gruppe) { $('gruppe').value = s.gruppe; $('frage').value = ''; liste(); }
+  if (s.gruppe) { waehleGruppe(s.gruppe); klappe(false); liste(); }
   if (s !== jetzt) { zeige(s); if (document.body.dataset.reiter === 'programm') reiter('info'); }
 }
 
 async function start() {
   for (const k of $('reiter').children) k.onclick = () => reiter(k.dataset.reiter);
-  baueDesign(); reiter('programm'); spiele(null);
+  baueDesign(); reiter('programm'); spiele(null); appStand();
   try {
     const p = await holen('programm.json');
     gruppen = p.gruppen; SENDUNGEN = p.sendungen; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
   } catch { $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
-  $('gruppe').replaceChildren(...gruppen.map(g => el('option', { value: g.id, textContent: g.name })));
+  $('themen').replaceChildren(...gruppen.map(g => el('button', { value: g.id, textContent: g.name, onclick: () => { waehleGruppe(g.id); klappe(false); liste(); $('liste').scrollTop = 0; $('gruppe').focus(); } })));
+  waehleGruppe(gruppen[0]?.id);
   liste(); ausLink();
   addEventListener('resize', markiere);
   addEventListener('hashchange', ausLink);

@@ -26,7 +26,9 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     const [breit, hoch] = await p.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]); assert(breit <= breite && hoch <= hoehe, `alles auf einem Bildschirm (${breit}x${hoch} in ${breite}x${hoehe})`);
     for (const s of ['#gehaeuse', '#tasten', '#reiter']) { const k = await p.locator(s).boundingBox(); assert(k.y + k.height <= hoehe && k.x + k.width <= breite + 1, `${s} ganz sichtbar`); }
     // Medizin ohne Video: die freien Quellen werden gefragt
-    await p.selectOption('#gruppe', 'digestive-system'); await p.locator('#liste button').first().click();
+    await p.click('#gruppe'); assert(await p.locator('#themen button').count() > 5, 'Themen'); const k = await p.locator('#themen').boundingBox(); assert(k.y + k.height <= hoehe, 'Themen ganz sichtbar');
+    if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/themen-${breite}.png` });
+    await p.click('#themen button:text("Verdauung")'); assert(await p.locator('#themen').isHidden() && await p.textContent('#gruppe') === 'Verdauung', 'Thema gewählt'); await p.locator('#liste button').first().click();
     await p.click('#reiter [data-reiter=mehr]'); await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
     await p.locator('#funde button').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
@@ -36,6 +38,10 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     // Design: Rahmen und eigener Text, bleibt nach dem Neuladen
     await p.click('#reiter [data-reiter=design]'); await p.click('#d-rahmen button:text("Holz")'); await p.click('#d-schild button:text("Eigener Text")'); await p.fill('#d-text', 'Opas Fernseher'); await p.click('#d-schrift button:text("Schreibschrift")');
     await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' }); assert.strictEqual(await p.getAttribute('body', 'data-rahmen'), 'roehre'); assert.strictEqual(await p.textContent('#marke'), 'Opas Fernseher');
+    // App laden: ohne Angebot des Browsers steht die Anleitung da, mit Angebot der Knopf
+    await p.click('#reiter [data-reiter=mehr]'); assert(await p.locator('#app').isVisible(), 'App laden');
+    await p.evaluate(() => dispatchEvent(Object.assign(new Event('beforeinstallprompt'), { prompt: async () => { window.gefragt = true; }, userChoice: Promise.resolve({ outcome: 'accepted' }) })));
+    await p.click('#einrichten'); await p.waitForFunction(() => window.gefragt && document.getElementById('app').hidden && document.getElementById('laden').hidden);
     // Eigenes Video merken
     await p.click('#reiter [data-reiter=mehr]');
     await p.fill('#link', 'https://youtu.be/dQw4w9WgXcQ'); await p.click('#eigen button');
