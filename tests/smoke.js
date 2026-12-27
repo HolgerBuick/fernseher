@@ -55,7 +55,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.fill('#link', 'https://youtu.be/dQw4w9WgXcQ'); await p.click('#eigen button');
     assert((await p.locator('#bild iframe').getAttribute('src')).includes('dQw4w9WgXcQ'), 'Gemerktes läuft');
     await p.goto(ort + '#cardiovascular-system/heart'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'Herz');
-    assert((await p.locator('#bild iframe').getAttribute('src')).includes('archive.org/embed/HeartThe1950'));
+    assert((await p.locator('#bild video').getAttribute('src')).includes('Anatomie_des_Herzens'), 'freier Film zuerst');
     await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' });
     if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.reload(); await p.waitForTimeout(600); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` });
       await p.click('#reiter [data-reiter=design]'); await p.screenshot({ path: `${process.argv[2]}/design-${breite}.png` }); }
