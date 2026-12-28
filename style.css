@@ -2,7 +2,7 @@
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:radial-gradient(90% 60% at 30% 0,#23263a,transparent 70%),var(--grund);background-attachment:fixed;color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
 a{color:var(--akzent)}button,input{font:inherit;color:inherit;background:var(--flaeche);border:1px solid var(--rand);border-radius:10px;padding:7px 12px;min-height:40px}button{cursor:pointer}button:hover{border-color:var(--akzent)}:focus-visible{outline:2px solid var(--akzent);outline-offset:2px}
-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 16px 4px;min-height:56px}h1{margin:0;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--leise)}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 10px 4px;min-height:56px}h1{color:var(--text)}
 .bk-knopf { display:inline-flex; align-items:center; justify-content:center; flex:none; box-sizing:border-box; width:44px; height:44px; padding:0; border-radius:50%; font-size:20px; line-height:1; text-decoration:none; } .bk-knopf[hidden] { display:none; }
 .bk-knopf{border:1px solid var(--rand);background:var(--flaeche)}
 #oben{display:flex;align-items:center;gap:8px;margin-left:auto}
@@ -49,7 +49,7 @@ h2{margin:2px 0;font-size:clamp(21px,2.4vw,30px);line-height:1.2;text-wrap:balan
 /* Breiter Bildschirm: Das Programm steht immer rechts daneben */
 @media(min-width:900px) and (min-height:521px){main{grid-template-columns:minmax(0,1fr) clamp(320px,30vw,440px);grid-template-areas:"geraet seite" "reiter seite" "blatt seite";gap:10px 16px;padding:4px 16px 16px}#programm{grid-area:seite;display:flex!important}#reiter [data-reiter=programm]{display:none}body[data-reiter=programm] #info{display:block}#gehaeuse{width:min(100%,calc((100dvh - 400px)*16/9));min-width:min(100%,420px);padding:12px 12px 0}}
 /* Quer am Handy: Gerät links, alles andere rechts */
-@media(max-height:520px) and (min-width:600px){header{position:fixed;right:0;top:0;z-index:5;padding:4px 6px;min-height:0}h1{display:none}main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"geraet reiter" "geraet blatt";padding-top:6px}body:not(.drin) #reiter{margin-right:104px}#gehaeuse{width:min(100%,calc((100dvh - 92px)*16/9));min-width:0;padding:5px 5px 5px}#leiste{display:none}#tasten{margin-top:6px}#tasten button{padding:5px 9px;font-size:13px}}
+@media(max-height:520px) and (min-width:600px){header{position:fixed;right:0;top:0;z-index:5;padding:calc(8px + env(safe-area-inset-top)) 10px 4px;min-height:0}h1{display:none}main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"geraet reiter" "geraet blatt";padding-top:6px}body:not(.drin) #reiter{margin-right:112px}#gehaeuse{width:min(100%,calc((100dvh - 92px)*16/9));min-width:0;padding:5px 5px 5px}#leiste{display:none}#tasten{margin-top:6px}#tasten button{padding:5px 9px;font-size:13px}}
 /* Sehr wenig Platz (schmal und niedrig, etwa halber Bildschirm im Baukasten): dann darf die Seite rollen */
 @media(max-height:560px) and (max-width:599px){body{height:auto;overflow:auto}main{display:block}main>*{margin-bottom:8px}.blatt{max-height:70vh}#gehaeuse{width:100%}}
 body.drin header{display:none}body.drin main{padding-top:8px}
