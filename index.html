@@ -5,9 +5,9 @@
 <title>Fernseher</title>
 <meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte und Medizin von YouTube, Wikimedia Commons und dem Internet Archive.">
 <meta name="theme-color" content="#0c0d12">
-<script src="aussehen.js?v=10"></script>
-<script src="menue.js?v=10"></script>
-<link rel="stylesheet" href="style.css?v=10"><link rel="manifest" href="manifest.webmanifest">
+<script src="aussehen.js?v=11"></script>
+<script src="menue.js?v=11"></script>
+<link rel="stylesheet" href="style.css?v=11"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body data-rahmen="heute" data-reiter="programm">
 <header><h1 class="hb-name">Fernseher</h1>
@@ -24,12 +24,12 @@
  <div id="behalten" hidden></div>
 </section>
 <nav id="reiter" aria-label="Bereiche"><button data-reiter="programm">Programm</button><button data-reiter="info">Info</button><button data-reiter="mehr">Videos</button><button data-reiter="design">Design</button></nav>
-<section id="info" class="blatt">
+<section id="info" class="blatt" data-hb-zurueck="#reiter [data-reiter=programm]">
  <p id="nichts">Wähl etwas aus dem Programm.</p>
  <div id="angaben" hidden><p id="jahr"></p><h2 id="titel"></h2><p id="chips"></p><p id="text"></p>
   <div id="kanaele"></div><p id="quelle"></p></div>
 </section>
-<section id="mehr" class="blatt">
+<section id="mehr" class="blatt" data-hb-zurueck="#reiter [data-reiter=programm]">
  <div id="suche"><button id="suchen" hidden>Wikimedia Commons und Internet Archive durchsuchen</button><p id="stand" role="status">Erst etwas aus dem Programm wählen.</p><div id="funde" class="karten"></div>
   <p><a id="ytsuche" target="_blank" rel="noopener" hidden>Auf YouTube suchen</a></p>
   <form id="eigen"><input id="link" type="url" placeholder="Video-Adresse einfügen" aria-label="Video-Adresse einfügen"><button>Merken</button></form></div>
@@ -37,7 +37,7 @@
   <label id="auto"><input type="checkbox" id="autowahl"> Freie Filme beim Ansehen behalten (nicht im Mobilfunk)</label>
   <ul id="filme"></ul><p id="belegt"></p><button type="button" id="leeren" hidden>Alle löschen</button>
 </section>
-<section id="design" class="blatt">
+<section id="design" class="blatt" data-hb-zurueck="#reiter [data-reiter=programm]">
  <h3>Hell oder dunkel (alle Apps)</h3><div class="wahlen" role="group" aria-label="Hell oder dunkel"><button type="button" data-aussehen="dunkel">Dunkel</button><button type="button" data-aussehen="hell">Hell</button><button type="button" data-aussehen="auto">Wie Handy</button></div>
  <h3>Rahmen</h3><div id="d-rahmen" class="wahlen"></div>
  <h3>Schrift auf dem Rahmen</h3><div id="d-schild" class="wahlen"></div>
@@ -47,5 +47,5 @@
 </section>
 <section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><input id="frage" type="search" placeholder="Suchen …" aria-label="Im Programm suchen"></div><div id="themen" role="group" aria-label="Thema" hidden></div><ol id="liste"></ol></section>
 </main>
-<script src="speicher.js?v=10"></script><script src="app.js?v=10"></script>
+<script src="speicher.js?v=11"></script><script src="app.js?v=11"></script>
 </body></html>
