@@ -187,23 +187,6 @@ function waehleGruppe(id) {
   for (const k of $('themen').children) k.setAttribute('aria-current', k.value === id);
 }
 
-// ---- Als App aufs Gerät
-let angebot = null;
-const eingerichtet = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-function appStand(fertig = eingerichtet()) {
-  $('app').hidden = DRIN || fertig;
-  $('appwort').textContent = 'Mit eigenem Symbol auf dem Startbildschirm. Videos brauchen weiter Internet.';
-}
-const wegZurApp = () => /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.'
-  : 'Im Menü des Browsers (⋮) „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.';
-async function richteEin() {
-  if (!angebot) { $('appwort').textContent = wegZurApp(); return; }
-  const a = angebot; angebot = null;
-  await a.prompt(); appStand((await a.userChoice).outcome === 'accepted');
-}
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); angebot = e; appStand(false); });
-addEventListener('appinstalled', () => { angebot = null; appStand(true); });
-
 // ---- Programm (die Liste)
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
@@ -307,7 +290,6 @@ $('gruppe').onclick = () => klappe($('themen').hidden);
 $('frage').oninput = () => { klappe(false); liste(); };
 addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
-$('einrichten').onclick = richteEin;
 $('autowahl').checked = Filme.auto();
 $('autowahl').onchange = () => Filme.setzeAuto($('autowahl').checked);
 $('leeren').onclick = async () => { if (confirm(`Alle gespeicherten Filme löschen (${mb(Filme.summe())})?`)) for (const f of [...Filme.alle()]) await Filme.loesche(f.kennung); };
@@ -328,7 +310,7 @@ function ausLink() {
 
 async function start() {
   for (const k of $('reiter').children) k.onclick = () => reiter(k.dataset.reiter);
-  baueDesign(); reiter('programm'); spiele(null); appStand();
+  baueDesign(); reiter('programm'); spiele(null);
   try {
     const p = await holen('programm.json');
     gruppen = p.gruppen; SENDUNGEN = p.sendungen; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
