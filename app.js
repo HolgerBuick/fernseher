@@ -193,7 +193,7 @@ const gruppenname = g => gruppen.find(x => x.id === g)?.name;
 const glatt = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 function liste() {
   const g = $('gruppe').value, f = glatt($('frage').value.trim());
-  sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 300);
+  sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 1500);
   $('liste').replaceChildren(...sichtbar.map(s => {
     const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };

@@ -3,8 +3,8 @@
 python3 tools/baue_programm.py          holt den Stand der Nachbarn von GitHub
 python3 tools/baue_programm.py --hier   nimmt die Ordner neben diesem
 
-Geschichte mit ausgewählten YouTube-Videos aus ChronoGlobe, Medizin (Namen) aus der Lern-App,
-Eigenes aus videos.json (dort trägt man Videos von Hand ein)."""
+Namen und Jahre kommen von den Nachbarn: Geschichte aus ChronoGlobe, Medizin aus der Lern-App.
+Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py)."""
 import json, os, sys, urllib.request
 HIER, WURZEL = '--hier' in sys.argv, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -13,26 +13,37 @@ def lies(projekt, pfad):
         return open(os.path.join(WURZEL, '..', projekt, pfad), encoding='utf-8').read()
     return urllib.request.urlopen(f'https://raw.githubusercontent.com/HolgerBuick/{projekt}/main/{pfad}', timeout=60).read().decode()
 
-def yt(ident, titel, von, sprache):
-    return {'q': 'youtube', 'id': ident, 'titel': titel or '', 'von': von or '', 'sprache': sprache}
-
 gruppen, sendungen = [], []
 
 def gruppe(ident, name):
     gruppen.append({'id': ident, 'name': name})
 
+def videos_aus(datei):
+    return json.load(open(os.path.join(WURZEL, datei), encoding='utf-8'))
+hand, gefunden = videos_aus('videos.json'), videos_aus('videos_gefunden.json')
+
 # ---- Geschichte: die ausgewählten Ereignisse, wie ChronoGlobe sie baut
 seite = lies('chronoglobe', 'index.html')
 daten = json.JSONDecoder().raw_decode(seite[seite.index('const DATEN=') + 12:])[0]
 gruppe('geschichte', 'Weltgeschichte')
-for d in sorted((d for d in daten if d.get('lp')), key=lambda d: d['jahr']):
-    videos = []
-    if d.get('video'):
-        videos.append(yt(d['video'], d.get('titel'), d.get('kanal'), 'de'))
-    if d['en'].get('video'):
-        videos.append(yt(d['en']['video'], d['en'].get('titel'), d['en'].get('kanal'), 'en'))
-    sendungen.append({'id': f"{d['lp']}/{d['id']}", 'gruppe': 'geschichte', 'name': d['name'], 'en': d['en']['name'],
-                      'jahr': d['jahr'], 'thema': d.get('thema', ''), 'text': d.get('text', ''), 'videos': videos})
+for d in sorted(daten, key=lambda d: d['jahr']):
+    sendungen.append({'id': f"{d.get('lp', 'chronoglobe')}/{d['id']}", 'gruppe': 'geschichte', 'name': d['name'], 'en': d['en']['name'],
+                      'jahr': d['jahr'], 'thema': d.get('thema', ''), 'text': d.get('text', ''), 'videos': []})
+
+# ---- Mehr Geschichte: die Einträge aus Wikidata, zu denen es hier ein Video gibt (ChronoGlobe zeigt keinen doppelt, der schon ausgewählt ist)
+schon = {d.get('q') for d in daten} | {d['name'] for d in daten}
+for kat, name in {'macht': 'Macht & Krieg', 'freiheit': 'Freiheit & Rechte', 'entdecken': 'Entdecken', 'wissen': 'Wissen & Erfinden', 'kunst': 'Bauen & Gestalten',
+                  'klang': 'Wort & Klang', 'glaube': 'Glauben & Denken', 'natur': 'Naturgewalten', 'technik': 'Technik & Verkehr', 'sport': 'Sport'}.items():
+    neu = []
+    for q, jahr, _, _, _, de, en, _, _, text, _, art, _, person in (z[:14] for z in json.loads(lies('chronoglobe', f'punkte/{kat}.json'))):
+        ident = 'chronoglobe/' + q.lower()
+        if q in schon or de in schon or not (ident in gefunden or ident in hand):
+            continue
+        schon.add(q)
+        neu.append({'id': ident, 'gruppe': kat, 'name': de or en, 'en': en or '', 'jahr': jahr, 'thema': art + (', geboren' if person else ''), 'text': text or '', 'videos': []})
+    if neu:
+        gruppe(kat, name)
+        sendungen += sorted(neu, key=lambda s: s['jahr'])
 
 # ---- Medizin: jeder Eintrag der Lern-App mit deutschem und englischem Namen (Videos sucht die App selbst)
 ORT = 'learning-app/datasets/'
@@ -51,13 +62,14 @@ for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['da
     for n in deutsch:
         sendungen.append({'id': f"{paket}/{n['id']}", 'gruppe': paket, 'name': n['name'], 'en': englisch.get(n['id'], ''), 'videos': []})
 
-# ---- Von Hand: {"paket/kennung": [{"q": "youtube"|"datei"|"archive", "id" oder "url", "titel", "von", "sprache"}]}
-hand = json.load(open(os.path.join(WURZEL, 'videos.json'), encoding='utf-8'))
+# ---- Videos: {"paket/kennung": [{"q": "youtube"|"datei"|"archive"|"commons", "id" oder "url", "titel", "von", "sprache"}]}
 nach = {s['id']: s for s in sendungen}
-for ident, videos in hand.items():
+auch = {f"{d.get('lp', 'chronoglobe')}/{d['id']}": 'chronoglobe/' + d['q'].lower() for d in daten if d.get('q')}   # ausgewählte Ereignisse, die auch in Wikidata stehen
+for ident in hand:
     if ident not in nach:
         sys.exit(f'videos.json: {ident} gibt es nicht')
-    nach[ident]['videos'] = videos + nach[ident]['videos']
+for ident, s in nach.items():
+    s['videos'] = hand.get(ident) or gefunden.get(ident) or gefunden.get(auch.get(ident)) or []
 
 with open(os.path.join(WURZEL, 'programm.json'), 'w', encoding='utf-8') as f:
     json.dump({'gruppen': gruppen, 'sendungen': sendungen}, f, ensure_ascii=False, separators=(',', ':'))

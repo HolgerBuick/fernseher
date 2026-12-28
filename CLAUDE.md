@@ -3,7 +3,7 @@
 - Entwickelt und veröffentlicht wird nur auf `main` (GitHub Pages). Keine weiteren Zweige.
 - Dauerhafte Erlaubnis des Besitzers: immer direkt auf `main` committen und pushen, ohne Rückfrage. Gibt eine Cloud-Sitzung einen `claude/…`-Zweig vor, diesen nicht verwenden und nicht hochschieben.
 - Code: `app.js`, `speicher.js` (Filme auf dem Gerät, Speicher `fernsehfilme`: nie mit `fernseher-` benennen, sonst räumt `sw.js` ihn weg), `style.css`, `index.html`. Ohne Bibliotheken.
-- Programm: `programm.json` ist erzeugt, nie von Hand ändern. Quellen: ChronoGlobe (Geschichte), Lern-App (Medizin), `videos.json` (von Hand). Neu bauen: `python3 tools/baue_programm.py` (mit `--hier` aus den Ordnern daneben).
+- Programm: `programm.json` ist erzeugt, nie von Hand ändern. Namen und Jahre kommen aus ChronoGlobe und der Lern-App, alle Videos stehen hier: `videos.json` (von Hand, geht vor) und `videos_gefunden.json` (automatisch nach Titeln zugeordnet, nicht geprüft; neu suchen: `tools/suche_videos.py`, den YouTube-Zugang ergänzt die Umgebung, nie einen Schlüssel einchecken). Neu bauen: `python3 tools/baue_programm.py` (mit `--hier` aus den Ordnern daneben).
 - Vor dem Push: `node tests/smoke.js`.
 - Bei Änderungen an App-Dateien oder am Programm die Version erhöhen (`?v=` in `index.html`, `SHELL` und Liste in `sw.js`).
 - Am Handy passt alles auf einen Bildschirm: Das Gerät steht oben, nur der Bereich darunter rollt. Design (Rahmen, Schild, Schrift) wählt man in der App (`DESIGN` in `app.js`).
@@ -11,7 +11,7 @@
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
 
 ## Gehört zum Baukasten
-Auch **Neues** zählt: Neue Ereignisse mit Video in ChronoGlobe und neue Begriffe in der Lern-App kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
+Auch **Neues** zählt: Neue Ereignisse in ChronoGlobe und neue Begriffe in der Lern-App kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
 Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren“, hell/dunkel): Sie sehen gleich aus und verhalten sich gleich, so auch der Lego-Knopf oben rechts (Klasse `bk-knopf`): dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
 
 `HolgerBuick/baukasten` verbindet die Apps (welche: dort `katalog.json`); Module sprechen nur mit ihm, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
