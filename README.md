@@ -2,7 +2,7 @@
 
 Ein Fernseher zum Lernen: **https://holgerbuick.github.io/fernseher/**
 
-- **Programm:** Weltgeschichte (die Ereignisse aus ChronoGlobe) und Medizin (die Begriffe der Lern-App).
+- **Programm:** Weltgeschichte (die Ereignisse aus ChronoGlobe) und Medizin (die Begriffe der Bücher im gemeinsamen Regal).
 - **Quellen:** YouTube, Wikimedia Commons (darunter freie Terra-X-Ausschnitte), Internet Archive (Lehrfilme, Wochenschauen, NASA), eigene Adressen (auch Vimeo, mp4, webm).
 - **Ohne Internet:** Freie Filme (Wikimedia Commons, Internet Archive, Videodateien) lassen sich aufs Gerät laden und dort wieder löschen; auf Wunsch geschieht das beim Ansehen. YouTube und Vimeo erlauben das nicht (`speicher.js`).
 - **Automatische Funde** sind als „nicht geprüft“ gekennzeichnet. Beim Internet Archive wird nur in ausgesuchten Sammlungen gesucht.

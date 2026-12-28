@@ -3,7 +3,7 @@
 python3 tools/baue_programm.py          holt den Stand der Nachbarn von GitHub
 python3 tools/baue_programm.py --hier   nimmt die Ordner neben diesem
 
-Namen und Jahre kommen von den Nachbarn: Geschichte aus ChronoGlobe, Medizin aus der Lern-App.
+Namen und Jahre kommen von den Nachbarn: Geschichte aus ChronoGlobe, Medizin aus dem gemeinsamen Regal (colab-knowledge-graph, buecher/).
 Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py)."""
 import json, os, sys, urllib.request
 HIER, WURZEL = '--hier' in sys.argv, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -45,18 +45,14 @@ for kat, name in {'macht': 'Macht & Krieg', 'freiheit': 'Freiheit & Rechte', 'en
         gruppe(kat, name)
         sendungen += sorted(neu, key=lambda s: s['jahr'])
 
-# ---- Medizin: jeder Eintrag der Lern-App mit deutschem und englischem Namen (Videos sucht die App selbst)
-ORT = 'learning-app/datasets/'
-NAMEN = {'cardiovascular-system': 'Herz und Kreislauf', 'cell-biology': 'Zelle', 'common-diseases': 'Krankheiten',
-         'digestive-system': 'Verdauung', 'endocrine-system': 'Hormone', 'immune-system': 'Immunsystem',
-         'muscular-system': 'Muskeln', 'nervous-system': 'Nerven', 'reproductive-system': 'Fortpflanzung',
-         'respiratory-system': 'Atmung', 'skeletal-system': 'Skelett', 'skin-and-senses': 'Haut und Sinne',
-         'urinary-system': 'Niere und Harnwege'}
+# ---- Medizin: Jedes Buch des Fachs im gemeinsamen Regal wird ein Sender (Videos sucht die App selbst)
+ORT = 'buecher/'
+OHNE = {'biochemistry'}      # hat im Fernseher noch keinen Sender
 for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['datasets']:
     paket = eintrag['file'][:-5]
-    if paket not in NAMEN or not eintrag.get('de'):
+    if eintrag['subject'] != 'koerper' or paket in OHNE:
         continue
-    gruppe(paket, NAMEN[paket])
+    gruppe(paket, eintrag['de']['short'])
     deutsch = json.loads(lies('colab-knowledge-graph', ORT + eintrag['de']['file']))['nodes']
     englisch = {n['id']: n['name'] for n in json.loads(lies('colab-knowledge-graph', ORT + eintrag['file']))['nodes']}
     for n in deutsch:
