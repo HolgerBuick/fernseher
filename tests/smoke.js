@@ -15,6 +15,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     const p = await browser.newPage({ viewport: { width: breite, height: hoehe }, serviceWorkers: 'block' });
     p.on('pageerror', e => fehler.push(e.message)); p.on('console', m => m.type() === 'error' && /Content Security|Uncaught/.test(m.text()) && fehler.push(m.text()));
     await p.route(/^https:/, r => { const u = r.request().url();
+      if (u.endsWith('probe.webm')) return r.fulfill({ body: Buffer.alloc(5000), contentType: 'video/webm', headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('commons.wikimedia.org/w/api')) return r.fulfill({ json: COMMONS, headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
@@ -33,21 +34,28 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.locator('#funde button').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
+    // Freier Film: beim Ansehen behalten, ohne Netz abspielen, löschen
+    await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('playing')));
+    await p.waitForSelector('#filme li'); assert((await p.textContent('#behalten')).includes('Auf dem Gerät'), 'behalten');
+    await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('ended'))); assert((await p.textContent('#behalten')).includes('Behalten'), 'Frage nach dem Film');
+    await p.context().setOffline(true); await p.locator('#filme .film').click(); await p.waitForFunction(() => document.querySelector('#bild video')?.src.startsWith('blob:')); await p.context().setOffline(false);
+    await p.locator('#filme li button:text("Löschen")').click(); await p.waitForSelector('#filme li', { state: 'detached' });
     // Unbekanntes Ding aus dem Baukasten: Name genügt
     await p.goto(ort + '#molekuele/atp?name=ATP'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'ATP'); assert(p.url().includes('name=ATP'));
     // Design: Rahmen und eigener Text, bleibt nach dem Neuladen
     await p.click('#reiter [data-reiter=design]'); await p.click('#d-rahmen button:text("Holz")'); await p.click('#d-schild button:text("Eigener Text")'); await p.fill('#d-text', 'Opas Fernseher'); await p.click('#d-schrift button:text("Schreibschrift")');
     await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' }); assert.strictEqual(await p.getAttribute('body', 'data-rahmen'), 'roehre'); assert.strictEqual(await p.textContent('#marke'), 'Opas Fernseher');
-    // App laden: ohne Angebot des Browsers steht die Anleitung da, mit Angebot der Knopf
-    await p.click('#reiter [data-reiter=mehr]'); assert(await p.locator('#app').isVisible(), 'App laden');
+    // Menü: der gemeinsame Block (menue.js); ohne Angebot des Browsers sagt der Knopf den Weg, mit Angebot fragt er
+    await p.click('#menuAuf'); await p.click('hb-menue .hb-inst'); assert((await p.textContent('hb-menue .hb-melde')).length > 10, 'Anleitung');
     await p.evaluate(() => dispatchEvent(Object.assign(new Event('beforeinstallprompt'), { prompt: async () => { window.gefragt = true; }, userChoice: Promise.resolve({ outcome: 'accepted' }) })));
-    await p.click('#einrichten'); await p.waitForFunction(() => window.gefragt && document.getElementById('app').hidden && document.getElementById('laden').hidden);
+    await p.click('hb-menue .hb-inst'); await p.waitForFunction(() => window.gefragt && document.querySelector('hb-menue .hb-inst').hidden);
+    await p.click('#menuZu');
     // Eigenes Video merken
     await p.click('#reiter [data-reiter=mehr]');
     await p.fill('#link', 'https://youtu.be/dQw4w9WgXcQ'); await p.click('#eigen button');
     assert((await p.locator('#bild iframe').getAttribute('src')).includes('dQw4w9WgXcQ'), 'Gemerktes läuft');
     await p.goto(ort + '#cardiovascular-system/heart'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'Herz');
-    assert((await p.locator('#bild iframe').getAttribute('src')).includes('archive.org/embed/HeartThe1950'));
+    assert((await p.locator('#bild video').getAttribute('src')).includes('Anatomie_des_Herzens'), 'freier Film zuerst');
     await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' });
     if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.reload(); await p.waitForTimeout(600); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` });
       await p.click('#reiter [data-reiter=design]'); await p.screenshot({ path: `${process.argv[2]}/design-${breite}.png` }); }
