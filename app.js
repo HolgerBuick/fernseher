@@ -5,6 +5,9 @@ const DRIN = parent !== window;
 const anSeite = (method, params = {}) => { if (DRIN) parent.postMessage({ jsonrpc: '2.0', method, params }, '*'); };
 document.body.classList.toggle('drin', DRIN);
 $('kasten').hidden = DRIN;
+// Im Baukasten fehlt die Leiste; das Menü ⋯ bleibt und rückt neben die Reiter (dort VERTRAG.md, „Gemeinsame Bedienung“)
+if (DRIN) $('reiter').append($('menuAuf'));
+const REITER = document.querySelectorAll('#reiter [data-reiter]');
 
 const YT = 'https://www.youtube-nocookie.com';
 let SENDUNGEN = [], nach = new Map(), jetzt = null, nummer = 0, suchlauf = 0, laeuft = null;
@@ -47,7 +50,7 @@ function baueDesign() {
 // ---- Bereiche unter dem Gerät
 function reiter(name) {
   document.body.dataset.reiter = name;
-  for (const k of $('reiter').children) k.setAttribute('aria-pressed', k.dataset.reiter === name);
+  for (const k of REITER) k.setAttribute('aria-pressed', k.dataset.reiter === name);
   if (name === 'programm') markiere();
 }
 
@@ -378,7 +381,7 @@ function ausLink() {
 }
 
 async function start() {
-  for (const k of $('reiter').children) k.onclick = () => reiter(k.dataset.reiter);
+  for (const k of REITER) k.onclick = () => reiter(k.dataset.reiter);
   baueDesign(); reiter('programm'); spiele(null);
   try {
     const p = await holen('programm.json');

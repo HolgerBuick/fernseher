@@ -9,7 +9,7 @@
 - Am Handy passt alles auf einen Bildschirm: Das Gerät steht oben, nur der Bereich darunter rollt. Design (Rahmen, Schild, Schrift) wählt man in der App (`DESIGN` in `app.js`).
 - Allgemein bleiben: Die App kennt Dinge nur als `paket/kennung` und Namen. Nichts fest auf Geschichte oder Medizin einbauen.
 - Werbefreie Quellen haben Vorrang, Deutsch vor Englisch. YouTube lässt sich über der Programmliste abschalten: Jede neue Funktion muss dann ohne YouTube gehen.
-- Im Baukasten ist die Leiste oben samt Menü ⋯ ausgeblendet: Einstellungen nie nur dort unterbringen.
+- Im Baukasten ist die Leiste oben ausgeblendet; das Menü ⋯ rückt neben die Reiter. Was das Programm filtert, steht sichtbar beim Programm, nicht im ⋯.
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
 
 ## Gehört zum Baukasten

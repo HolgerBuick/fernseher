@@ -96,6 +96,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.goto(ort + 'rahmen.html');
     const f = p.frameLocator('iframe'); await f.locator('#liste button').first().waitFor();
     assert(await f.locator('header').isHidden(), 'keine Leiste im Baukasten');
+    await f.locator('#menuAuf').click(); assert(await f.locator('#menue').isVisible() && await f.locator('hb-menue .hb-recht').isVisible(), 'Menü ⋯ im Baukasten'); await f.locator('#menuZu').click();
     for (const s of ['#ytwahl', '#nurvideo']) { assert(await f.locator(s).isVisible(), `${s} im Baukasten`); await f.locator(s).click(); }
     assert.strictEqual(await f.locator('#ytwahl').getAttribute('aria-pressed'), 'false');
     if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/baukasten.png` });
