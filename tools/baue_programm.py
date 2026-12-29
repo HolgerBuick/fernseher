@@ -15,6 +15,11 @@ def lies(projekt, pfad):
 
 gruppen, sendungen = [], []
 
+def weitere(name, en, *listen):
+    """Die anderen Namen aus den Büchern, deutsch und englisch: Unter ihnen findet die Suche dasselbe („Mauerfall“)."""
+    andere = [n for n in dict.fromkeys(n for l in listen for n in l or []) if n not in (name, en)]
+    return {'auch': andere} if andere else {}
+
 def gruppe(ident, name):
     gruppen.append({'id': ident, 'name': name})
 
@@ -28,7 +33,7 @@ daten = json.JSONDecoder().raw_decode(seite[seite.index('const DATEN=') + 12:])[
 gruppe('geschichte', 'Weltgeschichte')
 for d in sorted(daten, key=lambda d: d['jahr']):
     sendungen.append({'id': f"{d.get('lp', 'chronoglobe')}/{d['id']}", 'gruppe': 'geschichte', 'name': d['name'], 'en': d['en']['name'],
-                      'jahr': d['jahr'], 'thema': d.get('thema', ''), 'text': d.get('text', ''), 'videos': []})
+                      'jahr': d['jahr'], 'thema': d.get('thema', ''), 'text': d.get('text', ''), **weitere(d['name'], d['en']['name'], d.get('auch'), d['en'].get('auch')), 'videos': []})
 
 # ---- Mehr Geschichte: die Einträge aus Wikidata, zu denen es hier ein Video gibt (ChronoGlobe zeigt keinen doppelt, der schon ausgewählt ist)
 schon = {d.get('q') for d in daten} | {d['name'] for d in daten}
@@ -54,9 +59,10 @@ for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['da
         continue
     gruppe(paket, eintrag['de']['short'])
     deutsch = json.loads(lies('colab-knowledge-graph', ORT + eintrag['de']['file']))['nodes']
-    englisch = {n['id']: n['name'] for n in json.loads(lies('colab-knowledge-graph', ORT + eintrag['file']))['nodes']}
+    englisch = {n['id']: n for n in json.loads(lies('colab-knowledge-graph', ORT + eintrag['file']))['nodes']}
     for n in deutsch:
-        sendungen.append({'id': f"{paket}/{n['id']}", 'gruppe': paket, 'name': n['name'], 'en': englisch.get(n['id'], ''), 'videos': []})
+        e = englisch.get(n['id'], {'name': ''})
+        sendungen.append({'id': f"{paket}/{n['id']}", 'gruppe': paket, 'name': n['name'], 'en': e['name'], **weitere(n['name'], e['name'], n.get('synonyms'), e.get('synonyms')), 'videos': []})
 
 # ---- Videos: {"paket/kennung": [{"q": "youtube"|"datei"|"archive"|"commons", "id" oder "url", "titel", "von", "sprache"}]}
 nach = {s['id']: s for s in sendungen}

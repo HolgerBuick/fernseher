@@ -183,21 +183,22 @@ function klappe(auf) {
 function waehleGruppe(id) {
   const g = gruppen.find(x => x.id === id);
   if (!g) return;
-  $('gruppe').value = id; $('gruppenwort').textContent = g.name; $('frage').value = '';
+  $('gruppe').value = id; $('gruppenwort').textContent = g.name;
   for (const k of $('themen').children) k.setAttribute('aria-current', k.value === id);
 }
 
 // ---- Programm (die Liste)
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
-const glatt = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-const passt = f => s => glatt(s.name + ' ' + (s.en || '')).includes(f);
-// Im Baukasten gibt es nur dessen Suchfeld, es fragt hier mit (menue.js)
-window.hbSuche = text => { const f = glatt(text.trim()); return f ? SENDUNGEN.filter(passt(f)).sort((a, b) => a.name.length - b.name.length).slice(0, 20)
-  .map(s => ({ name: s.name, text: gruppenname(s.gruppe), id: s.id, tu: () => zeige(s, { los: true, melden: true }) })) : []; };
+// Suche (Lupe oben, menue.js; im Baukasten fragt dessen Suchfeld dasselbe): Name, englischer Name und die anderen Namen aus den Büchern
+const finde = hbRegister(() => SENDUNGEN, s => [s.name, s.en, ...s.auch ?? []]);
+let geladen = false;
+window.hbSuche = text => Object.assign(finde(text).map(({ ding: s, guete, auch }) => ({ name: s.name, id: s.id, guete, auch,
+  text: [s.jahr == null ? null : jahrText(s.jahr), gruppenname(s.gruppe)].filter(Boolean).join(' · '), tu: () => { waehleGruppe(s.gruppe); klappe(false); liste(); zeige(s, { los: true, melden: true }); } })), { laedt: !geladen });
+window.hbSuche.alles = true;
 function liste() {
-  const g = $('gruppe').value, f = glatt($('frage').value.trim());
-  sichtbar = SENDUNGEN.filter(s => f ? passt(f)(s) : s.gruppe === g).slice(0, 1500);
+  const g = $('gruppe').value;
+  sichtbar = SENDUNGEN.filter(s => s.gruppe === g);
   $('liste').replaceChildren(...sichtbar.map(s => {
     const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
@@ -291,7 +292,6 @@ $('eigen').onsubmit = e => {
   nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
 };
 $('gruppe').onclick = () => klappe($('themen').hidden);
-$('frage').oninput = () => { klappe(false); liste(); };
 addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
 $('autowahl').checked = Filme.auto();
@@ -317,8 +317,8 @@ async function start() {
   baueDesign(); reiter('programm'); spiele(null);
   try {
     const p = await holen('programm.json');
-    gruppen = p.gruppen; SENDUNGEN = p.sendungen; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
-  } catch { $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
+    gruppen = p.gruppen; SENDUNGEN = p.sendungen; geladen = true; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
+  } catch { geladen = true; $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
   $('themen').replaceChildren(...gruppen.map(g => el('button', { value: g.id, textContent: g.name, onclick: () => { waehleGruppe(g.id); klappe(false); liste(); $('liste').scrollTop = 0; $('gruppe').focus(); } })));
   waehleGruppe(gruppen[0]?.id);
   liste(); ausLink(); maleFilme();

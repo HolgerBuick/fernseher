@@ -16,3 +16,6 @@ Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren�
 
 `HolgerBuick/baukasten` verbindet die Apps (welche: dort `katalog.json`); Module sprechen nur mit ihm, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
 Von hier nutzt er die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.
+
+## Suche
+Die Lupe oben (`<hb-suche>` aus `menue.js`) und das Suchfeld des Baukastens fragen beide `window.hbSuche` und finden dasselbe. Die Namen darin baut `python3 tools/baue_programm.py` mit (`auch` in `programm.json`) aus den Büchern in `colab-knowledge-graph/buecher`; dort werden andere Namen gepflegt, nicht hier. Regeln: im Baukasten `VERTRAG.md`, „Ein Suchfeld für alles“.
