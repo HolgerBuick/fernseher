@@ -5,9 +5,9 @@
 <title>Fernseher</title>
 <meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte, Medizin und Wissen aus den Mediatheken, von Wikimedia Commons, dem Internet Archive und YouTube.">
 <meta name="theme-color" content="#0c0d12">
-<script src="aussehen.js?v=23"></script>
-<script src="menue.js?v=23"></script>
-<link rel="stylesheet" href="style.css?v=23"><link rel="manifest" href="manifest.webmanifest">
+<script src="aussehen.js?v=24"></script>
+<script src="menue.js?v=24"></script>
+<link rel="stylesheet" href="style.css?v=24"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body data-rahmen="heute" data-reiter="programm">
 <header><h1 class="hb-name">Fernseher</h1>
@@ -15,7 +15,6 @@
 <dialog id="menue" aria-label="Menü">
  <div class="kopf"><h2>Fernseher</h2><button type="button" class="hb-zu" id="menuZu" aria-label="Schließen">✕</button></div>
  <hb-menue name="Fernseher" recht="hinweise.html"></hb-menue>
- <label class="schalter"><input type="checkbox" id="ytwahl"> YouTube zeigen (bringt Werbung mit)</label>
  <p>Programm und Infos gehen auch ohne Internet, gespeicherte Filme auch (unter „Videos“). YouTube braucht eine Verbindung.</p>
 </dialog>
 <main>
@@ -46,7 +45,7 @@
  <h3>Schriftart</h3><div id="d-schrift" class="wahlen"></div>
  <h3>Knöpfe am Rahmen</h3><div id="d-knoepfe" class="wahlen"></div>
 </section>
-<section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><button type="button" id="bereich" aria-haspopup="true" aria-expanded="false" aria-controls="bereiche" hidden><span id="bereichwort">Alles</span></button><button type="button" id="nurvideo" aria-pressed="false" title="Nur Sendungen mit Video zeigen">Mit Video</button></div><div id="themen" role="group" aria-label="Thema" hidden></div><div id="bereiche" role="group" aria-label="Bereich" hidden></div><ol id="liste"></ol></section>
+<section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><button type="button" id="bereich" aria-haspopup="true" aria-expanded="false" aria-controls="bereiche" hidden><span id="bereichwort">Alles</span></button></div><div id="filter" role="group" aria-label="Filter"><button type="button" id="nurvideo" aria-pressed="false">Nur mit Video</button><button type="button" id="ytwahl" aria-pressed="true" title="YouTube bringt Werbung mit">YouTube zeigen</button></div><div id="themen" role="group" aria-label="Thema" hidden></div><div id="bereiche" role="group" aria-label="Bereich" hidden></div><ol id="liste"></ol></section>
 </main>
-<script src="speicher.js?v=23"></script><script src="app.js?v=23"></script>
+<script src="speicher.js?v=24"></script><script src="app.js?v=24"></script>
 </body></html>

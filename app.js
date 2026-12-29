@@ -240,7 +240,7 @@ function liste() {
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
     return el('li', {}, b);
   }));
-  if (gruppe.length && !sichtbar.length) $('liste').append(el('li', {}, el('p', {}, 'Hier hat nichts ein Video. Tipp auf „Mit Video“, um alles zu sehen.')));
+  if (gruppe.length && !sichtbar.length) $('liste').append(el('li', {}, el('p', {}, 'Hier hat nichts ein Video. Tipp auf „Nur mit Video“, um alles zu sehen.')));
   markiere();
 }
 function markiere() {
@@ -357,11 +357,11 @@ $('autowahl').onchange = () => Filme.setzeAuto($('autowahl').checked);
 $('leeren').onclick = async () => { if (confirm(`Alle gespeicherten Filme löschen (${mb(Filme.summe())})?`)) for (const f of [...Filme.alle()]) await Filme.loesche(f.kennung); };
 $('menuAuf').onclick = () => $('menue').showModal();
 $('menuZu').onclick = () => $('menue').close();
-$('ytwahl').checked = youtube;
-$('ytwahl').onchange = () => {
-  youtube = $('ytwahl').checked;
+$('ytwahl').setAttribute('aria-pressed', youtube);
+$('ytwahl').onclick = () => {
+  youtube = !youtube; $('ytwahl').setAttribute('aria-pressed', youtube);
   try { localStorage.setItem('fernseher:youtube', youtube ? 'an' : 'aus'); } catch { /* gilt bis zum Schließen */ }
-  liste();
+  klappe(false); liste();
   if (jetzt) zeige(jetzt);
 };
 

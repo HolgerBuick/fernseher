@@ -26,11 +26,11 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     assert(await p.locator('#bild iframe[src^="https://www.youtube-nocookie.com/embed/"], #bild video').count(), 'Video im Gerät');
     // YouTube abschaltbar: dann nirgends ein YouTube-Spieler, die anderen Videos bleiben
     const ohneYt = await p.locator('#liste em').count();
-    await p.click('#menuAuf'); await p.click('#ytwahl'); await p.click('#menuZu');
+    await p.click('#ytwahl');
     assert.strictEqual(await p.locator('#bild iframe[src*="youtube"]').count(), 0, 'kein YouTube');
     const rest = await p.locator('#liste em').count(); assert(rest > 0 && rest < ohneYt, `ohne YouTube bleiben Videos (${rest} von ${ohneYt})`);
     assert(await p.locator('#ytsuche').isHidden(), 'keine YouTube-Suche');
-    await p.click('#menuAuf'); await p.click('#ytwahl'); await p.click('#menuZu');
+    await p.click('#ytwahl');
     // „Mit Video“ und die Unterauswahl machen lange Listen kurz
     await p.click('#gruppe'); await p.click('#themen button:text("Nerven")');
     const alle = await p.locator('#liste button').count(); assert(alle > 400, `ganze Liste (${alle})`);
@@ -85,6 +85,20 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' });
     if (process.argv[2]) { await p.goto(ort + '#weltgeschichte-1900-1991/mauerfall'); await p.reload(); await p.waitForTimeout(600); await p.screenshot({ path: `${process.argv[2]}/tv-${breite}.png` });
       await p.click('#reiter [data-reiter=design]'); await p.screenshot({ path: `${process.argv[2]}/design-${breite}.png` }); }
+    await p.close();
+  }
+  // Im Baukasten fehlt die Leiste samt Menü ⋯: Die Schalter müssen trotzdem da und bedienbar sein
+  {
+    const p = await browser.newPage({ viewport: { width: 390, height: 700 }, serviceWorkers: 'block' });
+    p.on('pageerror', e => fehler.push(e.message));
+    await p.route(/^https:/, r => r.fulfill({ body: '', contentType: 'text/html' }));
+    await p.route(ort + 'rahmen.html', r => r.fulfill({ body: '<body style="margin:0"><iframe src="./" style="border:0;width:390px;height:700px"></iframe>', contentType: 'text/html' }));
+    await p.goto(ort + 'rahmen.html');
+    const f = p.frameLocator('iframe'); await f.locator('#liste button').first().waitFor();
+    assert(await f.locator('header').isHidden(), 'keine Leiste im Baukasten');
+    for (const s of ['#ytwahl', '#nurvideo']) { assert(await f.locator(s).isVisible(), `${s} im Baukasten`); await f.locator(s).click(); }
+    assert.strictEqual(await f.locator('#ytwahl').getAttribute('aria-pressed'), 'false');
+    if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/baukasten.png` });
     await p.close();
   }
   await browser.close(); server.close();
