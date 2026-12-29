@@ -6,7 +6,7 @@ import json, pathlib, re, unicodedata, urllib.error, urllib.parse, urllib.reques
 root = pathlib.Path(__file__).resolve().parent.parent; regal = root.parent/"colab-knowledge-graph"/"buecher"; cache = root/".cache"; cache.mkdir(exist_ok=True)
 KANAELE = {  # Reihenfolge = Vorrang
  "en": "osmosis NinjaNerdOfficial AlilaMedicalMedia armandohasudungan NucleusMedicalMedia khanacademymedicine zerotofinals Anatomyzone kenhub SpeedPharmacology amoebasisters professordaveexplains",
- "de": "AMBOSSDE DocMedicus"}
+ "de": "Studyflix DieMerkhilfe"}
 # Namen, die für sich allein in Titeln zu oft etwas anderes meinen
 ZU_ALLGEMEIN = set("""anatomy physiology system nervous muscle muscles nerve nerves tissue artery arteries vein veins disease diseases syndrome membrane receptor receptors protein proteins
  function structure process energy signal signals transport pressure volume growth repair control response chapter diagnosis therapy treatment symptoms medicine

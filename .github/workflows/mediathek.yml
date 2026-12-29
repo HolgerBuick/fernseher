@@ -1,0 +1,27 @@
+name: Mediathek auffrischen
+on:
+  schedule:
+    - cron: "43 4 * * 2"   # jeden Dienstag: Sendungen verschwinden mit der Zeit aus den Mediatheken
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: mediathek
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python3 tools/suche_mediathek.py && python3 tools/baue_programm.py
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install --no-save --no-package-lock playwright && npx playwright install --with-deps chromium
+      - run: node tests/smoke.js
+      - name: Speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos_mediathek.json reihen.json programm.json
+          git diff --cached --quiet || git commit -m "Mediathek aufgefrischt"
+          git pull --rebase origin main && git push origin HEAD:main

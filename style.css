@@ -69,3 +69,4 @@ html[data-theme=light] .blatt{background:#fffc}
 html[data-theme=light] :is(#reiter button[aria-pressed=true],#liste button[aria-current=true],#themen button[aria-current=true]){background:#fdefd3}
 html[data-theme=light] :is(#gehaeuse,#bild){--leise:#9aa0b8;--akzent:#ffb347;color:#eceef5}
 html[data-theme=light] [data-rahmen=weiss] #marke{color:#3a3f4d}
+.schalter{display:flex;gap:10px;align-items:center;min-height:44px}.schalter input{width:20px;height:20px;flex:none}

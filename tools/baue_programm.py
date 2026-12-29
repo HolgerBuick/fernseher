@@ -4,7 +4,8 @@ python3 tools/baue_programm.py          holt den Stand der Nachbarn von GitHub
 python3 tools/baue_programm.py --hier   nimmt die Ordner neben diesem
 
 Namen und Jahre kommen von den Nachbarn: Geschichte aus ChronoGlobe, Medizin aus dem gemeinsamen Regal (colab-knowledge-graph, buecher/).
-Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py), für die Medizin videos_medizin.json (tools/suche_medizin.py)."""
+Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py), für die Medizin videos_medizin.json (tools/suche_medizin.py), aus den Mediatheken videos_mediathek.json (tools/suche_mediathek.py).
+Reihenfolge je Eintrag: deutsch vor englisch, ohne YouTube (ohne Werbung) vor YouTube."""
 import json, os, sys, urllib.request
 HIER, WURZEL = '--hier' in sys.argv, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -25,7 +26,7 @@ def gruppe(ident, name):
 
 def videos_aus(datei):
     return json.load(open(os.path.join(WURZEL, datei), encoding='utf-8'))
-hand, gefunden, medizin = (videos_aus(n) for n in ('videos.json', 'videos_gefunden.json', 'videos_medizin.json'))
+hand, gefunden, medizin, mediathek = (videos_aus(n) for n in ('videos.json', 'videos_gefunden.json', 'videos_medizin.json', 'videos_mediathek.json'))
 
 # ---- Geschichte: die ausgewählten Ereignisse, wie ChronoGlobe sie baut
 seite = lies('chronoglobe', 'index.html')
@@ -70,7 +71,8 @@ for ident in hand:
     if ident not in nach:
         sys.exit(f'videos.json: {ident} gibt es nicht')
 for ident, s in nach.items():
-    s['videos'] = hand.get(ident) or gefunden.get(ident) or gefunden.get(auch.get(ident)) or medizin.get(ident) or []
+    eigene = hand.get(ident) or gefunden.get(ident) or gefunden.get(auch.get(ident)) or medizin.get(ident) or []
+    s['videos'] = sorted(eigene + mediathek.get(ident, []), key=lambda v: (v.get('sprache') not in (None, 'de'), v['q'] == 'youtube'))
 
 with open(os.path.join(WURZEL, 'programm.json'), 'w', encoding='utf-8') as f:
     json.dump({'gruppen': gruppen, 'sendungen': sendungen}, f, ensure_ascii=False, separators=(',', ':'))

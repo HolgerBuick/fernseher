@@ -17,12 +17,25 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.route(/^https:/, r => { const u = r.request().url();
       if (u.endsWith('probe.webm')) return r.fulfill({ body: Buffer.alloc(5000), contentType: 'video/webm', headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('commons.wikimedia.org/w/api')) return r.fulfill({ json: COMMONS, headers: { 'access-control-allow-origin': '*' } });
+      if (u.includes('mediathekviewweb')) return r.fulfill({ json: { result: { results: [{ topic: 'Visite', channel: 'NDR', title: 'Probe', url_video: 'https://x.test/probe.mp4' }] } }, headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
     await p.goto(ort); await p.waitForSelector('#liste button');
     assert(await p.locator("#kasten").isVisible(), "Baukasten-Knopf");
     await p.locator('#liste button:has(em)').first().click();
-    assert((await p.locator('#bild iframe').getAttribute('src')).startsWith('https://www.youtube-nocookie.com/embed/'), 'YouTube im Gerät');
+    assert(await p.locator('#bild iframe[src^="https://www.youtube-nocookie.com/embed/"], #bild video').count(), 'Video im Gerät');
+    // YouTube abschaltbar: dann nirgends ein YouTube-Spieler, die anderen Videos bleiben
+    const ohneYt = await p.locator('#liste em').count();
+    await p.click('#menuAuf'); await p.click('#ytwahl'); await p.click('#menuZu');
+    assert.strictEqual(await p.locator('#bild iframe[src*="youtube"]').count(), 0, 'kein YouTube');
+    const rest = await p.locator('#liste em').count(); assert(rest > 0 && rest < ohneYt, `ohne YouTube bleiben Videos (${rest} von ${ohneYt})`);
+    assert(await p.locator('#ytsuche').isHidden(), 'keine YouTube-Suche');
+    await p.click('#menuAuf'); await p.click('#ytwahl'); await p.click('#menuZu');
+    // Eigene Sender aus den Mediatheken
+    await p.click('#gruppe'); await p.click('#themen button:text("Gesundheit")'); await p.locator('#liste button').first().click();
+    assert((await p.locator('#bild video').getAttribute('src')).startsWith('https://'), 'Mediathek im Gerät');
+    assert((await p.textContent('#quelle')).includes('Bei Mediathek ansehen'), 'Sender genannt');
+    await p.click('#gruppe'); await p.click('#themen button:text("Weltgeschichte")');
     assert(await p.locator('#titel').textContent(), 'Titel');
     const [breit, hoch] = await p.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]); assert(breit <= breite && hoch <= hoehe, `alles auf einem Bildschirm (${breit}x${hoch} in ${breite}x${hoehe})`);
     for (const s of ['#gehaeuse', '#tasten', '#reiter']) { const k = await p.locator(s).boundingBox(); assert(k.y + k.height <= hoehe && k.x + k.width <= breite + 1, `${s} ganz sichtbar`); }
@@ -31,7 +44,8 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/themen-${breite}.png` });
     await p.click('#themen button:text("Verdauung")'); assert(await p.locator('#themen').isHidden() && await p.textContent('#gruppe') === 'Verdauung', 'Thema gewählt'); await p.locator('#liste button:not(:has(em))').first().click();
     await p.click('#reiter [data-reiter=mehr]'); await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
-    await p.locator('#funde button').first().click();
+    assert((await p.textContent('#funde')).includes('Mediathek'), 'Mediathek-Fund');
+    await p.locator('#funde button:has-text("Wikimedia")').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
     // Freier Film: beim Ansehen behalten, ohne Netz abspielen, löschen

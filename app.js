@@ -8,6 +8,10 @@ $('kasten').hidden = DRIN;
 
 const YT = 'https://www.youtube-nocookie.com';
 let SENDUNGEN = [], nach = new Map(), jetzt = null, nummer = 0, suchlauf = 0, laeuft = null;
+let MEDIATHEK_REIHEN = [];   // nur diese Reihen fragt die Suche in den Mediatheken (reihen.json)
+// YouTube bringt Werbung mit und lässt sich abschalten, je Gerät gemerkt
+let youtube = (() => { try { return localStorage.getItem('fernseher:youtube') !== 'aus'; } catch { return true; } })();
+const erlaubt = v => youtube || v.q !== 'youtube';
 
 // ---- Design: Rahmen und Schild, je Gerät gemerkt
 const DESIGN = {
@@ -51,7 +55,7 @@ function reiter(name) {
 const gemerkt = (() => { try { return JSON.parse(localStorage.getItem('fernseher:eigen')) || {}; } catch { return {}; } })();
 const schluessel = s => s.id || s.name;
 function videos(s) {
-  const l = (gemerkt[schluessel(s)] || []).concat(s.videos), schon = new Set(l.map(Filme.kennung));
+  const l = (gemerkt[schluessel(s)] || []).concat(s.videos).filter(erlaubt), schon = new Set(l.map(Filme.kennung));
   // Gespeichertes aus der Suche bleibt bei seinem Ding, auch ohne Netz
   return l.concat(Filme.alle().filter(f => f.ding && f.ding === s.id && !schon.has(f.kennung)).map(f => f.video));
 }
@@ -73,7 +77,7 @@ function ausAdresse(text) {
 
 const jahrText = j => j == null ? '' : j < 0 ? `${-j} v. Chr.` : String(j);
 const zeitstil = j => j == null || j >= 1990 ? 'heute' : j < 1890 ? 'gemaelde' : j < 1930 ? 'stummfilm' : j < 1968 ? 'roehre' : 'farbe';
-const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', datei: 'Videodatei' };
+const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', mediathek: 'Mediathek', datei: 'Videodatei' };
 const seite = v => v.seite || (v.q === 'youtube' ? `https://www.youtube.com/watch?v=${v.id}` : v.q === 'vimeo' ? `https://vimeo.com/${v.id}` : v.q === 'archive' ? `https://archive.org/details/${v.id}` : v.url);
 
 function el(tag, eigenschaften = {}, ...kinder) {
@@ -90,7 +94,7 @@ function spiele(v, los) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Dieses Video braucht Internet. Alles zum Nachlesen steht unter „Info“.'));
   } else if (!v) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Mehr“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
-  } else if (eigen || v.q === 'datei' || v.q === 'commons') {
+  } else if (eigen || ['datei', 'commons', 'mediathek'].includes(v.q)) {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, poster: v.vorschau || '' });
     if (!v.vorschau || !navigator.onLine) e.removeAttribute('poster');
     if (eigen) Filme.hole(v).then(u => { if (u && e.isConnected) e.src = u; else if (u) URL.revokeObjectURL(u); else if (laeuft === v) spiele(v, los); });
@@ -100,6 +104,8 @@ function spiele(v, los) {
       e.onplaying = () => { if (Filme.auto() && !Filme.mobil()) Filme.lade(v, ding, true).catch(() => {}); };
     }
     e.onended = () => { maleBehalten(true); zuEnde(); };
+    // Mediatheken nehmen Sendungen nach einiger Zeit heraus, manche gelten nur in Deutschland
+    e.onerror = () => { if (e.isConnected) $('stand').textContent = 'Dieses Video lässt sich gerade nicht abspielen. Unter „Info“ und „Videos“ gibt es vielleicht andere.'; };
   } else {
     const auto = los ? 'autoplay=1' : 'autoplay=0';
     const src = v.q === 'youtube' ? `${YT}/embed/${v.id}?enablejsapi=1&playsinline=1&${auto}`
@@ -156,12 +162,12 @@ function kanaele() {
 /** Eine Sendung einschalten. melden: von Hand gewählt, die Seite drumherum soll es erfahren. */
 function zeige(s, { los = false, melden = false } = {}) {
   jetzt = s; nummer = 0; suchlauf++;
-  $('angaben').hidden = false; $('nichts').hidden = true; $('ytsuche').hidden = false;
+  $('angaben').hidden = false; $('nichts').hidden = true;
   $('jahr').textContent = jahrText(s.jahr);
   $('titel').textContent = s.name;
   $('chips').textContent = [s.thema, gruppenname(s.gruppe)].filter(Boolean).join(' · ');
   $('text').textContent = s.text || '';
-  $('funde').replaceChildren(); $('stand').textContent = ''; $('suchen').hidden = false;
+  $('funde').replaceChildren(); $('stand').textContent = ''; $('suchen').hidden = false; $('ytsuche').hidden = !youtube;
   $('ytsuche').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + (s.jahr == null ? ' erklärt' : ' Doku'));
   $('link').value = '';
   const l = videos(s);
@@ -171,7 +177,7 @@ function zeige(s, { los = false, melden = false } = {}) {
   const raute = '#' + s.id + (s.gruppe ? '' : '?name=' + encodeURIComponent(s.name));
   if (location.hash.split('?')[0] !== raute.split('?')[0]) history.replaceState(null, '', raute);
   $('kasten').href = 'https://holgerbuick.github.io/baukasten/?apps=fernseher' + (s.id ? '#' + s.id : '');
-  if (melden && s.id) anSeite('gewaehlt', { id: s.id });
+  if (melden && s.id && !s.id.startsWith('mediathek/')) anSeite('gewaehlt', { id: s.id });
   if (!l.length && navigator.onLine) suche();
 }
 
@@ -191,7 +197,7 @@ function waehleGruppe(id) {
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
 // Suche (Lupe oben, menue.js; im Baukasten fragt dessen Suchfeld dasselbe): Name, englischer Name und die anderen Namen aus den Büchern
-const finde = hbRegister(() => SENDUNGEN, s => [s.name, s.en, ...s.auch ?? []]);
+const finde = hbRegister(() => DRIN ? SENDUNGEN.filter(s => !s.id.startsWith('mediathek/')) : SENDUNGEN, s => [s.name, s.en, ...s.auch ?? []]);
 let geladen = false;
 window.hbSuche = text => Object.assign(finde(text).map(({ ding: s, guete, auch }) => ({ name: s.name, id: s.id, guete, auch,
   text: [s.jahr == null ? null : jahrText(s.jahr), gruppenname(s.gruppe)].filter(Boolean).join(' · '), tu: () => { waehleGruppe(s.gruppe); klappe(false); liste(); zeige(s, { los: true, melden: true }); } })), { laedt: !geladen });
@@ -254,12 +260,24 @@ async function archiv(wort) {
   const j = await holen('https://archive.org/advancedsearch.php?' + p);
   return (j.response?.docs || []).map(d => ({ q: 'archive', id: d.identifier, vorschau: `https://archive.org/services/img/${encodeURIComponent(d.identifier)}`, titel: String(d.title), von: String(d.creator || '') }));
 }
+const passtReihe = (thema, muster) => muster.endsWith('*') ? thema.startsWith(muster.slice(0, -1)) : thema === muster;
+async function mediathek(wort) {
+  // Gesucht wird im Titel aller Sender; gezeigt werden nur die Wissensreihen
+  const j = await (await fetch('https://mediathekviewweb.de/api/query', { method: 'POST', headers: { 'content-type': 'text/plain' },
+    body: JSON.stringify({ queries: [{ fields: ['title'], query: wort }], sortBy: 'timestamp', sortOrder: 'desc', future: false, offset: 0, size: 300, duration_min: 150 }) })).json();
+  const schon = new Set();
+  return (j.result?.results || []).filter(x => MEDIATHEK_REIHEN.some(m => passtReihe(x.topic, m)) && !/audiodeskription|gebärden|hörfassung|klare sprache|trailer/i.test(x.title) && !['ORF', 'SRF'].includes(x.channel) && !schon.has(x.title) && schon.add(x.title))
+    .flatMap(x => {
+      const url = (x.url_video || x.url_video_low || '').replace('http://', 'https://'); if (!/^https:\/\/[^?]+\.mp4(\?|$)/.test(url)) return [];
+      return [{ q: 'mediathek', url, titel: x.title, von: `${x.topic} · ${x.channel.replace('.DE', '')}`, seite: x.url_website?.startsWith('http') ? x.url_website : undefined }];
+    }).slice(0, 8);
+}
 async function suche() {
   if (!jetzt) return;
   const lauf = ++suchlauf, s = jetzt, ohneKlammer = t => (t || '').replace(/\s*\(.*?\)/g, '').trim();
   const de = ohneKlammer(s.name), en = ohneKlammer(s.en);
   $('suchen').hidden = true; $('stand').textContent = 'Suche …';
-  const anfragen = [commons(de), ...(en && en !== de ? [commons(en)] : []), archiv(en || de)];
+  const anfragen = [mediathek(de), commons(de), ...(en && en !== de ? [commons(en)] : []), archiv(en || de)];
   const antworten = await Promise.allSettled(anfragen);
   if (lauf !== suchlauf) return;
   const da = new Set(), funde = antworten.flatMap(a => a.value || []).filter(v => !da.has(v.url || v.id) && da.add(v.url || v.id));
@@ -299,6 +317,13 @@ $('autowahl').onchange = () => Filme.setzeAuto($('autowahl').checked);
 $('leeren').onclick = async () => { if (confirm(`Alle gespeicherten Filme löschen (${mb(Filme.summe())})?`)) for (const f of [...Filme.alle()]) await Filme.loesche(f.kennung); };
 $('menuAuf').onclick = () => $('menue').showModal();
 $('menuZu').onclick = () => $('menue').close();
+$('ytwahl').checked = youtube;
+$('ytwahl').onchange = () => {
+  youtube = $('ytwahl').checked;
+  try { localStorage.setItem('fernseher:youtube', youtube ? 'an' : 'aus'); } catch { /* gilt bis zum Schließen */ }
+  liste();
+  if (jetzt) zeige(jetzt);
+};
 
 /** Die Adresse sagt, was laufen soll: #paket/kennung, dazu ?name=… für alles, was der Fernseher nicht selbst kennt. */
 function ausLink() {
@@ -319,6 +344,12 @@ async function start() {
     const p = await holen('programm.json');
     gruppen = p.gruppen; SENDUNGEN = p.sendungen; geladen = true; nach = new Map(SENDUNGEN.map(s => [s.id, s]));
   } catch { geladen = true; $('liste').textContent = 'Das Programm lässt sich gerade nicht laden.'; }
+  // Eigene Sender aus den Mediatheken, jede Woche neu
+  try {
+    const r = await holen('reihen.json');
+    MEDIATHEK_REIHEN = r.themen; gruppen = gruppen.concat(r.gruppen);
+    for (const s of r.sendungen) { SENDUNGEN.push(s); nach.set(s.id, s); }
+  } catch { /* dann ohne diese Sender */ }
   $('themen').replaceChildren(...gruppen.map(g => el('button', { value: g.id, textContent: g.name, onclick: () => { waehleGruppe(g.id); klappe(false); liste(); $('liste').scrollTop = 0; $('gruppe').focus(); } })));
   waehleGruppe(gruppen[0]?.id);
   liste(); ausLink(); maleFilme();

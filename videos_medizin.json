@@ -15,9 +15,11 @@
   {"q": "youtube", "id": "zg61a3BoR8Y", "titel": "Immunology | Antibody Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
  ],
  "biochemistry/bc_carbs": [
+  {"q": "youtube", "id": "szus13YZifE", "titel": "Kohlenhydrate 1 - Aufbau, Strukturformeln & Ablauf Energieherstellung einfach erklärt - Genetik", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "jQi84TnstI4", "titel": "Carbohydrates & sugars - biochemistry", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
  "biochemistry/bc_enzymes": [
+  {"q": "youtube", "id": "v3GCziCT9bk", "titel": "Enzyme | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "qgVFkRn8f10", "titel": "Enzymes (Updated)", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "biochemistry/bilirubin": [
@@ -28,6 +30,9 @@
  ],
  "biochemistry/bioenergetics": [
   {"q": "youtube", "id": "P2WD9jFePwo", "titel": "Bioenergetics: The transformation of free energy in living systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/brain": [
+  {"q": "youtube", "id": "y7ou0mmnMRg", "titel": "Gehirn - Aufbau & Funktion - unser unglaubliches, komplexes Denkorgan | Allgemeinwissen 2", "von": "Die Merkhilfe", "sprache": "de"}
  ],
  "biochemistry/calcium": [
   {"q": "youtube", "id": "_gD5XWvONik", "titel": "Calcium Disorders | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
@@ -80,10 +85,14 @@
  "biochemistry/fed_state": [
   {"q": "youtube", "id": "ZEm8cxKaas8", "titel": "Fed State", "von": "Armando Hasudungan", "sprache": "en"}
  ],
+ "biochemistry/functional_groups": [
+  {"q": "youtube", "id": "9m9Dv5ICwC4", "titel": "Funktionelle Gruppen - Übersicht, Tabelle & Erklärung | Studyflix", "von": "Studyflix", "sprache": "de"}
+ ],
  "biochemistry/g_protein": [
   {"q": "youtube", "id": "FD3oksR-bhk", "titel": "G Protein Signalling", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "biochemistry/genetic_code": [
+  {"q": "youtube", "id": "oPF_JTJ_7no", "titel": "Genetischer Code | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "DvgHLz7aoSg", "titel": "The Genetic Code", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "biochemistry/gibbs_energy": [
@@ -105,6 +114,7 @@
   {"q": "youtube", "id": "2XBVUKn_I5w", "titel": "Glycogen metabolism", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
  "biochemistry/glycolysis": [
+  {"q": "youtube", "id": "El7b-LAvzsQ", "titel": "Glykolyse einfach erklärt - Ablauf, Phasen, Eigenschaften - Stoffwechsel & Stoffabbau - Zellatmung", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "gggC9vctvBQ", "titel": "Metabolism | Glycolysis", "von": "Ninja Nerd", "sprache": "en"}
  ],
  "biochemistry/glycoprotein": [
@@ -124,6 +134,9 @@
  ],
  "biochemistry/insulin": [
   {"q": "youtube", "id": "1c6a0BNsyek", "titel": "Insulin and Glucagon Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/ionic_bond": [
+  {"q": "youtube", "id": "eNW2iP6B4rc", "titel": "Bindungstypen - Metallbindung, Ionenbindung, Elektronenpaarbindung einfach erklärt - Chemie", "von": "Die Merkhilfe", "sprache": "de"}
  ],
  "biochemistry/jaundice": [
   {"q": "youtube", "id": "gIACp5js4MU", "titel": "Jaundice - causes, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
@@ -155,6 +168,9 @@
  "biochemistry/membrane": [
   {"q": "youtube", "id": "iYG_GH1EdEc", "titel": "Cell Membrane Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
  ],
+ "biochemistry/mutation": [
+  {"q": "youtube", "id": "4fEK2WRp0Cs", "titel": "Frameshift-Mutation / Leserastermutation - Definition, Erklärung, Ablauf, Merkmale & Folgen -Genetik", "von": "Die Merkhilfe", "sprache": "de"}
+ ],
  "biochemistry/myosin": [
   {"q": "youtube", "id": "vv6WBeqw2Nc", "titel": "Calcium puts myosin to work | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
  ],
@@ -167,6 +183,9 @@
  "biochemistry/peptide_bond": [
   {"q": "youtube", "id": "LJvpGcSwWbg", "titel": "The Peptide Bond: Formation and Cleavage", "von": "khanacademymedicine", "sprache": "en"}
  ],
+ "biochemistry/ph_value": [
+  {"q": "youtube", "id": "15BWK3Bwf_k", "titel": "pH-Wert - Beispiel, Ionenprodukt & Autoprotolyse des Wassers einfach erklärt - Anorganische Chemie", "von": "Die Merkhilfe", "sprache": "de"}
+ ],
  "biochemistry/phenylketonuria": [
   {"q": "youtube", "id": "HYg0Id-C0uQ", "titel": "Phenylketonuria - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
@@ -175,6 +194,9 @@
  ],
  "biochemistry/phosphorylation": [
   {"q": "youtube", "id": "d24GaPv6DkA", "titel": "Regulation of Oxidative Phosphorylation", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/pka_value": [
+  {"q": "youtube", "id": "h1kuzqcDYFs", "titel": "Der pKs Wert - Säurestärke, Berechnung, Herleitung", "von": "Studyflix", "sprache": "de"}
  ],
  "biochemistry/ppp": [
   {"q": "youtube", "id": "EP_E-7jPnNs", "titel": "Pentose phosphate pathway - Cyclic structures and anomers | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
@@ -191,8 +213,14 @@
  "biochemistry/red_blood_cell": [
   {"q": "youtube", "id": "W9kGIaGG5Lc", "titel": "Red Blood Cell Life Cycle and Disorders, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
+ "biochemistry/redox_reaction": [
+  {"q": "youtube", "id": "LMSkjSYf1NA", "titel": "Redoxreaktion einfach erklärt | Studyflix", "von": "Studyflix", "sprache": "de"}
+ ],
  "biochemistry/replication": [
   {"q": "youtube", "id": "J4BN4dARpio", "titel": "Viral replication: lytic vs lysogenic | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/respiratory_chain": [
+  {"q": "youtube", "id": "M60vuMopRk4", "titel": "Atmungskette | Studyflix", "von": "Studyflix", "sprache": "de"}
  ],
  "biochemistry/serotonin": [
   {"q": "youtube", "id": "4D3IlIcqny4", "titel": "Serotonin and Treatments for Depression, Animation.", "von": "Alila Medical Media", "sprache": "en"}
@@ -201,6 +229,7 @@
   {"q": "youtube", "id": "aRyisY4cvlg", "titel": "Skeletal muscle anatomy: Layers, structure and quiz", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
  ],
  "biochemistry/sodium_potassium_pump": [
+  {"q": "youtube", "id": "Lzdr4qAPv40", "titel": "Natrium-Kalium-Pumpe | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "biochemistry/starch": [
@@ -210,15 +239,18 @@
   {"q": "youtube", "id": "OVv8mLCS1kU", "titel": "Cholesterol Pharmacology: Statins and More", "von": "Professor Dave Explains", "sprache": "en"}
  ],
  "biochemistry/tca_cycle": [
+  {"q": "youtube", "id": "O2QoQ4zRrhQ", "titel": "Citratzyklus | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "e6dpcBpUNTY", "titel": "Regulation of Krebs / Citric Acid Cycle", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "biochemistry/thyroid_hormones": [
   {"q": "youtube", "id": "AQHYiZ0kMlI", "titel": "Understanding Thyroid Hormones", "von": "Zero To Finals", "sprache": "en"}
  ],
  "biochemistry/transcription": [
+  {"q": "youtube", "id": "OS_9GPrBR0E", "titel": "Transkription (Biologie) | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "icUBgcwp8QE", "titel": "Transcription 2", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "biochemistry/translation": [
+  {"q": "youtube", "id": "BxtpgsgHsMU", "titel": "Translation (Biologie) | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "lGxlWf6WpD8", "titel": "Protein Translation", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "biochemistry/triglyceride": [
@@ -232,6 +264,9 @@
  ],
  "biochemistry/vitamin_d": [
   {"q": "youtube", "id": "hHFD62SqJ9M", "titel": "Vitamin D for respiratory infections: Coronavirus Pandemic—Daily Report with Rishi Desai, MD, MPH", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/water": [
+  {"q": "youtube", "id": "YEW9QZOIn2U", "titel": "Rohstoff Wasser - Süßwasser Vorkommen, Verbrauch, Nutzung, Virtuelles Wasser & Wasserfußabdruck", "von": "Die Merkhilfe", "sprache": "de"}
  ],
  "cardiovascular-system/ace": [
   {"q": "youtube", "id": "4NYVBtt0ioI", "titel": "Angiotensin-Converting Enzyme Inhibitors (ACE Inhibitors)", "von": "Professor Dave Explains", "sprache": "en"}
@@ -486,7 +521,11 @@
   {"q": "youtube", "id": "BbA-pHyirzo", "titel": "Chromosome Structure and Organization", "von": "Professor Dave Explains", "sprache": "en"}
  ],
  "cell-biology/citric_acid_cycle": [
+  {"q": "youtube", "id": "O2QoQ4zRrhQ", "titel": "Citratzyklus | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "e6dpcBpUNTY", "titel": "Regulation of Krebs / Citric Acid Cycle", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/crossing_over": [
+  {"q": "youtube", "id": "n8D_VeRufFE", "titel": "Crossing Over Biologie, Genetik", "von": "Studyflix", "sprache": "de"}
  ],
  "cell-biology/cytoskeleton": [
   {"q": "youtube", "id": "Msn9eOa2i8I", "titel": "Cytoskeleton Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
@@ -501,12 +540,14 @@
   {"q": "youtube", "id": "hV6kEzznAxI", "titel": "Cytoskeleton and elastin disorders: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
  "cell-biology/electron_transport_chain": [
+  {"q": "youtube", "id": "M60vuMopRk4", "titel": "Atmungskette | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "AsD0hOkVZXU", "titel": "Metabolism | Electron Transport Chain: Overview", "von": "Ninja Nerd", "sprache": "en"}
  ],
  "cell-biology/endocytosis": [
   {"q": "youtube", "id": "HH15WRWV7J4", "titel": "Endocytosis", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/endoplasmic_reticulum": [
+  {"q": "youtube", "id": "LN7MJ4ZGCaQ", "titel": "Endoplasmatisches Retikulum - Aufbau und Funktion", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "b8dsY589_dU", "titel": "Endoplasmic Reticulum", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/enzyme": [
@@ -528,9 +569,11 @@
   {"q": "youtube", "id": "ebIpkw3XapE", "titel": "Gene Expression and Regulation", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "cell-biology/genetic_code": [
+  {"q": "youtube", "id": "oPF_JTJ_7no", "titel": "Genetischer Code | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "DvgHLz7aoSg", "titel": "The Genetic Code", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "cell-biology/glycolysis": [
+  {"q": "youtube", "id": "El7b-LAvzsQ", "titel": "Glykolyse einfach erklärt - Ablauf, Phasen, Eigenschaften - Stoffwechsel & Stoffabbau - Zellatmung", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "gggC9vctvBQ", "titel": "Metabolism | Glycolysis", "von": "Ninja Nerd", "sprache": "en"}
  ],
  "cell-biology/golgi_apparatus": [
@@ -549,12 +592,14 @@
   {"q": "youtube", "id": "fhOfm1_cXoU", "titel": "Lysosome Explained: Structure, Function, Autophagy & Clinical Correlates", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/meiosis": [
+  {"q": "youtube", "id": "4NQZs4jKs4M", "titel": "Meiose einfach erklärt | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "DnUgs16kyho", "titel": "Meiosis, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
  "cell-biology/membrane_fluidity": [
   {"q": "youtube", "id": "BWQCAsM-CF4", "titel": "Cell membrane fluidity | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "cell-biology/membrane_potential_topic": [
+  {"q": "youtube", "id": "NL8mQhz1CXo", "titel": "Membranpotential einfach erklärt!", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "MplWXZTOk6o", "titel": "Membrane Potential, Equilibrium Potential and Resting Potential, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
  "cell-biology/membrane_proteins": [
@@ -567,6 +612,7 @@
   {"q": "youtube", "id": "xiXlgv9B8to", "titel": "Microscopy Explained | Light, Phase Contrast, Fluorescence & Electron Microscopy", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/mitosis": [
+  {"q": "youtube", "id": "aJ8Eto-KjEY", "titel": "Mitose einfach erklärt - Zellteilung 1 - Zellzyklus, Ablauf, Phasen & Zusammenfassung - Genetik", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "ShEzlXZPpPM", "titel": "Mitosis (UPDATED 2026)", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "cell-biology/myosin": [
@@ -611,25 +657,36 @@
  "cell-biology/plasma_membrane": [
   {"q": "youtube", "id": "K0HDlWx4Xxk", "titel": "The cell membrane (plasma membrane structure, function and components)", "von": "Armando Hasudungan", "sprache": "en"}
  ],
+ "cell-biology/pre_mrna_processing": [
+  {"q": "youtube", "id": "a5zTXS1_2g8", "titel": "RNA-Prozessierung | Studyflix", "von": "Studyflix", "sprache": "de"}
+ ],
+ "cell-biology/prokaryote": [
+  {"q": "youtube", "id": "x3Naj4WZg7E", "titel": "Eukaryotische & Prokaryotische Zelle - Aufbau, Unterschiede & Funktionen einfach erklärt - Genetik", "von": "Die Merkhilfe", "sprache": "de"}
+ ],
  "cell-biology/red_blood_cell": [
   {"q": "youtube", "id": "W9kGIaGG5Lc", "titel": "Red Blood Cell Life Cycle and Disorders, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
  "cell-biology/replication": [
+  {"q": "youtube", "id": "rYFS4kvMAVI", "titel": "DNA Replikation einfach erklärt!", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "iYFiV855MdM", "titel": "DNA replication", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/resting_potential": [
+  {"q": "youtube", "id": "whqlo6CQjAQ", "titel": "Ruhepotential | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "4htSVI5E9AQ", "titel": "Neuron resting potential description | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "cell-biology/senescence": [
   {"q": "youtube", "id": "Egy--doiBF0", "titel": "Cell fates - Division, Senescence and Death", "von": "Armando Hasudungan", "sprache": "en"}
  ],
  "cell-biology/sodium_potassium_pump": [
+  {"q": "youtube", "id": "Lzdr4qAPv40", "titel": "Natrium-Kalium-Pumpe | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "cell-biology/transcription": [
+  {"q": "youtube", "id": "OS_9GPrBR0E", "titel": "Transkription (Biologie) | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "icUBgcwp8QE", "titel": "Transcription 2", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "cell-biology/translation": [
+  {"q": "youtube", "id": "BxtpgsgHsMU", "titel": "Translation (Biologie) | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "lGxlWf6WpD8", "titel": "Protein Translation", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "cell-biology/triglyceride": [
@@ -1461,6 +1518,7 @@
   {"q": "youtube", "id": "wXzPqXP2WVE", "titel": "B Cells and Antibodies (Humoral Immunity)", "von": "Professor Dave Explains", "sprache": "en"}
  ],
  "immune-system/bacteria": [
+  {"q": "youtube", "id": "frt-OOFyA2M", "titel": "Bakterien - Bau & Vermehrung einfach erklärt - Genetik / Zytologie", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "ORB866QSGv8", "titel": "Bacteria (Updated)", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "immune-system/basophils": [
@@ -1589,11 +1647,17 @@
  "immune-system/parasites": [
   {"q": "youtube", "id": "LSqiJozPpF0", "titel": "Parasites Overview", "von": "Armando Hasudungan", "sprache": "en"}
  ],
+ "immune-system/pathogens": [
+  {"q": "youtube", "id": "Se-4tBoEGTk", "titel": "Prionen - Krankheitserreger - Proteine einfach erklärt - Schäden & Anormale Konformation - Genetik", "von": "Die Merkhilfe", "sprache": "de"}
+ ],
  "immune-system/pattern_recognition": [
   {"q": "youtube", "id": "s-hpdPTjHzc", "titel": "Pattern Recognition Receptors", "von": "Professor Dave Explains", "sprache": "en"}
  ],
  "immune-system/peripheral_tolerance": [
   {"q": "youtube", "id": "jpL3wCxS-BM", "titel": "Peripheral Tolerance- causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/prions": [
+  {"q": "youtube", "id": "Se-4tBoEGTk", "titel": "Prionen - Krankheitserreger - Proteine einfach erklärt - Schäden & Anormale Konformation - Genetik", "von": "Die Merkhilfe", "sprache": "de"}
  ],
  "immune-system/rheumatoid_arthritis": [
   {"q": "youtube", "id": "DpgX9PPcQWA", "titel": "Rheumatoid Arthritis, Animation", "von": "Alila Medical Media", "sprache": "en"}
@@ -1931,6 +1995,9 @@
  "nervous-system/brachial_plexus": [
   {"q": "youtube", "id": "VdiFNYdIo1o", "titel": "Brachial Plexus - Branches - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
  ],
+ "nervous-system/brain": [
+  {"q": "youtube", "id": "y7ou0mmnMRg", "titel": "Gehirn - Aufbau & Funktion - unser unglaubliches, komplexes Denkorgan | Allgemeinwissen 2", "von": "Die Merkhilfe", "sprache": "de"}
+ ],
  "nervous-system/brainstem": [
   {"q": "youtube", "id": "MxDP1B5mKWA", "titel": "Brainstem | Organ Systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
  ],
@@ -2058,6 +2125,7 @@
   {"q": "youtube", "id": "Wru7UCHlbFU", "titel": "Musculocutaneous Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
  ],
  "nervous-system/nervous_system": [
+  {"q": "youtube", "id": "tFhH6CJYSqw", "titel": "Nervensystem | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "RNLceVI8jcc", "titel": "Nervous System", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "nervous-system/neuromuscular_junction": [
@@ -2093,6 +2161,9 @@
  "nervous-system/pns": [
   {"q": "youtube", "id": "zvno6Mer-oE", "titel": "Peripheral nervous system: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
+ "nervous-system/pons": [
+  {"q": "youtube", "id": "S9dfTdQQQGA", "titel": "Brückenschaltung (Wheatstone Brücke) und Spannungsteiler berechnen", "von": "Studyflix", "sprache": "de"}
+ ],
  "nervous-system/posterior_pituitary": [
   {"q": "youtube", "id": "13yGwDAvbQI", "titel": "Endocrinology | Hypothalamus: Posterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
  ],
@@ -2118,6 +2189,7 @@
   {"q": "youtube", "id": "TBfsnFOdTHU", "titel": "Spinal Cord Injury, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
  "nervous-system/synapse": [
+  {"q": "youtube", "id": "W_fzNy0qaj0", "titel": "Synapse | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "i-XwPjN3ZtI", "titel": "Synapse Structure - Neuroanatomy Basics", "von": "AnatomyZone", "sprache": "en"}
  ],
  "nervous-system/temporal_lobe": [
@@ -2147,7 +2219,11 @@
  "reproductive-system/cleavage": [
   {"q": "youtube", "id": "P49nfNOzIy0", "titel": "Cleavage of Carbon-Carbon Bonds With Periodic Acid", "von": "Professor Dave Explains", "sprache": "en"}
  ],
+ "reproductive-system/crossing_over": [
+  {"q": "youtube", "id": "n8D_VeRufFE", "titel": "Crossing Over Biologie, Genetik", "von": "Studyflix", "sprache": "de"}
+ ],
  "reproductive-system/down_syndrome": [
+  {"q": "youtube", "id": "u5IOkyRm3Fo", "titel": "Down Syndrom / Trisomie 21 - Definition, Merkmale, Ursachen & Formen & Unterscheidungen - Genetik", "von": "Die Merkhilfe", "sprache": "de"},
   {"q": "youtube", "id": "EKtO9DlEgjA", "titel": "Down syndrome (Trisomy 21) - causes, symptoms, diagnosis, & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
  ],
  "reproductive-system/ductus_arteriosus": [
@@ -2205,6 +2281,7 @@
   {"q": "youtube", "id": "uA7Xny276sk", "titel": "Reproductive cycle graph - Luteal phase | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
  ],
  "reproductive-system/meiosis": [
+  {"q": "youtube", "id": "4NQZs4jKs4M", "titel": "Meiose einfach erklärt | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "DnUgs16kyho", "titel": "Meiosis, Animation", "von": "Alila Medical Media", "sprache": "en"}
  ],
  "reproductive-system/menopause": [
@@ -2841,6 +2918,7 @@
   {"q": "youtube", "id": "9-bNe-7aPdA", "titel": "Renal cortex: structure and function (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
  ],
  "urinary-system/renal_na_k_atpase": [
+  {"q": "youtube", "id": "Lzdr4qAPv40", "titel": "Natrium-Kalium-Pumpe | Studyflix", "von": "Studyflix", "sprache": "de"},
   {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
  ],
  "urinary-system/siadh": [
