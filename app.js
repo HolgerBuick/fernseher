@@ -182,15 +182,43 @@ function zeige(s, { los = false, melden = false } = {}) {
 }
 
 // ---- Themenwahl (eigenes Aufklappfeld; das des Geräts passt nicht zum Fernseher)
-function klappe(auf) {
-  $('themen').hidden = !auf; $('liste').hidden = auf; $('gruppe').setAttribute('aria-expanded', auf);
-  if (auf) $('themen').querySelector('[aria-current=true]')?.focus(); else markiere();
+function klappe(auf, feld = 'themen') {
+  for (const [f, k] of [['themen', 'gruppe'], ['bereiche', 'bereich']]) { $(f).hidden = !(auf && f === feld); $(k).setAttribute('aria-expanded', auf && f === feld); }
+  $('liste').hidden = auf;
+  if (auf) $(feld).querySelector('[aria-current=true]')?.focus(); else markiere();
 }
 function waehleGruppe(id) {
   const g = gruppen.find(x => x.id === id);
   if (!g) return;
+  const anders = $('gruppe').value !== id;
   $('gruppe').value = id; $('gruppenwort').textContent = g.name;
   for (const k of $('themen').children) k.setAttribute('aria-current', k.value === id);
+  if (anders) waehleBereich('');
+}
+
+// ---- Unterauswahl und „Mit Video“: machen lange Listen kurz
+let bereich = '', nurVideo = (() => { try { return localStorage.getItem('fernseher:nurvideo') === 'an'; } catch { return false; } })();
+/** Wo eine Sendung in ihrer Gruppe steht: die Gliederung aus dem Programm, sonst ihr Thema. */
+const pfad = s => s.unter || (s.thema ? [s.thema.replace(/, geboren$/, '')] : []);
+const imBereich = s => !bereich || pfad(s).join('\n') === bereich || pfad(s).join('\n').startsWith(bereich + '\n');
+function waehleBereich(wert) {
+  bereich = wert;
+  $('bereichwort').textContent = wert ? wert.split('\n').at(-1) : 'Alles';
+}
+function baueBereiche() {
+  const alle = SENDUNGEN.filter(s => s.gruppe === $('gruppe').value && (!nurVideo || videos(s).length)), zahl = new Map();
+  for (const s of alle) pfad(s).forEach((_, i, p) => { const k = p.slice(0, i + 1).join('\n'); zahl.set(k, (zahl.get(k) || 0) + 1); });
+  let l = [...zahl.keys()];
+  // Gliederung in ihrer Reihenfolge (Kinder unter den Eltern), bloße Themen nach dem Alphabet
+  if (alle.some(s => s.unter)) { const oben = [...new Set(l.map(k => k.split('\n')[0]))]; l = oben.flatMap(o => l.filter(k => k === o || k.startsWith(o + '\n'))); }
+  else l.sort((a, b) => a.localeCompare(b, 'de'));
+  $('bereiche').replaceChildren(...['', ...l].map(k => {
+    const teile = k.split('\n');
+    const b = el('button', { type: 'button', className: teile.length > 1 ? 'tief' : '', onclick: () => { waehleBereich(k); klappe(false); liste(); $('liste').scrollTop = 0; markiere(); $('bereich').focus(); } },
+      el('span', {}, k ? teile.at(-1) : 'Alles'), el('small', {}, String(k ? zahl.get(k) : alle.length)));
+    b.setAttribute('aria-current', k === bereich);
+    return b;
+  }));
 }
 
 // ---- Programm (die Liste)
@@ -200,16 +228,19 @@ const gruppenname = g => gruppen.find(x => x.id === g)?.name;
 const finde = hbRegister(() => DRIN ? SENDUNGEN.filter(s => !s.id.startsWith('mediathek/')) : SENDUNGEN, s => [s.name, s.en, ...s.auch ?? []]);
 let geladen = false;
 window.hbSuche = text => Object.assign(finde(text).map(({ ding: s, guete, auch }) => ({ name: s.name, id: s.id, guete, auch,
-  text: [s.jahr == null ? null : jahrText(s.jahr), gruppenname(s.gruppe)].filter(Boolean).join(' · '), tu: () => { waehleGruppe(s.gruppe); klappe(false); liste(); zeige(s, { los: true, melden: true }); } })), { laedt: !geladen });
+  text: [s.jahr == null ? null : jahrText(s.jahr), gruppenname(s.gruppe)].filter(Boolean).join(' · '), tu: () => { waehleGruppe(s.gruppe); if (!imBereich(s)) waehleBereich(''); klappe(false); liste(); zeige(s, { los: true, melden: true }); } })), { laedt: !geladen });
 window.hbSuche.alles = true;
 function liste() {
   const g = $('gruppe').value;
-  sichtbar = SENDUNGEN.filter(s => s.gruppe === g);
+  const gruppe = SENDUNGEN.filter(s => s.gruppe === g);
+  $('bereich').hidden = !gruppe.some(s => pfad(s).length);
+  sichtbar = gruppe.filter(s => imBereich(s) && (!nurVideo || videos(s).length));
   $('liste').replaceChildren(...sichtbar.map(s => {
     const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
     return el('li', {}, b);
   }));
+  if (gruppe.length && !sichtbar.length) $('liste').append(el('li', {}, el('p', {}, 'Hier hat nichts ein Video. Tipp auf „Mit Video“, um alles zu sehen.')));
   markiere();
 }
 function markiere() {
@@ -221,7 +252,8 @@ function markiere() {
 }
 /** Vor oder zurück im Programm der Gruppe. nurVideos: beim Nacheinander-Abspielen zählt nur, was auch läuft. */
 function blaettere(schritt, nurVideos) {
-  const l = SENDUNGEN.filter(s => s === jetzt || (s.gruppe === (jetzt?.gruppe || $('gruppe').value) && (!nurVideos || videos(s).length)));
+  const g = jetzt?.gruppe || $('gruppe').value;
+  const l = SENDUNGEN.filter(s => s === jetzt || (s.gruppe === g && (g !== $('gruppe').value || imBereich(s)) && (!(nurVideos || nurVideo) || videos(s).length)));
   if (!l.length) return;
   const i = l.indexOf(jetzt), ziel = i < 0 ? l[0] : l[i + schritt] || (nurVideos ? null : l[(i + schritt + l.length) % l.length]);
   if (ziel) zeige(ziel, { los: true, melden: true });
@@ -310,8 +342,16 @@ $('eigen').onsubmit = e => {
   nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
 };
 $('gruppe').onclick = () => klappe($('themen').hidden);
-addEventListener('click', e => { if (!$('themen').hidden && !e.target.closest('#gruppe, #themen')) klappe(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !$('themen').hidden) { klappe(false); $('gruppe').focus(); } });
+$('bereich').onclick = () => { const auf = $('bereiche').hidden; if (auf) baueBereiche(); klappe(auf, 'bereiche'); };
+$('nurvideo').setAttribute('aria-pressed', nurVideo);
+$('nurvideo').onclick = () => {
+  nurVideo = !nurVideo; $('nurvideo').setAttribute('aria-pressed', nurVideo);
+  try { localStorage.setItem('fernseher:nurvideo', nurVideo ? 'an' : 'aus'); } catch { /* gilt bis zum Schließen */ }
+  klappe(false); liste();
+};
+const offen = () => !$('themen').hidden || !$('bereiche').hidden;
+addEventListener('click', e => { if (offen() && !e.target.closest('#wahl, #themen, #bereiche')) klappe(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && offen()) { const k = $($('themen').hidden ? 'bereich' : 'gruppe'); klappe(false); k.focus(); } });
 $('autowahl').checked = Filme.auto();
 $('autowahl').onchange = () => Filme.setzeAuto($('autowahl').checked);
 $('leeren').onclick = async () => { if (confirm(`Alle gespeicherten Filme löschen (${mb(Filme.summe())})?`)) for (const f of [...Filme.alle()]) await Filme.loesche(f.kennung); };
@@ -333,7 +373,7 @@ function ausLink() {
   let s = nach.get(id);
   if (!s && name) s = { id, name, gruppe: '', videos: [] };
   if (!s) return;
-  if (s.gruppe) { waehleGruppe(s.gruppe); klappe(false); liste(); }
+  if (s.gruppe) { waehleGruppe(s.gruppe); if (!imBereich(s)) waehleBereich(''); klappe(false); liste(); }
   if (s !== jetzt) { zeige(s); if (document.body.dataset.reiter === 'programm') reiter('info'); }
 }
 

@@ -60,9 +60,19 @@ for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['da
     gruppe(paket, eintrag['de']['short'])
     deutsch = json.loads(lies('colab-knowledge-graph', ORT + eintrag['de']['file']))['nodes']
     englisch = {n['id']: n for n in json.loads(lies('colab-knowledge-graph', ORT + eintrag['file']))['nodes']}
+    knoten = {n['id']: n for n in deutsch}
+    mit_kindern = {n.get('parent') for n in deutsch}
+    def unter(n):
+        """Die Unterauswahl: die obersten zwei Ebenen des Buchs unter seiner Wurzel; wer selbst Kinder hat, gehört in den eigenen Bereich."""
+        pfad = []
+        while n:
+            pfad.insert(0, n)
+            n = knoten.get(n.get('parent'))
+        namen = [p['name'] for p in pfad[1:] if p['id'] in mit_kindern][:2]
+        return {'unter': namen} if namen else {}
     for n in deutsch:
         e = englisch.get(n['id'], {'name': ''})
-        sendungen.append({'id': f"{paket}/{n['id']}", 'gruppe': paket, 'name': n['name'], 'en': e['name'], **weitere(n['name'], e['name'], n.get('synonyms'), e.get('synonyms')), 'videos': []})
+        sendungen.append({'id': f"{paket}/{n['id']}", 'gruppe': paket, 'name': n['name'], 'en': e['name'], **weitere(n['name'], e['name'], n.get('synonyms'), e.get('synonyms')), **unter(n), 'videos': []})
 
 # ---- Videos: {"paket/kennung": [{"q": "youtube"|"datei"|"archive"|"commons", "id" oder "url", "titel", "von", "sprache"}]}
 nach = {s['id']: s for s in sendungen}

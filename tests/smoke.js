@@ -31,6 +31,18 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     const rest = await p.locator('#liste em').count(); assert(rest > 0 && rest < ohneYt, `ohne YouTube bleiben Videos (${rest} von ${ohneYt})`);
     assert(await p.locator('#ytsuche').isHidden(), 'keine YouTube-Suche');
     await p.click('#menuAuf'); await p.click('#ytwahl'); await p.click('#menuZu');
+    // „Mit Video“ und die Unterauswahl machen lange Listen kurz
+    await p.click('#gruppe'); await p.click('#themen button:text("Nerven")');
+    const alle = await p.locator('#liste button').count(); assert(alle > 400, `ganze Liste (${alle})`);
+    await p.click('#nurvideo'); const mit = await p.locator('#liste button').count();
+    assert(mit > 0 && mit < alle && await p.locator('#liste button:not(:has(em))').count() === 0, `nur mit Video (${mit})`);
+    await p.click('#nurvideo');
+    await p.click('#bereich'); const b = await p.locator('#bereiche').boundingBox(); assert(b.y + b.height <= hoehe, 'Bereiche ganz sichtbar');
+    if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/bereiche-${breite}.png` });
+    await p.click('#bereiche button:has(span:text-is("Peripheres Nervensystem"))');
+    const teil = await p.locator('#liste button').count(); assert(teil > 10 && teil < alle / 2, `Bereich (${teil})`);
+    if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/liste-${breite}.png` });
+    await p.click('#gruppe'); await p.click('#themen button:text("Verdauung")'); assert.strictEqual(await p.textContent('#bereich'), 'Alles', 'neue Gruppe, alles');
     // Eigene Sender aus den Mediatheken
     await p.click('#gruppe'); await p.click('#themen button:text("Gesundheit")'); await p.locator('#liste button').first().click();
     assert((await p.locator('#bild video').getAttribute('src')).startsWith('https://'), 'Mediathek im Gerät');
