@@ -191,9 +191,13 @@ function waehleGruppe(id) {
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
 const glatt = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const passt = f => s => glatt(s.name + ' ' + (s.en || '')).includes(f);
+// Im Baukasten gibt es nur dessen Suchfeld, es fragt hier mit (menue.js)
+window.hbSuche = text => { const f = glatt(text.trim()); return f ? SENDUNGEN.filter(passt(f)).sort((a, b) => a.name.length - b.name.length).slice(0, 20)
+  .map(s => ({ name: s.name, text: gruppenname(s.gruppe), id: s.id, tu: () => zeige(s, { los: true, melden: true }) })) : []; };
 function liste() {
   const g = $('gruppe').value, f = glatt($('frage').value.trim());
-  sichtbar = SENDUNGEN.filter(s => f ? glatt(s.name + ' ' + (s.en || '')).includes(f) : s.gruppe === g).slice(0, 1500);
+  sichtbar = SENDUNGEN.filter(s => f ? passt(f)(s) : s.gruppe === g).slice(0, 1500);
   $('liste').replaceChildren(...sichtbar.map(s => {
     const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
