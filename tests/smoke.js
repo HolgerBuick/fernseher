@@ -29,7 +29,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     // Medizin ohne Video: die freien Quellen werden gefragt
     await p.click('#gruppe'); assert(await p.locator('#themen button').count() > 5, 'Themen'); const k = await p.locator('#themen').boundingBox(); assert(k.y + k.height <= hoehe, 'Themen ganz sichtbar');
     if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/themen-${breite}.png` });
-    await p.click('#themen button:text("Verdauung")'); assert(await p.locator('#themen').isHidden() && await p.textContent('#gruppe') === 'Verdauung', 'Thema gewählt'); await p.locator('#liste button').first().click();
+    await p.click('#themen button:text("Verdauung")'); assert(await p.locator('#themen').isHidden() && await p.textContent('#gruppe') === 'Verdauung', 'Thema gewählt'); await p.locator('#liste button:not(:has(em))').first().click();
     await p.click('#reiter [data-reiter=mehr]'); await p.waitForSelector('#funde button'); assert((await p.locator('#funde button').count()) >= 2, 'Funde');
     await p.locator('#funde button').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');

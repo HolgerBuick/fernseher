@@ -1,0 +1,2864 @@
+{
+ "biochemistry/activation_energy": [
+  {"q": "youtube", "id": "j00Ep0Byu0Y", "titel": "Enzymes and activation energy | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/allosteric_regulation": [
+  {"q": "youtube", "id": "UWrJssS76XE", "titel": "Allosteric regulation and feedback loops | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/amino_acid": [
+  {"q": "youtube", "id": "psCFqfJiae4", "titel": "Amino Acid Structure", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/anabolism": [
+  {"q": "youtube", "id": "ST1UWnenOo0", "titel": "Overview of metabolism: Anabolism and catabolism | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/antibody": [
+  {"q": "youtube", "id": "zg61a3BoR8Y", "titel": "Immunology | Antibody Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/bc_carbs": [
+  {"q": "youtube", "id": "jQi84TnstI4", "titel": "Carbohydrates & sugars - biochemistry", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/bc_enzymes": [
+  {"q": "youtube", "id": "qgVFkRn8f10", "titel": "Enzymes (Updated)", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "biochemistry/bilirubin": [
+  {"q": "youtube", "id": "dJ_dasmimE4", "titel": "Bilirubin Metabolism", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/biochemistry": [
+  {"q": "youtube", "id": "jJUoQMLMV2E", "titel": "Biochemistry | Enzyme Inhibition", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/bioenergetics": [
+  {"q": "youtube", "id": "P2WD9jFePwo", "titel": "Bioenergetics: The transformation of free energy in living systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/calcium": [
+  {"q": "youtube", "id": "_gD5XWvONik", "titel": "Calcium Disorders | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/chem_bonds": [
+  {"q": "youtube", "id": "lQ9-XVMaiqY", "titel": "Chemistry Revision V - Chemical Bonds", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/cholesterol": [
+  {"q": "youtube", "id": "OVv8mLCS1kU", "titel": "Cholesterol Pharmacology: Statins and More", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/cholesterol_metabolism": [
+  {"q": "youtube", "id": "9dghtf7Z7fw", "titel": "Cholesterol Metabolism, LDL, HDL and other Lipoproteins, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "biochemistry/chromatography": [
+  {"q": "youtube", "id": "yig3QCfBTzc", "titel": "Column Chromatography", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/cooperativity": [
+  {"q": "youtube", "id": "5xp9lI_fXDo", "titel": "Cooperativity | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/cortisol": [
+  {"q": "youtube", "id": "S4oE1MngLoE", "titel": "Cortisol", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/covalent_bond": [
+  {"q": "youtube", "id": "QFzZdcMnlK4", "titel": "Covalent Bond Energy and Length", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/diabetes": [
+  {"q": "youtube", "id": "hZet58qD4Io", "titel": "Diabetes mellitus: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/dopamine": [
+  {"q": "youtube", "id": "Ac0gPhEkKN0", "titel": "Parkinson’s Disease: Dopamine Receptor Agonists and Monoamine Oxidase B Inhibitors", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/elastin": [
+  {"q": "youtube", "id": "hV6kEzznAxI", "titel": "Cytoskeleton and elastin disorders: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/electrophoresis": [
+  {"q": "youtube", "id": "u_WqMXmCi7c", "titel": "Gel electrophoresis", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/enzyme_kinetics": [
+  {"q": "youtube", "id": "X_YXTWU2maY", "titel": "An introduction to enzyme kinetics | Chemical Processes | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/f16bp": [
+  {"q": "youtube", "id": "zD4-l07NRSU", "titel": "Fructose 6 Phosphate - Fructose 1,6 Bisphosphate Regulation ( By F26BP)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/f6p": [
+  {"q": "youtube", "id": "zD4-l07NRSU", "titel": "Fructose 6 Phosphate - Fructose 1,6 Bisphosphate Regulation ( By F26BP)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/fatty_acid": [
+  {"q": "youtube", "id": "ITPKSc5NrQQ", "titel": "Fatty Acid Oxidation - Part II", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/fed_state": [
+  {"q": "youtube", "id": "ZEm8cxKaas8", "titel": "Fed State", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/g_protein": [
+  {"q": "youtube", "id": "FD3oksR-bhk", "titel": "G Protein Signalling", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/genetic_code": [
+  {"q": "youtube", "id": "DvgHLz7aoSg", "titel": "The Genetic Code", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/gibbs_energy": [
+  {"q": "youtube", "id": "ZBLoUQAMWP8", "titel": "Gibbs free energy introduction | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/glucagon": [
+  {"q": "youtube", "id": "oeGslDux6iY", "titel": "Endocrinology - Glucagon", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/gluconeogenesis": [
+  {"q": "youtube", "id": "5oDjsuH-Rms", "titel": "Gluconeogenesis: unique reactions | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/glucose": [
+  {"q": "youtube", "id": "UznxKiHrNx4", "titel": "Blood Glucose Regulation and Diabetes", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "biochemistry/glutamate": [
+  {"q": "youtube", "id": "Muym51uXNE4", "titel": "Monosodium glutamate", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/glycogen_metabolism": [
+  {"q": "youtube", "id": "2XBVUKn_I5w", "titel": "Glycogen metabolism", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/glycolysis": [
+  {"q": "youtube", "id": "gggC9vctvBQ", "titel": "Metabolism | Glycolysis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/glycoprotein": [
+  {"q": "youtube", "id": "wP-pfF-nT0w", "titel": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)(Year of the Zebra 2026)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/heparin": [
+  {"q": "youtube", "id": "b4XienzkCms", "titel": "Heparin | Mechanism of Action, Indications, ADR’s, Contraindications", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/histamine": [
+  {"q": "youtube", "id": "N9pr28Ht_EQ", "titel": "Histamine and Antihistamines, Pharmacology, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "biochemistry/histidine": [
+  {"q": "youtube", "id": "2_IJz1ivopQ", "titel": "Special cases: Histidine, proline, glycine, cysteine | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/induced_fit": [
+  {"q": "youtube", "id": "8lUB2sAQkzw", "titel": "Induced fit model of enzyme catalysis | Chemical Processes | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/insulin": [
+  {"q": "youtube", "id": "1c6a0BNsyek", "titel": "Insulin and Glucagon Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/jaundice": [
+  {"q": "youtube", "id": "gIACp5js4MU", "titel": "Jaundice - causes, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/kinase": [
+  {"q": "youtube", "id": "oB68zQzJRfA", "titel": "JAK (Janus Kinase Pathway) Inhibitor Tofacitinib - pharmacology, mechanism of action, side effects", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/lactose_intolerance": [
+  {"q": "youtube", "id": "bZw2exkVdh8", "titel": "Lactose intolerance", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/lineweaver_burk": [
+  {"q": "youtube", "id": "y43pIHUtjeM", "titel": "Biochemistry | Michaelis-Menten & Lineweaver-Burk Plot", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/lipogenesis": [
+  {"q": "youtube", "id": "6YV0bHzHAfw", "titel": "Fatty Acid Synthesis - Part I", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/lipoproteins": [
+  {"q": "youtube", "id": "PkKH8lTxvzA", "titel": "Physiology of Lipoproteins Cholesterol", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/magnesium": [
+  {"q": "youtube", "id": "IVPaUMOxYB4", "titel": "Magnesium Metabolism and Hypomagnesemia, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "biochemistry/mass_spectrometry": [
+  {"q": "youtube", "id": "hSirWciIvSg", "titel": "Mass Spectrometry", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/melatonin": [
+  {"q": "youtube", "id": "axAz4dxK8i0", "titel": "Understanding Melatonin", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "biochemistry/membrane": [
+  {"q": "youtube", "id": "iYG_GH1EdEc", "titel": "Cell Membrane Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/myosin": [
+  {"q": "youtube", "id": "vv6WBeqw2Nc", "titel": "Calcium puts myosin to work | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/nucleotide": [
+  {"q": "youtube", "id": "4GFKdLy2fOE", "titel": "Metabolism | Nucleotide Synthesis | Purine and Pyrimidine Synthesis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/pcr": [
+  {"q": "youtube", "id": "aUBJtHwHASA", "titel": "Polymerase chain reaction (PCR)", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/peptide_bond": [
+  {"q": "youtube", "id": "LJvpGcSwWbg", "titel": "The Peptide Bond: Formation and Cleavage", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/phenylketonuria": [
+  {"q": "youtube", "id": "HYg0Id-C0uQ", "titel": "Phenylketonuria - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "biochemistry/phospholipid": [
+  {"q": "youtube", "id": "CBEys2CTkgE", "titel": "Phospholipid structure | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/phosphorylation": [
+  {"q": "youtube", "id": "d24GaPv6DkA", "titel": "Regulation of Oxidative Phosphorylation", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/ppp": [
+  {"q": "youtube", "id": "EP_E-7jPnNs", "titel": "Pentose phosphate pathway - Cyclic structures and anomers | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/proline": [
+  {"q": "youtube", "id": "2_IJz1ivopQ", "titel": "Special cases: Histidine, proline, glycine, cysteine | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/protein_structure": [
+  {"q": "youtube", "id": "hok2hyED9go", "titel": "Protein Structure and Folding", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "biochemistry/pyruvate_dehydrogenase": [
+  {"q": "youtube", "id": "o0Bi_U_8T_E", "titel": "Regulation of Pyruvate Dehydrogenase", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/red_blood_cell": [
+  {"q": "youtube", "id": "W9kGIaGG5Lc", "titel": "Red Blood Cell Life Cycle and Disorders, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "biochemistry/replication": [
+  {"q": "youtube", "id": "J4BN4dARpio", "titel": "Viral replication: lytic vs lysogenic | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/serotonin": [
+  {"q": "youtube", "id": "4D3IlIcqny4", "titel": "Serotonin and Treatments for Depression, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "biochemistry/skeletal_muscle": [
+  {"q": "youtube", "id": "aRyisY4cvlg", "titel": "Skeletal muscle anatomy: Layers, structure and quiz", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "biochemistry/sodium_potassium_pump": [
+  {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "biochemistry/starch": [
+  {"q": "youtube", "id": "zDy0_8bWZB8", "titel": "Starch", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/statins": [
+  {"q": "youtube", "id": "OVv8mLCS1kU", "titel": "Cholesterol Pharmacology: Statins and More", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "biochemistry/tca_cycle": [
+  {"q": "youtube", "id": "e6dpcBpUNTY", "titel": "Regulation of Krebs / Citric Acid Cycle", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/thyroid_hormones": [
+  {"q": "youtube", "id": "AQHYiZ0kMlI", "titel": "Understanding Thyroid Hormones", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "biochemistry/transcription": [
+  {"q": "youtube", "id": "icUBgcwp8QE", "titel": "Transcription 2", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/translation": [
+  {"q": "youtube", "id": "lGxlWf6WpD8", "titel": "Protein Translation", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "biochemistry/triglyceride": [
+  {"q": "youtube", "id": "v-5RcGtSa8Y", "titel": "Metabolism | Triglyceride Synthesis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/urea_cycle": [
+  {"q": "youtube", "id": "XZEJ5PNvjkk", "titel": "Metabolism | Urea Cycle", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "biochemistry/vitamin_b12": [
+  {"q": "youtube", "id": "aww5NiahRb8", "titel": "Vitamin B12 Digestion and Absorption & Pernicious Anaemia", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "biochemistry/vitamin_d": [
+  {"q": "youtube", "id": "hHFD62SqJ9M", "titel": "Vitamin D for respiratory infections: Coronavirus Pandemic—Daily Report with Rishi Desai, MD, MPH", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/ace": [
+  {"q": "youtube", "id": "4NYVBtt0ioI", "titel": "Angiotensin-Converting Enzyme Inhibitors (ACE Inhibitors)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cardiovascular-system/adh": [
+  {"q": "youtube", "id": "HL89x3BTnmY", "titel": "Endocrinology | Antidiuretic Hormone (ADH)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/afterload": [
+  {"q": "youtube", "id": "yOf3kDD3WIA", "titel": "What is afterload? | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/aldosterone": [
+  {"q": "youtube", "id": "Z0XPMFL45oo", "titel": "Aldosterone and ADH | Renal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/aortic_valve": [
+  {"q": "youtube", "id": "EJLck30rkCY", "titel": "Aortic Valve Disease, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/arterioles": [
+  {"q": "youtube", "id": "iqRTd1NY-pU", "titel": "Arteries, arterioles, venules, and veins | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/autoregulation": [
+  {"q": "youtube", "id": "2HMPe3799QI", "titel": "Renal | Autoregulation (Updated)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/basophils": [
+  {"q": "youtube", "id": "pqi3bUsEb3g", "titel": "Basophils and Eosinophils", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cardiovascular-system/blood_pressure": [
+  {"q": "youtube", "id": "fy_muPF0390", "titel": "Blood pressure changes over time | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/bohr_effect": [
+  {"q": "youtube", "id": "dHi9ctwDUnc", "titel": "Bohr effect vs. Haldane effect | Human anatomy and physiology | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/capillaries": [
+  {"q": "youtube", "id": "hSkIG4MdKqU", "titel": "Three types of capillaries | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/capillary_exchange": [
+  {"q": "youtube", "id": "6ecmOuCIoNc", "titel": "Capillary Exchange and Edema, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/cardiac_cycle": [
+  {"q": "youtube", "id": "xamYVlNF5Zo", "titel": "Cardiovascular | Cardiac Cycle", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/cardiac_output": [
+  {"q": "youtube", "id": "vFRkSB46bl8", "titel": "Cardiac Output, Stroke volume, EDV, ESV, Ejection Fraction", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/cardiovascular_system": [
+  {"q": "youtube", "id": "28CYhgjrBLA", "titel": "Cardiovascular System Overview, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/chemoreceptors": [
+  {"q": "youtube", "id": "cJXY3Cywrnc", "titel": "Peripheral chemoreceptors | Respiratory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/circle_of_willis": [
+  {"q": "youtube", "id": "9hhfM7rQHiM", "titel": "Circle of Willis - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/coagulation_cascade": [
+  {"q": "youtube", "id": "buqYpkR5hKc", "titel": "Coagulation Cascade and Fibrinolysis - clotting factors, regulation and control mechanism", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/conduction_system": [
+  {"q": "youtube", "id": "RYZ4daFwMa8", "titel": "Cardiac Conduction System and Understanding ECG, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/contractility": [
+  {"q": "youtube", "id": "JRrm8TfBj1c", "titel": "Contractility, Ea, and preload effects on PV boxes | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/coronary_circulation": [
+  {"q": "youtube", "id": "1ZEbm5M4UjQ", "titel": "Coronary Circulation and Revascularization, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/coronary_vessels": [
+  {"q": "youtube", "id": "PEPjuiql72M", "titel": "Clinical Anatomy - Cardiac Coronary Vessels (left and right coronary artery, venous sinus)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/diastolic_pressure": [
+  {"q": "youtube", "id": "h72iwhmB6zc", "titel": "End diastolic pressure-volume relationship (EDPVR) | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/ductus_arteriosus": [
+  {"q": "youtube", "id": "3Z0npv4wzmM", "titel": "Patent ductus arteriosus - physiology, pathology, clinical manifestations, diagnosis, treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/dural_venous_sinuses": [
+  {"q": "youtube", "id": "TX5Fxrg4SD4", "titel": "Dural Venous Sinuses | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/ecg_topic": [
+  {"q": "youtube", "id": "xIZQRjkwV9Q", "titel": "Electrocardiography (ECG/EKG) - basics", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/eosinophils": [
+  {"q": "youtube", "id": "pqi3bUsEb3g", "titel": "Basophils and Eosinophils", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cardiovascular-system/erythrocytes": [
+  {"q": "youtube", "id": "gMz0OjcOORo", "titel": "Blood: erythrocytes, leukocytes and other cells (preview) - Human Histology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/erythropoietin": [
+  {"q": "youtube", "id": "wqMQjsf1YD4", "titel": "Erythropoietin", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/external_carotid": [
+  {"q": "youtube", "id": "b0yrAr5EqKI", "titel": "External carotid artery - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/femoral_artery": [
+  {"q": "youtube", "id": "YBOIki0zPnI", "titel": "Femoral artery: course and branches (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/fetal_circulation": [
+  {"q": "youtube", "id": "-IRkisEtzsk", "titel": "Fetal circulation right before birth | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/fibrinolysis": [
+  {"q": "youtube", "id": "buqYpkR5hKc", "titel": "Coagulation Cascade and Fibrinolysis - clotting factors, regulation and control mechanism", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/foramen_ovale": [
+  {"q": "youtube", "id": "cgccQVcFLi4", "titel": "Foramen ovale and ductus arteriosus | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/haemostasis": [
+  {"q": "youtube", "id": "GAcAPDVD3C0", "titel": "Haemostasis (Hemostasis)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/haldane_effect": [
+  {"q": "youtube", "id": "dHi9ctwDUnc", "titel": "Bohr effect vs. Haldane effect | Human anatomy and physiology | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/heart_rate": [
+  {"q": "youtube", "id": "3HvIKsQb6es", "titel": "Changing the heart rate - chronotropic effect | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/heart_sounds": [
+  {"q": "youtube", "id": "9DzhhagWeNc", "titel": "Heart Sounds & Murmurs | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/heart_wall": [
+  {"q": "youtube", "id": "HFXbeekO_x0", "titel": "Histology of heart wall layers - Quick Histology", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/hepatic_portal_system": [
+  {"q": "youtube", "id": "mMKdUgNdhBs", "titel": "Portal Venous Systems, Hepatic Portal System and Liver Functions, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/hepatic_portal_vein": [
+  {"q": "youtube", "id": "kotiVwDPKlE", "titel": "Hepatic portal vein: Anatomy and function | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/inferior_mesenteric_artery": [
+  {"q": "youtube", "id": "Z05P4hSw-E0", "titel": "Inferior Mesenteric Artery - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/inferior_vena_cava": [
+  {"q": "youtube", "id": "cUjCXeHrXws", "titel": "Inferior vena cava - Anatomy, Branches & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/internal_carotid": [
+  {"q": "youtube", "id": "mZq5xbUZi2E", "titel": "Internal carotid artery - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/internal_iliac_artery": [
+  {"q": "youtube", "id": "4Fp2gLbwBDs", "titel": "Internal Iliac Artery", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/laminar_flow": [
+  {"q": "youtube", "id": "BBWrf3ONRRE", "titel": "Laminar flow, turbulence, and Reynolds number", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/left_atrium": [
+  {"q": "youtube", "id": "hTCUv7CPMHk", "titel": "Heart Anatomy - Left Atrium - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/left_ventricle": [
+  {"q": "youtube", "id": "9SXBQNKR-0U", "titel": "Heart Anatomy - Left Ventricle - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/leukocytes": [
+  {"q": "youtube", "id": "gMz0OjcOORo", "titel": "Blood: erythrocytes, leukocytes and other cells (preview) - Human Histology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/lymph_nodes": [
+  {"q": "youtube", "id": "tvfERZIkNsw", "titel": "Lymph Nodes: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/lymphatic_drainage": [
+  {"q": "youtube", "id": "dh-uhoWDhBA", "titel": "Breast Lymphatic Drainage Explained: Lymph Nodes & Breast Cancer", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/lymphatic_vessels": [
+  {"q": "youtube", "id": "CLneY6SoPi0", "titel": "How lymphatic vessels move fluid | Lymphatic system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/microcirculation": [
+  {"q": "youtube", "id": "Z1mw3hVJBWc", "titel": "Cardiovascular | Microcirculation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/mitral_valve": [
+  {"q": "youtube", "id": "MUSCiggFckc", "titel": "Mitral Valve Prolapse", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/neutrophils": [
+  {"q": "youtube", "id": "LMSlPJNY2s0", "titel": "Neutrophils: First Line of Defense", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cardiovascular-system/oxygen_dissociation_curve": [
+  {"q": "youtube", "id": "BYGPkRFvzOc", "titel": "Oxygen - Haemoglobin Dissociation Curve - Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/pericardium": [
+  {"q": "youtube", "id": "HtMhcmi-oow", "titel": "Pericardium anatomy and functions | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/plasma": [
+  {"q": "youtube", "id": "G2NFzqdRWcU", "titel": "Plasma anion gap", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cardiovascular-system/platelets": [
+  {"q": "youtube", "id": "JF4ERKr_CnI", "titel": "Thrombocytopaenia (low platelets) Overview - platelet physiology, classification, pathophysiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/preload": [
+  {"q": "youtube", "id": "S-4pFl3mjr8", "titel": "Preload and pressure | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/pulmonary_circulation": [
+  {"q": "youtube", "id": "aJPwUnZtycQ", "titel": "Circulatory System | Pulmonary Circulation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cardiovascular-system/raas": [
+  {"q": "youtube", "id": "PEVE4ZR66V0", "titel": "Renin-Angiotensin-Aldosterone System Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/renal_circulation": [
+  {"q": "youtube", "id": "_gMXdqpuWMY", "titel": "Renal Circulation/Blood Supply - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/right_atrium": [
+  {"q": "youtube", "id": "M5agXgyN1ng", "titel": "Heart Anatomy - Right Atrium - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/right_ventricle": [
+  {"q": "youtube", "id": "GH5trHYjozI", "titel": "Heart Anatomy - Right Ventricle - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/stroke_volume": [
+  {"q": "youtube", "id": "vFRkSB46bl8", "titel": "Cardiac Output, Stroke volume, EDV, ESV, Ejection Fraction", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/superior_mesenteric_artery": [
+  {"q": "youtube", "id": "9kJbjbDB_NM", "titel": "Superior Mesenteric Artery - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/superior_sagittal_sinus": [
+  {"q": "youtube", "id": "80vG8DyUHeE", "titel": "Superior sagittal sinus - Location & function- Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/superior_vena_cava": [
+  {"q": "youtube", "id": "zEzQCLkgZ84", "titel": "Superior vena cava and the azygos system clinical anatomy  - SVC obstruction (oncology emergency)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cardiovascular-system/systolic_pressure": [
+  {"q": "youtube", "id": "byj5VLuLS6c", "titel": "End systolic pressure-volume relationship (ESPVR) | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/upper_limb_arteries": [
+  {"q": "youtube", "id": "vJJ7WrmupSE", "titel": "Main arteries of the upper limb (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/valves": [
+  {"q": "youtube", "id": "4CaVrBv_Adg", "titel": "Prosthetic Heart Valves: Visual Explanation for Students", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "cardiovascular-system/vascular_tree": [
+  {"q": "youtube", "id": "4IADLZrfgws", "titel": "Blood vessels of the esophagus (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "cardiovascular-system/venous_return": [
+  {"q": "youtube", "id": "FKJr5uqPv5s", "titel": "Mechanisms of Venous Return, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cardiovascular-system/venous_tree": [
+  {"q": "youtube", "id": "ZQd73stLZl8", "titel": "Veins of the body - PART 2 - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "cardiovascular-system/ventricular_pressure_volume_loop": [
+  {"q": "youtube", "id": "AnwPH5yU8rY", "titel": "Understanding the pressure-volume loop | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cardiovascular-system/venules": [
+  {"q": "youtube", "id": "iqRTd1NY-pU", "titel": "Arteries, arterioles, venules, and veins | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/amino_acid": [
+  {"q": "youtube", "id": "psCFqfJiae4", "titel": "Amino Acid Structure", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/apoptosis": [
+  {"q": "youtube", "id": "Ft-2LCqmdQY", "titel": "Apoptosis: Programmed Cell Death", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cell-biology/carbohydrate": [
+  {"q": "youtube", "id": "VzAjOPzUIP4", "titel": "Carbohydrate Structure and Metabolism, an Overview, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cell-biology/cell_cycle_control": [
+  {"q": "youtube", "id": "542CMooowNY", "titel": "Cell cycle control | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/cell_types": [
+  {"q": "youtube", "id": "kpk5wswBPPw", "titel": "Comparing Cell Types Review: Animal, Plant, Bacterial, Archaeal, Fungal, and \"Protist\" Cells", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "cell-biology/chromatin": [
+  {"q": "youtube", "id": "OqRt723t33o", "titel": "DNA and chromatin regulation | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/chromosome": [
+  {"q": "youtube", "id": "BbA-pHyirzo", "titel": "Chromosome Structure and Organization", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cell-biology/citric_acid_cycle": [
+  {"q": "youtube", "id": "e6dpcBpUNTY", "titel": "Regulation of Krebs / Citric Acid Cycle", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/cytoskeleton": [
+  {"q": "youtube", "id": "Msn9eOa2i8I", "titel": "Cytoskeleton Structure & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cell-biology/dna_methylation": [
+  {"q": "youtube", "id": "2p4yW5Vourk", "titel": "DNA Methylation and Cancer", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/dna_repair": [
+  {"q": "youtube", "id": "sr-ajrgvg5s", "titel": "DNA Repair", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/elastin": [
+  {"q": "youtube", "id": "hV6kEzznAxI", "titel": "Cytoskeleton and elastin disorders: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cell-biology/electron_transport_chain": [
+  {"q": "youtube", "id": "AsD0hOkVZXU", "titel": "Metabolism | Electron Transport Chain: Overview", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cell-biology/endocytosis": [
+  {"q": "youtube", "id": "HH15WRWV7J4", "titel": "Endocytosis", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/endoplasmic_reticulum": [
+  {"q": "youtube", "id": "b8dsY589_dU", "titel": "Endoplasmic Reticulum", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/enzyme": [
+  {"q": "youtube", "id": "AZ3WUzkpD4M", "titel": "Enzyme Replacement Therapy (NORD)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cell-biology/fatty_acid": [
+  {"q": "youtube", "id": "ITPKSc5NrQQ", "titel": "Fatty Acid Oxidation - Part II", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/fatty_acid_synthesis": [
+  {"q": "youtube", "id": "6YV0bHzHAfw", "titel": "Fatty Acid Synthesis - Part I", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/fluorescence_microscopy": [
+  {"q": "youtube", "id": "j1Krn0kkSUg", "titel": "Widefield and Confocal Fluorescence Microscopy", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cell-biology/g_protein": [
+  {"q": "youtube", "id": "FD3oksR-bhk", "titel": "G Protein Signalling", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/gene_expression": [
+  {"q": "youtube", "id": "ebIpkw3XapE", "titel": "Gene Expression and Regulation", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "cell-biology/genetic_code": [
+  {"q": "youtube", "id": "DvgHLz7aoSg", "titel": "The Genetic Code", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/glycolysis": [
+  {"q": "youtube", "id": "gggC9vctvBQ", "titel": "Metabolism | Glycolysis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cell-biology/golgi_apparatus": [
+  {"q": "youtube", "id": "YTVPZZM0ADM", "titel": "Golgi Apparatus", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/hormone": [
+  {"q": "youtube", "id": "EVkFPeP5sFI", "titel": "Hormone control of hunger", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/interphase": [
+  {"q": "youtube", "id": "gTZ_vj-HdzM", "titel": "Cell Cycle (Overview, Interphase)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/ligand": [
+  {"q": "youtube", "id": "-PWDV9vT_9Q", "titel": "Ligand Field Theory and the Jahn-Teller Effect", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cell-biology/lysosome": [
+  {"q": "youtube", "id": "fhOfm1_cXoU", "titel": "Lysosome Explained: Structure, Function, Autophagy & Clinical Correlates", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/meiosis": [
+  {"q": "youtube", "id": "DnUgs16kyho", "titel": "Meiosis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cell-biology/membrane_fluidity": [
+  {"q": "youtube", "id": "BWQCAsM-CF4", "titel": "Cell membrane fluidity | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/membrane_potential_topic": [
+  {"q": "youtube", "id": "MplWXZTOk6o", "titel": "Membrane Potential, Equilibrium Potential and Resting Potential, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cell-biology/membrane_proteins": [
+  {"q": "youtube", "id": "OOb2MipwIv8", "titel": "Membrane Proteins I", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/membrane_transport": [
+  {"q": "youtube", "id": "SUyMRfuPQ_w", "titel": "Membrane Transport", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/microscopy": [
+  {"q": "youtube", "id": "xiXlgv9B8to", "titel": "Microscopy Explained | Light, Phase Contrast, Fluorescence & Electron Microscopy", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/mitosis": [
+  {"q": "youtube", "id": "ShEzlXZPpPM", "titel": "Mitosis (UPDATED 2026)", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "cell-biology/myosin": [
+  {"q": "youtube", "id": "vv6WBeqw2Nc", "titel": "Calcium puts myosin to work | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/necrosis": [
+  {"q": "youtube", "id": "NhWE6gAosx0", "titel": "Necrosis and apoptosis", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cell-biology/neuron": [
+  {"q": "youtube", "id": "BbUcWbtVjT4", "titel": "Neuron action potential - physiology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cell-biology/neurotransmitter": [
+  {"q": "youtube", "id": "fYUpLvM5X7A", "titel": "Neurotransmitter anatomy | Organ Systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/nucleic_acid": [
+  {"q": "youtube", "id": "2-nCSLMGwhI", "titel": "Nucleic acid structure 2", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/nucleosome": [
+  {"q": "youtube", "id": "EggzBwvQzxw", "titel": "Visualizing a Nucleosome in Virtual Reality", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "cell-biology/nucleotide": [
+  {"q": "youtube", "id": "4GFKdLy2fOE", "titel": "Metabolism | Nucleotide Synthesis | Purine and Pyrimidine Synthesis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cell-biology/osmosis": [
+  {"q": "youtube", "id": "V5ZS8jheua4", "titel": "Osmosis Nursing Assistant Program", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "cell-biology/oxidative_stress": [
+  {"q": "youtube", "id": "paw2SUY22_s", "titel": "Mitochondria, Apoptosis, and Oxidative Stress", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/pentose_phosphate": [
+  {"q": "youtube", "id": "EP_E-7jPnNs", "titel": "Pentose phosphate pathway - Cyclic structures and anomers | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/peptide_bond": [
+  {"q": "youtube", "id": "LJvpGcSwWbg", "titel": "The Peptide Bond: Formation and Cleavage", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/phospholipid": [
+  {"q": "youtube", "id": "CBEys2CTkgE", "titel": "Phospholipid structure | Cells | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/phosphorylation": [
+  {"q": "youtube", "id": "d24GaPv6DkA", "titel": "Regulation of Oxidative Phosphorylation", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/plasma_membrane": [
+  {"q": "youtube", "id": "K0HDlWx4Xxk", "titel": "The cell membrane (plasma membrane structure, function and components)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/red_blood_cell": [
+  {"q": "youtube", "id": "W9kGIaGG5Lc", "titel": "Red Blood Cell Life Cycle and Disorders, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "cell-biology/replication": [
+  {"q": "youtube", "id": "iYFiV855MdM", "titel": "DNA replication", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/resting_potential": [
+  {"q": "youtube", "id": "4htSVI5E9AQ", "titel": "Neuron resting potential description | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/senescence": [
+  {"q": "youtube", "id": "Egy--doiBF0", "titel": "Cell fates - Division, Senescence and Death", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "cell-biology/sodium_potassium_pump": [
+  {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "cell-biology/transcription": [
+  {"q": "youtube", "id": "icUBgcwp8QE", "titel": "Transcription 2", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/translation": [
+  {"q": "youtube", "id": "lGxlWf6WpD8", "titel": "Protein Translation", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "cell-biology/triglyceride": [
+  {"q": "youtube", "id": "v-5RcGtSa8Y", "titel": "Metabolism | Triglyceride Synthesis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "cell-biology/white_blood_cell": [
+  {"q": "youtube", "id": "nyKxu7Kkguo", "titel": "Hematology | Leukopoiesis: White Blood Cell Formation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/acute_kidney_injury": [
+  {"q": "youtube", "id": "EgGOwekD1O8", "titel": "Acute Kidney Injury (AKI) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/adhd": [
+  {"q": "youtube", "id": "3h1T493piLE", "titel": "Attention Deficit Hyperactivity Disorder (ADHD), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/alzheimer": [
+  {"q": "youtube", "id": "QPH5WaZYllo", "titel": "Medications for Alzheimer disease: Nursing Pharmacology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/anaphylaxis": [
+  {"q": "youtube", "id": "5Sn4bi3t7YE", "titel": "Anaphylaxis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/ankylosing_spondylitis": [
+  {"q": "youtube", "id": "a23A3nAaO0E", "titel": "Ankylosing Spondylitis: Visual Explanation for Students", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/anxiety_disorder": [
+  {"q": "youtube", "id": "vRYU7dfkNK0", "titel": "Generalized Anxiety Disorder (GAD), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/aortic_aneurysm": [
+  {"q": "youtube", "id": "V7owFDtCjjQ", "titel": "Abdominal Aortic Aneurysm - Summary", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/aortic_dissection": [
+  {"q": "youtube", "id": "GUagU8YrJZc", "titel": "Aortic Dissection - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/aortic_stenosis": [
+  {"q": "youtube", "id": "mFQ2ea687Ps", "titel": "Aortic Stenosis - Overview (signs and symptoms, pathophysiology, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/appendicitis": [
+  {"q": "youtube", "id": "gjakvwkB6Gk", "titel": "Appendicitis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/asthma": [
+  {"q": "youtube", "id": "xf4p8LqxYFY", "titel": "Asthma", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/atherosclerosis": [
+  {"q": "youtube", "id": "R6QTiBfzULE", "titel": "Atherosclerosis - Pathophysiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/atrial_fibrillation": [
+  {"q": "youtube", "id": "Z1AarnJJLP0", "titel": "Atrial Fibrillation", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/autism": [
+  {"q": "youtube", "id": "2oKVTTHA5u0", "titel": "Managing autism spectrum disorder | Mental health | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/bacterial_vaginosis": [
+  {"q": "youtube", "id": "NLef45tE3Vc", "titel": "Bacterial Vaginosis", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/bipolar_disorder": [
+  {"q": "youtube", "id": "BgfDhMxtq_E", "titel": "Bipolar Disorder: Symptoms, Risk Factors, Causes, Diagnosis and Treatments, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/bladder_cancer": [
+  {"q": "youtube", "id": "FtZNN5PNLlA", "titel": "Bladder Cancer - Overview (types, pathophysiology, diagnosis, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/bowel_obstruction": [
+  {"q": "youtube", "id": "6GhdESRDkqY", "titel": "Bowel Obstruction | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/brain_haemorrhage": [
+  {"q": "youtube", "id": "WRqRjhD-Dxs", "titel": "Subarachnoid Haemorrhage / pathophysiology, complications and management", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/breast_cancer": [
+  {"q": "youtube", "id": "a1Ttvmt-NG8", "titel": "Breast Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/bronchiolitis": [
+  {"q": "youtube", "id": "VcyQIiN5vGk", "titel": "Bronchiolitis (causes, pathophysiology, signs and symptoms, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/carbon_monoxide_poisoning": [
+  {"q": "youtube", "id": "m9gg4oTg0oc", "titel": "Carbon monoxide poisoning: Nursing Process (ADPIE)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/caries": [
+  {"q": "youtube", "id": "3zL4Hou1P-c", "titel": "Tooth decay and cavities - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/carpal_tunnel": [
+  {"q": "youtube", "id": "cEO5YG8Y554", "titel": "Carpal tunnel syndrome - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/cervical_cancer": [
+  {"q": "youtube", "id": "9m-EpupYkRg", "titel": "Cervical Cancer, HPV, and Pap Test, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/chickenpox": [
+  {"q": "youtube", "id": "D2y64LkR_cE", "titel": "Chickenpox (Varicella): Nursing Process (ADPIE)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/chronic_kidney_disease": [
+  {"q": "youtube", "id": "G3_iuZTgKoQ", "titel": "Chronic Kidney Disease, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/cluster_headache": [
+  {"q": "youtube", "id": "MRkOThS7l44", "titel": "Case Study #6: Cluster Headache", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/coeliac_disease": [
+  {"q": "youtube", "id": "ViJhwkjkt3g", "titel": "Understanding Coeliac Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/colorectal_cancer": [
+  {"q": "youtube", "id": "A6v-y6hr4EQ", "titel": "Colorectal Cancer - Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/common_cold": [
+  {"q": "youtube", "id": "UW06euRm09Q", "titel": "The Common Cold (Rhinovirus)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/compartment_syndrome": [
+  {"q": "youtube", "id": "oO9GqanB0s8", "titel": "Compartment Syndrome, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/concussion": [
+  {"q": "youtube", "id": "sxh3z12kXjQ", "titel": "Concussion: Pathophysiology, Causes, Symptoms and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/constipation": [
+  {"q": "youtube", "id": "JW5tOqDppBU", "titel": "Medication-induced constipation: clinical Sciences", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/copd": [
+  {"q": "youtube", "id": "W45U1pslKVI", "titel": "Chronic Obstructive Pulmonary Disease (COPD) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/covid": [
+  {"q": "youtube", "id": "XgVBwNBjPq8", "titel": "COVID-19: Nursing Science", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/crohn_disease": [
+  {"q": "youtube", "id": "thzOJV-CHRo", "titel": "Crohn's disease (Crohn disease) - causes, symptoms & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/cushing": [
+  {"q": "youtube", "id": "v-jUwEpIzkE", "titel": "Cushing Syndrome, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/cystic_fibrosis": [
+  {"q": "youtube", "id": "Ihx19-56Kzc", "titel": "Cystic Fibrosis: Pathophysiology, Genetics, Symptoms, Diagnosis and Treatments, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/deep_vein_thrombosis": [
+  {"q": "youtube", "id": "2vVqBjk-oqQ", "titel": "Deep Vein Thrombosis - Overview (pathophysiology, treatment, complications)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/dehydration": [
+  {"q": "youtube", "id": "ALFE2tNIY5c", "titel": "Dehydration Synthesis and Hydrolysis", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "common-diseases/delirium": [
+  {"q": "youtube", "id": "qmMYsVaZ0zo", "titel": "Delirium - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/depression": [
+  {"q": "youtube", "id": "iq5z8ZSZPhE", "titel": "Depression Part 2: Atypical Antidepressants", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/diabetes_1": [
+  {"q": "youtube", "id": "JaYcs0wIxMk", "titel": "Type 1 Diabetes", "von": "Nucleus Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/diabetic_retinopathy": [
+  {"q": "youtube", "id": "VIrkurR446s", "titel": "Diabetic retinopathy | Endocrine system diseases | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/diverticulitis": [
+  {"q": "youtube", "id": "WuCow8J1dIw", "titel": "Diverticular Disease (diverticulitis) - Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/ectopic_pregnancy": [
+  {"q": "youtube", "id": "NPR1ocFayFc", "titel": "Ectopic Pregnancy, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/endocarditis": [
+  {"q": "youtube", "id": "hdARaiFTojg", "titel": "Endocarditis: Clinical Nursing Care", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/endometriosis": [
+  {"q": "youtube", "id": "LYdE-osNe84", "titel": "Endometriosis: Clinical Nursing Care", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/epilepsy": [
+  {"q": "youtube", "id": "RxgZJA625QQ", "titel": "Epilepsy: Types of seizures, Symptoms, Pathophysiology, Causes and Treatments, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/fatty_liver": [
+  {"q": "youtube", "id": "yMoH3ycQvPQ", "titel": "Nonalcoholic Fatty Liver Disease (NAFLD), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/food_poisoning": [
+  {"q": "youtube", "id": "08LazrJEyvY", "titel": "Food Poisoning: Shiga Toxin-Producing E. coli", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/fracture": [
+  {"q": "youtube", "id": "MNkI6Of2PRs", "titel": "Bone Fracture - Types, Fracture Repair and Osteomyelitis", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/gallstones": [
+  {"q": "youtube", "id": "31IZ8f6eNZo", "titel": "Gallstones (cholelithiasis)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/gastroenteritis": [
+  {"q": "youtube", "id": "g2q11MFnPrY", "titel": "Acute Gastroenteritis (Paediatrics) Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/gestational_diabetes": [
+  {"q": "youtube", "id": "UIQgolIGQEU", "titel": "Gestational Diabetes, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/glaucoma": [
+  {"q": "youtube", "id": "TgjdPgSxeYg", "titel": "Development of Glaucoma Animation, Open Angle vs Angle Closure Glaucoma.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/guillain_barre": [
+  {"q": "youtube", "id": "KUEunZYZgII", "titel": "Understanding Guillain-Barré Syndrome", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/haemochromatosis": [
+  {"q": "youtube", "id": "hbs_GaWX5PI", "titel": "Haemochromatosis (Iron Overload) - iron physiology, causes and pathophysiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/haemolytic_uraemic": [
+  {"q": "youtube", "id": "KA1vtqBtKeo", "titel": "Haemolytic Uraemic Syndrome", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/haemorrhoids": [
+  {"q": "youtube", "id": "QKndv13bXHA", "titel": "Haemorrhoids (Hemorrhoids) - Overview (pathophysiology, investigations and treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/heart_attack": [
+  {"q": "youtube", "id": "Pfg9FY1Fguc", "titel": "Heart attack (myocardial infarct) medications | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/heart_failure": [
+  {"q": "youtube", "id": "9wX_btO1fF4", "titel": "Heart Failure Overview", "von": "Nucleus Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/hepatitis": [
+  {"q": "youtube", "id": "eocRM7MhF68", "titel": "Viral hepatitis (A, B, C, D, E) - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/high_cholesterol": [
+  {"q": "youtube", "id": "LMJbrU4FxjY", "titel": "High Cholesterol and Familial Hypercholesterolemia, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/hypertension": [
+  {"q": "youtube", "id": "JtBtk00EiVM", "titel": "Hypertension - High Blood Pressure, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/hyperthyroidism": [
+  {"q": "youtube", "id": "epWJ2v5qy5E", "titel": "Hyperthyroidism | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/hypothyroidism": [
+  {"q": "youtube", "id": "iiGszR7luHY", "titel": "Hypothyroidism: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/impetigo": [
+  {"q": "youtube", "id": "wCxPy6BRC-g", "titel": "Impetigo Bacterial Skin Infection - Overview (Clinical Presentation, Pathophysiology, Treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/incontinence": [
+  {"q": "youtube", "id": "zomALMpv2A4", "titel": "Urinary Incontinence | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/influenza": [
+  {"q": "youtube", "id": "Sxp5Jrkbrt4", "titel": "Influenza: Nursing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/insomnia": [
+  {"q": "youtube", "id": "khL_zQ_0V3A", "titel": "Insomnia - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/intussusception": [
+  {"q": "youtube", "id": "waFrk7jQtJA", "titel": "Understanding Intussusception", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/irritable_bowel": [
+  {"q": "youtube", "id": "qWq-Jvz_ddE", "titel": "Irritable Bowel Syndrome (IBS) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/kawasaki": [
+  {"q": "youtube", "id": "EtNI4byIAsI", "titel": "Kawasaki Disease vasculitis - symptoms,  pathophysiology, treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/ketoacidosis": [
+  {"q": "youtube", "id": "r2tXTjb7EqU", "titel": "Diabetic Ketoacidosis (DKA) Pathophysiology, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/kidney_stones": [
+  {"q": "youtube", "id": "DK9AkAVDoho", "titel": "Understanding Kidney Stones", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/lactose_intolerance": [
+  {"q": "youtube", "id": "bZw2exkVdh8", "titel": "Lactose intolerance", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/laryngitis": [
+  {"q": "youtube", "id": "M-9t4RrhKJE", "titel": "Laryngitis diagnosis, treatment, and prevention | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/legionnaires": [
+  {"q": "youtube", "id": "JzOouZHde2Q", "titel": "Legionnaires’ Disease: Legionella pneumophila", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/long_qt": [
+  {"q": "youtube", "id": "ExmDJ7OfZaI", "titel": "Long QT Syndrome and Torsades de Pointes, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/lung_cancer": [
+  {"q": "youtube", "id": "aFjGS_g2oaY", "titel": "Lung cancer: Nursing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/lupus": [
+  {"q": "youtube", "id": "0junqD4BLH4", "titel": "Systemic lupus erythematosus (SLE) - causes, symptoms, diagnosis & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/lyme": [
+  {"q": "youtube", "id": "WC6acJYi0Sw", "titel": "Lyme Disease, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/lymphoma": [
+  {"q": "youtube", "id": "ycoumecc4d4", "titel": "Lymphoma | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/malaria": [
+  {"q": "youtube", "id": "dyprqPM1rHI", "titel": "Malaria - Plasmodium", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/measles": [
+  {"q": "youtube", "id": "OiwyuEG8M4w", "titel": "Measles (Genus Morbillivirus)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/melanoma": [
+  {"q": "youtube", "id": "mkYBxfKDyv0", "titel": "Melanoma - Overview (signs and symptoms, pathology, risk factors, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/meniere": [
+  {"q": "youtube", "id": "4YVfa1JFhu0", "titel": "Understanding Ménière’s Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/meningitis": [
+  {"q": "youtube", "id": "7og7Ei6CRPQ", "titel": "Meningitis: Causes, symptoms, treatment | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "common-diseases/meniscus_tear": [
+  {"q": "youtube", "id": "9QBQHI5Dk90", "titel": "Meniscus Tear: Causes, Symptoms, Diagnosis & Treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/migraine": [
+  {"q": "youtube", "id": "Vsh99sirx60", "titel": "Migraine Medications", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/mitral_regurgitation": [
+  {"q": "youtube", "id": "uQ8Hz_c3bd4", "titel": "Mitral Regurgitation (incompetence)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/multiple_myeloma": [
+  {"q": "youtube", "id": "CfhZLwS8P88", "titel": "Multiple Myeloma: Causes, Symptoms (CRAB), Diagnosis & Treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/multiple_sclerosis": [
+  {"q": "youtube", "id": "_S-S1fNOKu8", "titel": "Multiple Sclerosis", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/myasthenia": [
+  {"q": "youtube", "id": "FLUkKYfhFnk", "titel": "Myasthenia gravis", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/myocarditis": [
+  {"q": "youtube", "id": "fiNnL_uMrco", "titel": "Myocarditis  - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/narcolepsy": [
+  {"q": "youtube", "id": "D22MMeyFeRw", "titel": "Narcolepsy - NORD (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/nephrotic_syndrome": [
+  {"q": "youtube", "id": "I1hoGGWx_Hk", "titel": "Nephrotic Syndrome", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/obesity": [
+  {"q": "youtube", "id": "qJLuI4GqSu8", "titel": "Obesity and Metabolic Syndrome | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/ocd": [
+  {"q": "youtube", "id": "I8Jofzx_8p4", "titel": "Obsessive compulsive disorder (OCD) - causes, symptoms & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/osteoarthritis": [
+  {"q": "youtube", "id": "sUOlmI-naFs", "titel": "Osteoarthritis - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/osteoporosis": [
+  {"q": "youtube", "id": "2cz2rkBy2rg", "titel": "Osteoporosis (Part I)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/otitis_media": [
+  {"q": "youtube", "id": "jNSuTVokUvg", "titel": "Middle ear infection (Otitis media): Definition, pathogenesis, symptoms and treatment | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "common-diseases/ovarian_cancer": [
+  {"q": "youtube", "id": "vh56SbZoLLQ", "titel": "Ovarian cancer (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pancreatic_cancer": [
+  {"q": "youtube", "id": "TFZsRqzg9Og", "titel": "Understanding Pancreatic Cancer", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/pancreatitis": [
+  {"q": "youtube", "id": "UVof2fZdfjY", "titel": "Acute Pancreatitis - Overview (signs and symptoms, pathophysiology, investigations, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/parkinson": [
+  {"q": "youtube", "id": "7ptg1ec3r5w", "titel": "Parkinson disease - physiology, pathology, clinical manifestations, diagnosis, treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pcos": [
+  {"q": "youtube", "id": "OMTbHmLqm8M", "titel": "Polycystic Ovary Syndrome (PCOS) Pathology and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/pelvic_inflammatory_disease": [
+  {"q": "youtube", "id": "eYk3GdBw-28", "titel": "Pelvic inflammatory disease - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/peptic_ulcer": [
+  {"q": "youtube", "id": "E0IBMWQDEH4", "titel": "Peptic ulcer disease - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pericarditis": [
+  {"q": "youtube", "id": "n19xw1LMn_Y", "titel": "Pericarditis: Symptoms, Pathophysiology, Causes, Diagnosis and Treatments, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/periodontitis": [
+  {"q": "youtube", "id": "V2P2nDyWgXo", "titel": "Diagnosis of Periodontitis", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/peripheral_artery": [
+  {"q": "youtube", "id": "zU6JgZuqMmk", "titel": "Peripheral artery disease: Pathophysiology, Causes, Symptoms,  Diagnosis and Treatments, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/phaeochromocytoma": [
+  {"q": "youtube", "id": "tMQ8xub2kM0", "titel": "Phaeochromocytoma - A Visual Explanation For Students", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/phenylketonuria": [
+  {"q": "youtube", "id": "HYg0Id-C0uQ", "titel": "Phenylketonuria - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pleural_effusion": [
+  {"q": "youtube", "id": "gASiQ2I_4KY", "titel": "Pleural Effusion - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pneumonia": [
+  {"q": "youtube", "id": "lLWYU89bk2Y", "titel": "Pneumonia", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/pneumothorax": [
+  {"q": "youtube", "id": "M4D0I45_mQ0", "titel": "Pneumothorax", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/polymyalgia": [
+  {"q": "youtube", "id": "x2t71uY0o9c", "titel": "Polymyalgia Rheumatica: Visual Explanation for Students", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/polyneuropathy": [
+  {"q": "youtube", "id": "bVfN0RTdVmU", "titel": "Approach to Polyneuropathy - causes, pathophysiology, investigations", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/prostate_cancer": [
+  {"q": "youtube", "id": "YBcBOJbipgs", "titel": "Prostate Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/psoriasis": [
+  {"q": "youtube", "id": "MbmizU2O1XY", "titel": "Psoriasis: Types, Symptoms, Causes, Pathology, and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/ptsd": [
+  {"q": "youtube", "id": "Q0meIMQJ73I", "titel": "Post traumatic stress disorder | Mental health | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/pulmonary_embolism": [
+  {"q": "youtube", "id": "grY2AoAgI58", "titel": "Pulmonary Embolism, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/pulmonary_fibrosis": [
+  {"q": "youtube", "id": "UlIXdyW03Os", "titel": "Idiopathic Pulmonary Fibrosis - pathophysiology, signs and symptoms, investigation and treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/pyelonephritis": [
+  {"q": "youtube", "id": "LTLKh1CTbhI", "titel": "Understanding Pyelonephritis (Kidney Infections)", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/rabies": [
+  {"q": "youtube", "id": "OvRxDQdAtGc", "titel": "Rabies (Genus Lyssavirus)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/raynaud": [
+  {"q": "youtube", "id": "SKylpFb9ZMY", "titel": "Raynaud's Phenomenon - mechanism", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/reflux": [
+  {"q": "youtube", "id": "kXJLbFCeroc", "titel": "GORD (GERD) Gastro Oesophageal Reflux Disease  - Overview pathophysiology, treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/rheumatoid_arthritis": [
+  {"q": "youtube", "id": "DpgX9PPcQWA", "titel": "Rheumatoid Arthritis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/rubella": [
+  {"q": "youtube", "id": "1AaA53zaCXA", "titel": "Rubella (German measles) - Nursing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/schizophrenia": [
+  {"q": "youtube", "id": "xW1UeIxEzoM", "titel": "Schizophrenia | Behavior | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/sepsis": [
+  {"q": "youtube", "id": "-MXi4mOMmI4", "titel": "Sepsis and Septic Shock, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/septal_defect": [
+  {"q": "youtube", "id": "Mk4F9HCCh8A", "titel": "Ventricular septal defect", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/shingles": [
+  {"q": "youtube", "id": "eujuPbnVb1w", "titel": "Shingles: Pathophysiology, Symptoms, 3 stages of Infection, Complications, Management, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/sickle_cell": [
+  {"q": "youtube", "id": "mky_YWAp4UA", "titel": "Sickle Cell Disease, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/sinusitis": [
+  {"q": "youtube", "id": "zaUeoNhE2Xo", "titel": "Sinusitis, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/sleep_apnoea": [
+  {"q": "youtube", "id": "i5VWOUB0OP0", "titel": "Obstructive Sleep Apnoea", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/stomach_cancer": [
+  {"q": "youtube", "id": "jKN3MbBR7os", "titel": "Stomach cancer: Definition, causes, symptoms and treatment | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "common-diseases/stroke": [
+  {"q": "youtube", "id": "IpgFWK3qkhk", "titel": "Stroke (for patients & families)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/supraventricular_tachycardia": [
+  {"q": "youtube", "id": "gYfwk1fO0WQ", "titel": "Supraventricular Tachycardia (SVT, PSVT), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/syphilis": [
+  {"q": "youtube", "id": "qL1T4_Dj6n8", "titel": "Syphilis: Treponema pallidum", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "common-diseases/temporal_arteritis": [
+  {"q": "youtube", "id": "ck8W4GcYYe8", "titel": "Giant cell Arteritis and Takayasu arteritis (Large Vessel Vasculitis) - signs, pathophysiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "common-diseases/testicular_cancer": [
+  {"q": "youtube", "id": "AUkiaZU_ZdI", "titel": "Testicular Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/testicular_torsion": [
+  {"q": "youtube", "id": "6EsE-vgtlGI", "titel": "Testicular torsion: causes, symptoms, diagnosis and treatment - Clinical Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "common-diseases/tonsillitis": [
+  {"q": "youtube", "id": "_DNM039pUXE", "titel": "Tonsillitis | Respiratory system diseases | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "common-diseases/trigeminal_neuralgia": [
+  {"q": "youtube", "id": "2QN4RQ4ms0s", "titel": "Trigeminal Neuralgia (Tic Douloureux), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/tuberculosis": [
+  {"q": "youtube", "id": "Qjo9F6Uuca8", "titel": "Tuberculosis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "common-diseases/ulcerative_colitis": [
+  {"q": "youtube", "id": "QPolcKbTgIE", "titel": "Ulcerative colitis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "common-diseases/varicose_veins": [
+  {"q": "youtube", "id": "nWailEP2j_I", "titel": "Varicose veins: Definition, causes, symptoms and treatment | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "common-diseases/vascular_dementia": [
+  {"q": "youtube", "id": "WEdm36kUySQ", "titel": "Vascular Dementia Pathology, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "common-diseases/venous_insufficiency": [
+  {"q": "youtube", "id": "boxViet7FL0", "titel": "Understanding Chronic Venous Insufficiency", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "common-diseases/whooping_cough": [
+  {"q": "youtube", "id": "J1AXbqhDFuk", "titel": "Whooping Cough: Bordetella pertussis", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "digestive-system/achalasia": [
+  {"q": "youtube", "id": "coHQ3UPqvkw", "titel": "Achalasia (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/appendicitis": [
+  {"q": "youtube", "id": "gjakvwkB6Gk", "titel": "Appendicitis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/biliary_tract": [
+  {"q": "youtube", "id": "VSiifa2PR_Y", "titel": "Biliary Tract Diseases | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/bilirubin": [
+  {"q": "youtube", "id": "dJ_dasmimE4", "titel": "Bilirubin Metabolism", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/chylomicrons": [
+  {"q": "youtube", "id": "wQY0xpwqPfQ", "titel": "Metabolism | Lipoprotein Metabolism | Chylomicrons, VLDL, IDL, LDL, & HDL", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/cirrhosis": [
+  {"q": "youtube", "id": "R1f1gWCyutA", "titel": "Cirrhosis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/coeliac_disease": [
+  {"q": "youtube", "id": "ViJhwkjkt3g", "titel": "Understanding Coeliac Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "digestive-system/colorectal_cancer": [
+  {"q": "youtube", "id": "A6v-y6hr4EQ", "titel": "Colorectal Cancer - Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/constipation": [
+  {"q": "youtube", "id": "JW5tOqDppBU", "titel": "Medication-induced constipation: clinical Sciences", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/crohn_disease": [
+  {"q": "youtube", "id": "thzOJV-CHRo", "titel": "Crohn's disease (Crohn disease) - causes, symptoms & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/digestive_system": [
+  {"q": "youtube", "id": "1UvuBYUbFk0", "titel": "Digestive System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "digestive-system/diverticulosis": [
+  {"q": "youtube", "id": "dfk5MEbyZtI", "titel": "Understanding Diverticulosis and Diverticulitis", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "digestive-system/duodenum": [
+  {"q": "youtube", "id": "iEPXb8dme_o", "titel": "Duodenum: Anatomy and function | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/enteric_nervous_system": [
+  {"q": "youtube", "id": "OMQY9t9eC4g", "titel": "Neurology | Enteric Nervous System", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/exocrine_pancreas": [
+  {"q": "youtube", "id": "BtqlMr1rUT8", "titel": "Exocrine pancreas | Gastrointestinal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "digestive-system/fatty_liver": [
+  {"q": "youtube", "id": "yMoH3ycQvPQ", "titel": "Nonalcoholic Fatty Liver Disease (NAFLD), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "digestive-system/gallbladder": [
+  {"q": "youtube", "id": "jmJ1iwY3jEY", "titel": "Gallbladder Carcinoma: Causes, Symptoms, Diagnosis & Treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/gallstones": [
+  {"q": "youtube", "id": "31IZ8f6eNZo", "titel": "Gallstones (cholelithiasis)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/gastric_acid": [
+  {"q": "youtube", "id": "Rcb6I7gsl-Y", "titel": "Gastric Acid Physiology (Secretion, Ulcers, Acid Reflux and Treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/gerd": [
+  {"q": "youtube", "id": "kXJLbFCeroc", "titel": "GORD (GERD) Gastro Oesophageal Reflux Disease  - Overview pathophysiology, treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/glucagon": [
+  {"q": "youtube", "id": "oeGslDux6iY", "titel": "Endocrinology - Glucagon", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/gut_mucosa": [
+  {"q": "youtube", "id": "fBHr1RjqLHA", "titel": "Mucosa of the Larynx and Vocal Cords - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "digestive-system/hard_palate": [
+  {"q": "youtube", "id": "MC6p4ZSCacA", "titel": "Hard palate - Function, Definition & Anatomy - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/helicobacter": [
+  {"q": "youtube", "id": "y-shOXdsJeA", "titel": "Microbiology - Helicobacter Pylori (Ulcer)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/hepatitis": [
+  {"q": "youtube", "id": "IMUNWKAEhic", "titel": "Hepatitis C: Clinical Sciences", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/ileus": [
+  {"q": "youtube", "id": "6GhdESRDkqY", "titel": "Bowel Obstruction | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/inferior_mesenteric_artery": [
+  {"q": "youtube", "id": "Z05P4hSw-E0", "titel": "Inferior Mesenteric Artery - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "digestive-system/insulin": [
+  {"q": "youtube", "id": "1c6a0BNsyek", "titel": "Insulin and Glucagon Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/irritable_bowel": [
+  {"q": "youtube", "id": "qWq-Jvz_ddE", "titel": "Irritable Bowel Syndrome (IBS) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/jaundice": [
+  {"q": "youtube", "id": "gIACp5js4MU", "titel": "Jaundice - causes, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/lactose_intolerance": [
+  {"q": "youtube", "id": "bZw2exkVdh8", "titel": "Lactose intolerance", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/large_intestine": [
+  {"q": "youtube", "id": "PcUOVJEMyYs", "titel": "Anatomy of the large intestine | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/mesentery": [
+  {"q": "youtube", "id": "SCVvrP56xbc", "titel": "Mesentery: organ and functions (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/oesophagus": [
+  {"q": "youtube", "id": "BZ0JBiPeek8", "titel": "The Oesophagus (Esophagus) - Clinical Anatomy", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/oral_cavity": [
+  {"q": "youtube", "id": "jGCBAyX1uO0", "titel": "Anatomy of the oral cavity | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/pancreas_group": [
+  {"q": "youtube", "id": "9TSt9IuozMg", "titel": "Pancreas Clinical Anatomy and Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/pancreatic_duct": [
+  {"q": "youtube", "id": "x6MJWUtd5EQ", "titel": "Pancreatic duct system (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/pancreatitis": [
+  {"q": "youtube", "id": "9j9G3d2gRs4", "titel": "Pancreatitis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/peptic_ulcer": [
+  {"q": "youtube", "id": "E0IBMWQDEH4", "titel": "Peptic ulcer disease - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/peritoneal_cavity": [
+  {"q": "youtube", "id": "Uo3jDAXR_Ww", "titel": "Peritoneal Cavity - Part 1 - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "digestive-system/peritoneum": [
+  {"q": "youtube", "id": "fvzHnhbkwOk", "titel": "Anatomy of the peritoneum and peritoneal cavity", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/portal_hypertension": [
+  {"q": "youtube", "id": "LkXQTDb8g2U", "titel": "Portal Hypertension, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "digestive-system/portal_vein": [
+  {"q": "youtube", "id": "kotiVwDPKlE", "titel": "Hepatic portal vein: Anatomy and function | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/rectum": [
+  {"q": "youtube", "id": "Lzr9GGjh6YQ", "titel": "Colon, rectum, and anus | Gastrointestinal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "digestive-system/salivary_glands": [
+  {"q": "youtube", "id": "EYZPE5-7vZ8", "titel": "Salivary glands - Anatomy and Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "digestive-system/small_intestine": [
+  {"q": "youtube", "id": "7zq3s3F5Do8", "titel": "Small intestine 3: Absorption | Gastrointestinal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "digestive-system/soft_palate": [
+  {"q": "youtube", "id": "mkXwK3NY6Hs", "titel": "Soft palate: Muscles, Function & Definition - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "digestive-system/sphincter_of_oddi": [
+  {"q": "youtube", "id": "K-5AML6aCJk", "titel": "Sphincter of Oddi dysfunction (Year of the Zebra 2024)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/stomach": [
+  {"q": "youtube", "id": "1O2iHXhoRoA", "titel": "Stomach: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/superior_mesenteric_artery": [
+  {"q": "youtube", "id": "9kJbjbDB_NM", "titel": "Superior Mesenteric Artery - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "digestive-system/swallowing": [
+  {"q": "youtube", "id": "AeL8HA_TjKo", "titel": "Gastrointestinal | Deglutition (Swallowing)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "digestive-system/tongue": [
+  {"q": "youtube", "id": "NC3_RNRAvQc", "titel": "Tongue Muscles and the Hyoid Bone", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "digestive-system/ulcerative_colitis": [
+  {"q": "youtube", "id": "QPolcKbTgIE", "titel": "Ulcerative colitis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "digestive-system/vomiting_reflex": [
+  {"q": "youtube", "id": "GSHTLWbwKgo", "titel": "Physiology of Vomiting - Vomiting reflex (NEW)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/acromegaly": [
+  {"q": "youtube", "id": "U5VVSCVJt_w", "titel": "Understanding Acromegaly", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/adh": [
+  {"q": "youtube", "id": "HL89x3BTnmY", "titel": "Endocrinology | Antidiuretic Hormone (ADH)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/adrenal_gland": [
+  {"q": "youtube", "id": "HZhz-7Grux0", "titel": "Endocrinology | Adrenal Gland: Aldosterone", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/adrenal_medulla": [
+  {"q": "youtube", "id": "afzWLmd72Rk", "titel": "Endocrinology | Adrenal Medulla | Catecholamines", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/aldosterone": [
+  {"q": "youtube", "id": "Z0XPMFL45oo", "titel": "Aldosterone and ADH | Renal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/anterior_pituitary": [
+  {"q": "youtube", "id": "iLmwWF3aYgA", "titel": "Endocrinology | Hypothalamus: Anterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/calcitonin": [
+  {"q": "youtube", "id": "y64aXKCkHk4", "titel": "Endocrinology | Parathyroid Gland | Calcitonin", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/catecholamines": [
+  {"q": "youtube", "id": "afzWLmd72Rk", "titel": "Endocrinology | Adrenal Medulla | Catecholamines", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/cholesterol_precursor": [
+  {"q": "youtube", "id": "OVv8mLCS1kU", "titel": "Cholesterol Pharmacology: Statins and More", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "endocrine-system/cortisol": [
+  {"q": "youtube", "id": "S4oE1MngLoE", "titel": "Cortisol", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/cushing_syndrome": [
+  {"q": "youtube", "id": "v-jUwEpIzkE", "titel": "Cushing Syndrome, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "endocrine-system/diabetes_insipidus": [
+  {"q": "youtube", "id": "KvSMOPK44Tk", "titel": "Diabetes Insipidus", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/dopamine_pif": [
+  {"q": "youtube", "id": "Ac0gPhEkKN0", "titel": "Parkinson’s Disease: Dopamine Receptor Agonists and Monoamine Oxidase B Inhibitors", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "endocrine-system/endocrine_pancreas": [
+  {"q": "youtube", "id": "xNf--q0YMq8", "titel": "Endocrine pancreas | Gastrointestinal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/endocrine_system": [
+  {"q": "youtube", "id": "emvHaBiRY8Q", "titel": "Endocrine System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "endocrine-system/erythropoietin": [
+  {"q": "youtube", "id": "wqMQjsf1YD4", "titel": "Erythropoietin", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/fed_state": [
+  {"q": "youtube", "id": "ZEm8cxKaas8", "titel": "Fed State", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/follicular_phase": [
+  {"q": "youtube", "id": "gmKAuceSf-s", "titel": "Reproductive cycle graph-Follicular phase | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/gestational_diabetes": [
+  {"q": "youtube", "id": "UIQgolIGQEU", "titel": "Gestational Diabetes, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "endocrine-system/glucagon": [
+  {"q": "youtube", "id": "oeGslDux6iY", "titel": "Endocrinology - Glucagon", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/gluconeogenesis": [
+  {"q": "youtube", "id": "5oDjsuH-Rms", "titel": "Gluconeogenesis: unique reactions | Biomolecules | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/glycogenolysis": [
+  {"q": "youtube", "id": "YQV_ODVCzQQ", "titel": "Metabolism | Glycogenolysis", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/gpcr": [
+  {"q": "youtube", "id": "ZBSo_GFN3qI", "titel": "G Protein Coupled Receptors | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/graves_disease": [
+  {"q": "youtube", "id": "RuwM6M5ohW4", "titel": "Understanding Hyperthyroidism and Graves Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/growth_hormone": [
+  {"q": "youtube", "id": "_LKdNhF2WhI", "titel": "Endocrinology | Growth Hormone", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/hashimoto": [
+  {"q": "youtube", "id": "PM3bPiOaVL4", "titel": "Hashimoto thyroiditis", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/hyperparathyroidism": [
+  {"q": "youtube", "id": "66QgWReBAAY", "titel": "Hyperparathyroidism and the different types, causes, pathophysiology, treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/hyperthyroidism": [
+  {"q": "youtube", "id": "epWJ2v5qy5E", "titel": "Hyperthyroidism | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/hypoparathyroidism": [
+  {"q": "youtube", "id": "SfFzEA0SX0E", "titel": "Hypoparathyroidism - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/hypopituitarism": [
+  {"q": "youtube", "id": "hbIsel20bHM", "titel": "Hypopituitarism - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/hypothalamus_group": [
+  {"q": "youtube", "id": "hgoa_ZxX5Sg", "titel": "Neurology | Hypothalamus Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/hypothyroidism": [
+  {"q": "youtube", "id": "iiGszR7luHY", "titel": "Hypothyroidism: Pathology review", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/insulin": [
+  {"q": "youtube", "id": "1c6a0BNsyek", "titel": "Insulin and Glucagon Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/ketoacidosis": [
+  {"q": "youtube", "id": "r2tXTjb7EqU", "titel": "Diabetic Ketoacidosis (DKA) Pathophysiology, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "endocrine-system/luteal_phase": [
+  {"q": "youtube", "id": "uA7Xny276sk", "titel": "Reproductive cycle graph - Luteal phase | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/melatonin": [
+  {"q": "youtube", "id": "axAz4dxK8i0", "titel": "Understanding Melatonin", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/men_syndromes": [
+  {"q": "youtube", "id": "inzv8Qt39rA", "titel": "Multiple endocrine neoplasia - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/menopause": [
+  {"q": "youtube", "id": "l49i60tFbkU", "titel": "Menopause", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/menstrual_cycle": [
+  {"q": "youtube", "id": "h36poEtEbi4", "titel": "Menstrual Cycle Walkthrough: Phases & Hormonal Regulation", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "endocrine-system/menstruation": [
+  {"q": "youtube", "id": "QWvK7vnZ5gY", "titel": "Reconsidering Menstruation - Dr. Sophia Yen, CEO of Pandia Health", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/metabolic_syndrome": [
+  {"q": "youtube", "id": "qJLuI4GqSu8", "titel": "Obesity and Metabolic Syndrome | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/ovulation": [
+  {"q": "youtube", "id": "pzgUbyD6mCM", "titel": "Female Reproductive Cycle | Ovulation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/oxytocin": [
+  {"q": "youtube", "id": "dX1QsJ7e7LI", "titel": "Oxytocin and vasopressin/ADH (Posterior Pituitary Hormones) Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/parathyroid_glands": [
+  {"q": "youtube", "id": "5FfxX_2TOx8", "titel": "Thyroid and parathyroid glands: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/pcos": [
+  {"q": "youtube", "id": "OMTbHmLqm8M", "titel": "Polycystic Ovary Syndrome (PCOS) Pathology and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "endocrine-system/phaeochromocytoma": [
+  {"q": "youtube", "id": "tMQ8xub2kM0", "titel": "Phaeochromocytoma - A Visual Explanation For Students", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/pineal_gland": [
+  {"q": "youtube", "id": "gIECXsJmY7A", "titel": "Pineal Gland - Definition, Location & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "endocrine-system/pituitary": [
+  {"q": "youtube", "id": "77KMlnsIqHk", "titel": "Pituitary gland: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/placenta_endo": [
+  {"q": "youtube", "id": "xnRIF8SDYf8", "titel": "Placenta previa - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/positive_feedback": [
+  {"q": "youtube", "id": "1oEvhQTc5RQ", "titel": "Positive feedback loops - Human Physiology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "endocrine-system/posterior_pituitary": [
+  {"q": "youtube", "id": "13yGwDAvbQI", "titel": "Endocrinology | Hypothalamus: Posterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/progesterone": [
+  {"q": "youtube", "id": "hW4XpW7LfIM", "titel": "Estrogen & progesterone", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/prolactin": [
+  {"q": "youtube", "id": "SN-bYAJQJ7Y", "titel": "Endocrinology | Prolactin", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "endocrine-system/prolactinoma": [
+  {"q": "youtube", "id": "8gH3aYa4y7Q", "titel": "Prolactinoma - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/puberty": [
+  {"q": "youtube", "id": "oBubqC5mnFI", "titel": "Precocious puberty (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/suppression_test": [
+  {"q": "youtube", "id": "ZINZOob04IY", "titel": "Understanding The Dexamethasone Suppression Test", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/testosterone": [
+  {"q": "youtube", "id": "k4e70nG3T8U", "titel": "Testosterone | Reproductive system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "endocrine-system/thyroid_group": [
+  {"q": "youtube", "id": "b7JFqGMi9pk", "titel": "Thyroid Gland - Thyroid Hormones", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "endocrine-system/thyroid_hormones": [
+  {"q": "youtube", "id": "AQHYiZ0kMlI", "titel": "Understanding Thyroid Hormones", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "endocrine-system/turner_syndrome": [
+  {"q": "youtube", "id": "LIbhpyPL36U", "titel": "Turner syndrome (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "endocrine-system/type_1_diabetes": [
+  {"q": "youtube", "id": "JaYcs0wIxMk", "titel": "Type 1 Diabetes", "von": "Nucleus Medical Media", "sprache": "en"}
+ ],
+ "immune-system/anaphylaxis": [
+  {"q": "youtube", "id": "5Sn4bi3t7YE", "titel": "Anaphylaxis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/antigen_processing": [
+  {"q": "youtube", "id": "QX3lIiyJo54", "titel": "Antigen Processing and Presentation by Major Histocompatibility Complexes", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/antihistamines": [
+  {"q": "youtube", "id": "D5PHANcdA_E", "titel": "Pharmacology - ANTIHISTAMINES (MADE EASY)", "von": "Speed Pharmacology", "sprache": "en"}
+ ],
+ "immune-system/atopic_dermatitis": [
+  {"q": "youtube", "id": "HSHMqVyiAnc", "titel": "Atopic dermatitis (eczema) - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/b_cells": [
+  {"q": "youtube", "id": "wXzPqXP2WVE", "titel": "B Cells and Antibodies (Humoral Immunity)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/bacteria": [
+  {"q": "youtube", "id": "ORB866QSGv8", "titel": "Bacteria (Updated)", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "immune-system/basophils": [
+  {"q": "youtube", "id": "pqi3bUsEb3g", "titel": "Basophils and Eosinophils", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/calcineurin_inhibitors": [
+  {"q": "youtube", "id": "k6AuqbzNNoE", "titel": "Calcineurin Inhibitors (Tacrolimus and Cyclosporine) IL2 - Mechanism of action, adverse effects", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/chemokines": [
+  {"q": "youtube", "id": "k1T1IdkAcFM", "titel": "Cytokines and Chemokines", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/coeliac_immune": [
+  {"q": "youtube", "id": "ViJhwkjkt3g", "titel": "Understanding Coeliac Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "immune-system/complement_system": [
+  {"q": "youtube", "id": "VKmZXAQw2D8", "titel": "The Complement System, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/cytokines": [
+  {"q": "youtube", "id": "TAqO0Mq19JQ", "titel": "Cytokines", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/dendritic_cells": [
+  {"q": "youtube", "id": "TZh-PHfagDk", "titel": "Dendritic Cells: The Regulators", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/diapedesis": [
+  {"q": "youtube", "id": "jUecrQqcx7k", "titel": "Immunology - Innate Immunity (Diapedesis)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/eosinophils": [
+  {"q": "youtube", "id": "pqi3bUsEb3g", "titel": "Basophils and Eosinophils", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/exotoxins": [
+  {"q": "youtube", "id": "-9oJPfFTft0", "titel": "Endotoxins vs. Exotoxins", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "immune-system/gastric_acid_defence": [
+  {"q": "youtube", "id": "Rcb6I7gsl-Y", "titel": "Gastric Acid Physiology (Secretion, Ulcers, Acid Reflux and Treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/glucocorticoids_immune": [
+  {"q": "youtube", "id": "F2COZ97gCVo", "titel": "Glucocorticoids: Mechanisms and Side Effects", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/granulocytes": [
+  {"q": "youtube", "id": "4AoFy-ZPVeM", "titel": "Mast Cells: Strategic Granulocytes", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/herd_immunity": [
+  {"q": "youtube", "id": "34UWTlxK6Ks", "titel": "How Vaccines Work, Herd Immunity, Types of Vaccines, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/histamine": [
+  {"q": "youtube", "id": "N9pr28Ht_EQ", "titel": "Histamine and Antihistamines, Pharmacology, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/hypersensitivity": [
+  {"q": "youtube", "id": "6kb58CJAxHE", "titel": "Hypersensitivity pneumonitis", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/immune_cells": [
+  {"q": "youtube", "id": "9r0xzlpNjTw", "titel": "Understanding the Cells of the Immune System", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "immune-system/immune_system": [
+  {"q": "youtube", "id": "fSEFXl2XQpc", "titel": "Immune System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "immune-system/immunodeficiency": [
+  {"q": "youtube", "id": "ma7MVU8sjkI", "titel": "Human Immunodeficiency Virus (HIV)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/immunosuppressants": [
+  {"q": "youtube", "id": "vWh1AJwAIg0", "titel": "Pharmacology - IMMUNOSUPPRESSANTS (MADE EASY)", "von": "Speed Pharmacology", "sprache": "en"}
+ ],
+ "immune-system/inflammasome": [
+  {"q": "youtube", "id": "l4-DYqS_LbY", "titel": "The Inflammasome", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/inflammation": [
+  {"q": "youtube", "id": "1BpV6p8pXDg", "titel": "Inflammation - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/innate_immunity": [
+  {"q": "youtube", "id": "jUecrQqcx7k", "titel": "Immunology - Innate Immunity (Diapedesis)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/innate_lymphoid_cells": [
+  {"q": "youtube", "id": "qmpbnpMTzYQ", "titel": "Innate Lymphoid Cells", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/interleukin_1": [
+  {"q": "youtube", "id": "T3rzJKxE6BU", "titel": "Immunology - Interleukin 1 (IL1) physiology and IL1 antagonist pharmacology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/interleukin_6": [
+  {"q": "youtube", "id": "ZrnrRefuZCM", "titel": "Immunology - Interleukin 6 (IL6) physiology and IL6 antagonist pharmacology Tocilizumab", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/lupus": [
+  {"q": "youtube", "id": "0junqD4BLH4", "titel": "Systemic lupus erythematosus (SLE) - causes, symptoms, diagnosis & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/lymph_node": [
+  {"q": "youtube", "id": "CZYQlCVuAJE", "titel": "Lymph and Lymph Node Circulation", "von": "Nucleus Medical Media", "sprache": "en"}
+ ],
+ "immune-system/lymph_vessel_system": [
+  {"q": "youtube", "id": "CLneY6SoPi0", "titel": "How lymphatic vessels move fluid | Lymphatic system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "immune-system/lymphoma": [
+  {"q": "youtube", "id": "ycoumecc4d4", "titel": "Lymphoma | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "immune-system/macrophages": [
+  {"q": "youtube", "id": "mpR6sRTRMVE", "titel": "Macrophages: The Destroyers", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/mast_cells": [
+  {"q": "youtube", "id": "4AoFy-ZPVeM", "titel": "Mast Cells: Strategic Granulocytes", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/mhc_1": [
+  {"q": "youtube", "id": "7Zo2nv41pV4", "titel": "MHC class I and MHC class II molecules", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/microglia": [
+  {"q": "youtube", "id": "mw-rwhpAQe4", "titel": "Microglia | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "immune-system/mrna_vaccine": [
+  {"q": "youtube", "id": "XTLYXmgG8DU", "titel": "mRNA Vaccines - Layman’s version (Pfizer/Moderna COVID-19 vaccines), plus some FAQs, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/multiple_myeloma": [
+  {"q": "youtube", "id": "CfhZLwS8P88", "titel": "Multiple Myeloma: Causes, Symptoms (CRAB), Diagnosis & Treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/multiple_sclerosis_immune": [
+  {"q": "youtube", "id": "_S-S1fNOKu8", "titel": "Multiple Sclerosis", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "immune-system/myasthenia_immune": [
+  {"q": "youtube", "id": "FLUkKYfhFnk", "titel": "Myasthenia gravis", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/neutropenia": [
+  {"q": "youtube", "id": "qYDM0YU0KQE", "titel": "Severe Chronic Neutropenia (NORD)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/neutrophils": [
+  {"q": "youtube", "id": "LMSlPJNY2s0", "titel": "Neutrophils: First Line of Defense", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/nk_cells": [
+  {"q": "youtube", "id": "iATp8DO3RA8", "titel": "Natural Killer Cells: The Tumor Killers", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/parasites": [
+  {"q": "youtube", "id": "LSqiJozPpF0", "titel": "Parasites Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/pattern_recognition": [
+  {"q": "youtube", "id": "s-hpdPTjHzc", "titel": "Pattern Recognition Receptors", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/peripheral_tolerance": [
+  {"q": "youtube", "id": "jpL3wCxS-BM", "titel": "Peripheral Tolerance- causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "immune-system/rheumatoid_arthritis": [
+  {"q": "youtube", "id": "DpgX9PPcQWA", "titel": "Rheumatoid Arthritis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/sepsis": [
+  {"q": "youtube", "id": "-MXi4mOMmI4", "titel": "Sepsis and Septic Shock, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "immune-system/spleen": [
+  {"q": "youtube", "id": "RezL2xWFCe8", "titel": "Spleen Anatomy and Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/t_cell_receptor": [
+  {"q": "youtube", "id": "TUWHuDbFEsA", "titel": "T Cell Receptor Activation", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/t_cells": [
+  {"q": "youtube", "id": "KDnWla0k5us", "titel": "CD8+ T Cells", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "immune-system/toll_like_receptors": [
+  {"q": "youtube", "id": "cKSWHMRPOoI", "titel": "Immunology | Inflammation: Toll Like Receptors and Interferons: Part 4", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "immune-system/tonsils": [
+  {"q": "youtube", "id": "35ISWsTD-6I", "titel": "Tonsils - Clinical Anatomy (Palatine, lingual, tubal, adenoids)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "immune-system/type_1_diabetes_immune": [
+  {"q": "youtube", "id": "JaYcs0wIxMk", "titel": "Type 1 Diabetes", "von": "Nucleus Medical Media", "sprache": "en"}
+ ],
+ "immune-system/viruses": [
+  {"q": "youtube", "id": "8FqlTslU22s", "titel": "Viruses (Updated)", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "muscular-system/abdominal_muscles": [
+  {"q": "youtube", "id": "_G__kbKFRFg", "titel": "Muscles of the Abdominal Wall | Anatomy Made Easy", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/adductor_canal": [
+  {"q": "youtube", "id": "8yZBBpOx-mU", "titel": "Boundaries of the adductor canal - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/adductor_longus": [
+  {"q": "youtube", "id": "O5i9qtnKzuU", "titel": "Functions of the adductor longus muscle (preview) - Human 3D Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/adductor_magnus": [
+  {"q": "youtube", "id": "Qb_bdNkZbTo", "titel": "Functions of the adductor magnus muscle (preview) - Human 3D Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/anterior_leg": [
+  {"q": "youtube", "id": "oA59-qoI5xg", "titel": "Muscles of the anterior compartment of the leg - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/axillary_nerve": [
+  {"q": "youtube", "id": "Ifd4nNqB_Ws", "titel": "Axillary Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/back_muscles": [
+  {"q": "youtube", "id": "kynv6ZxBKBY", "titel": "Deep muscles of the back: deep layer - Quick Anatomy", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/biceps_brachii": [
+  {"q": "youtube", "id": "MWuF57uNC0M", "titel": "Biceps Brachii | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/biceps_femoris": [
+  {"q": "youtube", "id": "o9bm7WlxhWI", "titel": "Biceps femoris muscle anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/brachialis": [
+  {"q": "youtube", "id": "eYCld9bmQko", "titel": "Brachialis | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/cardiac_muscle": [
+  {"q": "youtube", "id": "uDXq6bcAkCg", "titel": "Cardiac muscle: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "muscular-system/chewing_muscles": [
+  {"q": "youtube", "id": "uEP4wYX01eo", "titel": "Muscles of Mastication - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/cn10": [
+  {"q": "youtube", "id": "NSjHvaGnX5A", "titel": "Vagus Nerve - Neuroanatomy and Functions, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "muscular-system/cn11": [
+  {"q": "youtube", "id": "Ojou2hi4FoU", "titel": "Neurology | Accessory Nerve: Cranial Nerve XI", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/cn12": [
+  {"q": "youtube", "id": "i-r96yEnjaw", "titel": "Hypoglossal nerve: course and branches (preview) - Human Neuroanatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/cn3": [
+  {"q": "youtube", "id": "HNk0nxl0SGc", "titel": "Neurology | Oculomotor Nerve: Cranial Nerve III", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/cn4": [
+  {"q": "youtube", "id": "MwH8lFBKdaM", "titel": "Neurology | Trochlear Nerve: Cranial Nerve IV", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/cn5_v3": [
+  {"q": "youtube", "id": "tnkEORRqFWQ", "titel": "Mandibular nerve: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/cn6": [
+  {"q": "youtube", "id": "w4D7ISERIXE", "titel": "Neurology | Abducens Nerve: Cranial Nerve VI", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/cn7": [
+  {"q": "youtube", "id": "q7qcQhR2M-Q", "titel": "Neurology | Facial Nerve: Cranial Nerve VII", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/cn9": [
+  {"q": "youtube", "id": "3JRODlOMaWo", "titel": "Glossopharyngeal Nerve Overview in 5 minutes - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/coracobrachialis": [
+  {"q": "youtube", "id": "6Jgtb6tcGZE", "titel": "Coracobrachialis | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/cubital_fossa": [
+  {"q": "youtube", "id": "mdnTFA2588Q", "titel": "Cubital Fossa | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/deltoid": [
+  {"q": "youtube", "id": "Fx1alu8UThQ", "titel": "Deltoid Muscle Anatomy | AnatomyZone", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/diaphragm": [
+  {"q": "youtube", "id": "6IK-YHK1ToM", "titel": "Diaphragm - Definition, Function, Muscle & Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/digastric": [
+  {"q": "youtube", "id": "CxqCWyindCI", "titel": "Digastric muscle - Origin, Insertion, Innervation & Function - Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/extensor_digitorum_longus": [
+  {"q": "youtube", "id": "4WZbUAH5rH8", "titel": "Functions of the extensor digitorum longus muscle (preview) - 3D Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/extensor_hallucis_longus": [
+  {"q": "youtube", "id": "rbA_diS0M8k", "titel": "Functions of the extensor hallucis longus muscle (preview) - 3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/extraocular_muscles": [
+  {"q": "youtube", "id": "f_rb6FMVHPk", "titel": "Extraocular Muscles | Eye Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/facial_expression_muscles": [
+  {"q": "youtube", "id": "3Z0nbAm2HPw", "titel": "Muscles of Facial Expression - Anatomy Tutorial PART 2", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/femoral_triangle": [
+  {"q": "youtube", "id": "-Obyz2hMsb8", "titel": "Femoral Triangle - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/fibularis_brevis": [
+  {"q": "youtube", "id": "OrD7_4unUJY", "titel": "Functions of the fibularis brevis muscle (preview) -  3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/fibularis_longus": [
+  {"q": "youtube", "id": "JiD4IVyLCsk", "titel": "Fibularis Longus Muscle Anatomy: Attachments, Innervation and Functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/flexor_digitorum_longus": [
+  {"q": "youtube", "id": "IKfkb3bVAZk", "titel": "Functions of the flexor digitorum longus muscle (preview) - 3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/flexor_hallucis_longus": [
+  {"q": "youtube", "id": "stbMrF8M2FA", "titel": "Functions of the flexor hallucis longus muscle (preview) - 3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/foot_muscles": [
+  {"q": "youtube", "id": "sjwoPpmuLhA", "titel": "Muscles of the foot (preview)- Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/forearm_extensors": [
+  {"q": "youtube", "id": "K2F-qb__p6A", "titel": "Posterior compartment of the forearm (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/gastrocnemius": [
+  {"q": "youtube", "id": "OkjgZz4dJxI", "titel": "Gastrocnemius muscle: Anatomy and function | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/golgi_tendon_organ": [
+  {"q": "youtube", "id": "CzeAcc39Cyo", "titel": "Neurology | Spinal Cord: Golgi Tendon Organ Reflex (GTO)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/gracilis": [
+  {"q": "youtube", "id": "pGaY3a4MAVs", "titel": "Gracilis Muscle Made EASY (Origin, Insertion & Actions)", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/iliopsoas": [
+  {"q": "youtube", "id": "g3msbln8pG8", "titel": "Iliopsoas muscle: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/infrahyoid_muscles": [
+  {"q": "youtube", "id": "HCk5tL7aWZY", "titel": "Infrahyoid muscles: Origin, insertion, innervation and function (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/infraspinatus": [
+  {"q": "youtube", "id": "SLJYGo60IbI", "titel": "Infraspinatus | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/inguinal_canal": [
+  {"q": "youtube", "id": "kyysICQWXH4", "titel": "Anatomy of the inguinal canal | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/laryngeal_muscles": [
+  {"q": "youtube", "id": "GEMquo7qxpg", "titel": "Muscles of the Larynx - Part 2 - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/latissimus_dorsi": [
+  {"q": "youtube", "id": "oDhv9EJ9gf8", "titel": "Latissimus Dorsi | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/length_tension": [
+  {"q": "youtube", "id": "uVFqEi5j1v0", "titel": "Sarcomere length-tension relationship | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "muscular-system/lower_limb_muscles": [
+  {"q": "youtube", "id": "q0WDD704P1M", "titel": "Muscles of the Lower Limb | Anatomy Model", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/median_nerve": [
+  {"q": "youtube", "id": "LSls4MWv3MQ", "titel": "Median Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/motor_end_plate": [
+  {"q": "youtube", "id": "lRJd56BCidg", "titel": "Neuromuscular junction, motor end-plate | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "muscular-system/muscular_system": [
+  {"q": "youtube", "id": "VUzhweM2YDQ", "titel": "Muscular system - Anatomical terminology for healthcare professionals | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/musculocutaneous_nerve": [
+  {"q": "youtube", "id": "Wru7UCHlbFU", "titel": "Musculocutaneous Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/obturator_externus": [
+  {"q": "youtube", "id": "BNqK9K9o_rI", "titel": "Obturator Externus Muscle Anatomy Made Simple", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/obturator_internus": [
+  {"q": "youtube", "id": "DITI2X24GHU", "titel": "Obturator internus muscle: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/palmar_interossei": [
+  {"q": "youtube", "id": "4ggHgQ7gnNE", "titel": "Palmar interossei muscles: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/pectoralis_major": [
+  {"q": "youtube", "id": "hfrUcSWD3Z8", "titel": "Pectoralis Major Muscle Anatomy | AnatomyZone", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/piriformis": [
+  {"q": "youtube", "id": "KtkXrF0H38w", "titel": "Piriformis Syndrome (buttock pain, siatica)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "muscular-system/plantaris": [
+  {"q": "youtube", "id": "-s2QOrv54-Q", "titel": "Functions of the plantaris muscle (preview) - 3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/popliteal_fossa": [
+  {"q": "youtube", "id": "-QsTZy2gga8", "titel": "Popliteal Fossa", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/popliteus": [
+  {"q": "youtube", "id": "eJwkIaCKPAA", "titel": "Popliteus muscle anatomy explained | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/quadratus_femoris": [
+  {"q": "youtube", "id": "PbTRkOlA2Kg", "titel": "Functions of the quadratus femoris muscle (preview) - 3D Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/quadriceps_femoris": [
+  {"q": "youtube", "id": "1Av_KKvCcVI", "titel": "Quadriceps Femoris Muscle - Origin, Insertion and Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/radial_nerve": [
+  {"q": "youtube", "id": "3M6dzH1i-GI", "titel": "Radial Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/rectus_femoris": [
+  {"q": "youtube", "id": "GuZrXzhwLzs", "titel": "Rectus femoris muscle: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/rotator_cuff": [
+  {"q": "youtube", "id": "RaIt79pPfgE", "titel": "Rotator Cuff | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/sarcomere": [
+  {"q": "youtube", "id": "uVFqEi5j1v0", "titel": "Sarcomere length-tension relationship | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "muscular-system/scalene_muscles": [
+  {"q": "youtube", "id": "hcDHwSs9DI0", "titel": "Scalene Muscles of the Neck - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/sciatic_nerve": [
+  {"q": "youtube", "id": "dKsnNi2APDA", "titel": "Sciatic nerve: branches, course and clinical significance - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/semimembranosus": [
+  {"q": "youtube", "id": "R7mcf_8SyB8", "titel": "Semimembranosus Anatomy Made EASY (Origin, Insertion & Actions)", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/semitendinosus": [
+  {"q": "youtube", "id": "PSjXcSqXjuM", "titel": "Semitendinosus muscle: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/serratus_anterior": [
+  {"q": "youtube", "id": "9RB5GxIvmVc", "titel": "Serratus anterior muscle: All you need to know", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/skeletal_muscle": [
+  {"q": "youtube", "id": "aRyisY4cvlg", "titel": "Skeletal muscle anatomy: Layers, structure and quiz", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/smooth_muscle": [
+  {"q": "youtube", "id": "FjHQImmNlls", "titel": "Smooth Muscle Contraction, Compared to Skeletal Muscle Contraction, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "muscular-system/soleus": [
+  {"q": "youtube", "id": "Jj-paLt7BV4", "titel": "Soleus muscle: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/sternocleidomastoid": [
+  {"q": "youtube", "id": "-pm3G_nAqJc", "titel": "Sternocleidomastoid muscle: Anatomy and function EXPLAINED | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/stretch_reflex": [
+  {"q": "youtube", "id": "Ya-3XHBWDqs", "titel": "Muscle stretch reflex | Organ Systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "muscular-system/subscapularis": [
+  {"q": "youtube", "id": "2PiMaQjHLI0", "titel": "Subscapularis |  Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/summation": [
+  {"q": "youtube", "id": "-DPkqpmm1sI", "titel": "Sequences, Factorials, and Summation Notation", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "muscular-system/suprahyoid_muscles": [
+  {"q": "youtube", "id": "ELs0nWAHfEQ", "titel": "Suprahyoid muscles (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/supraspinatus": [
+  {"q": "youtube", "id": "6DEtdFMTblA", "titel": "Supraspinatus | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/tendon": [
+  {"q": "youtube", "id": "qgw0OArNkF0", "titel": "Achilles Tendonitis and Tendon Rupture - Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "muscular-system/tensor_fasciae_latae": [
+  {"q": "youtube", "id": "grhjzKBqM94", "titel": "Tensor fasciae latae anatomy in less than 10 minutes | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/teres_minor": [
+  {"q": "youtube", "id": "UlADwGId8UI", "titel": "Teres Minor | Muscle Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/thenar_muscles": [
+  {"q": "youtube", "id": "RKMA2bVmTE0", "titel": "Thenar muscles of the hand (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/tibialis_anterior": [
+  {"q": "youtube", "id": "0AjYwhrSXNo", "titel": "Tibialis Anterior Muscle Anatomy: All you need to know!", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/tibialis_posterior": [
+  {"q": "youtube", "id": "pCqzCTTuDpo", "titel": "Tibialis posterior muscle: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/tongue_muscles": [
+  {"q": "youtube", "id": "EMm8advYgpA", "titel": "Muscles of the tongue: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/transversus_abdominis": [
+  {"q": "youtube", "id": "RFiyGkXaKZ4", "titel": "Transversus Abdominis Muscle: Function & Origins - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/trapezius": [
+  {"q": "youtube", "id": "_bvcmSvhQb8", "titel": "Trapezius muscle anatomy: origins, insertions, innervation and functions | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/triceps_brachii": [
+  {"q": "youtube", "id": "R-TxrDzYSdM", "titel": "Triceps Brachii Muscle - Origin, Insertion & Innervation - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/trunk_muscles": [
+  {"q": "youtube", "id": "WLsTijSCTOs", "titel": "Main muscles of the trunk (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/ulnar_nerve": [
+  {"q": "youtube", "id": "EoTfDy8T5vM", "titel": "Ulnar Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "muscular-system/upper_limb_muscles": [
+  {"q": "youtube", "id": "ToNL6jMEjuE", "titel": "Muscles of the Upper Limb", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "muscular-system/vastus_lateralis": [
+  {"q": "youtube", "id": "Ige7GBEWpss", "titel": "Vastus lateralis muscle: Anatomy and function | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "muscular-system/vastus_medialis": [
+  {"q": "youtube", "id": "aO_WAPao8gw", "titel": "Vastus medialis muscle: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/adrenal_medulla": [
+  {"q": "youtube", "id": "afzWLmd72Rk", "titel": "Endocrinology | Adrenal Medulla | Catecholamines", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/anterior_pituitary": [
+  {"q": "youtube", "id": "iLmwWF3aYgA", "titel": "Endocrinology | Hypothalamus: Anterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/arachnoid_mater": [
+  {"q": "youtube", "id": "cakxjODx3q0", "titel": "Arachnoid Mater Brain Layer - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/autonomic_nervous_system": [
+  {"q": "youtube", "id": "eeQ6c5nu-ck", "titel": "Autonomic Nervous System Introduction", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/axillary_nerve": [
+  {"q": "youtube", "id": "Ifd4nNqB_Ws", "titel": "Axillary Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/basal_ganglia": [
+  {"q": "youtube", "id": "sxDzMH02OYc", "titel": "Basal ganglia - motor loop - Quick Anatomy", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/blood_brain_barrier": [
+  {"q": "youtube", "id": "noWwbvmdhL0", "titel": "Blood Brain Barrier, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "nervous-system/brachial_plexus": [
+  {"q": "youtube", "id": "VdiFNYdIo1o", "titel": "Brachial Plexus - Branches - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/brainstem": [
+  {"q": "youtube", "id": "MxDP1B5mKWA", "titel": "Brainstem | Organ Systems | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "nervous-system/cerebellum": [
+  {"q": "youtube", "id": "wGn5Ji0rtsU", "titel": "Cerebellum", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "nervous-system/cerebral_cortex": [
+  {"q": "youtube", "id": "nm3jPxNYajI", "titel": "Cerebral cortex (preview) - Human histology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cerebrum": [
+  {"q": "youtube", "id": "1CCNldjSEXs", "titel": "Neurology | Cerebrum: Frontal Lobe Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cervical_plexus": [
+  {"q": "youtube", "id": "bNicIEt-_SM", "titel": "Cervical Plexus | Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/choroid_plexus": [
+  {"q": "youtube", "id": "jSta0wtQmho", "titel": "Choroid plexus (Plexus Choroideus) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn1": [
+  {"q": "youtube", "id": "VoZ4oyikyUs", "titel": "Neurology | Olfactory Nerve: Cranial Nerve I", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn10": [
+  {"q": "youtube", "id": "NSjHvaGnX5A", "titel": "Vagus Nerve - Neuroanatomy and Functions, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "nervous-system/cn11": [
+  {"q": "youtube", "id": "Ojou2hi4FoU", "titel": "Neurology | Accessory Nerve: Cranial Nerve XI", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn12": [
+  {"q": "youtube", "id": "i-r96yEnjaw", "titel": "Hypoglossal nerve: course and branches (preview) - Human Neuroanatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn2": [
+  {"q": "youtube", "id": "YTSLMCa-dQQ", "titel": "Optic nerve: branches and path (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn3": [
+  {"q": "youtube", "id": "HNk0nxl0SGc", "titel": "Neurology | Oculomotor Nerve: Cranial Nerve III", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn4": [
+  {"q": "youtube", "id": "MwH8lFBKdaM", "titel": "Neurology | Trochlear Nerve: Cranial Nerve IV", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn5": [
+  {"q": "youtube", "id": "WQjcaCblig8", "titel": "Neurology | Trigeminal Nerve: Cranial Nerve V", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn5_v2": [
+  {"q": "youtube", "id": "p_GsuRPDoeo", "titel": "Maxillary nerve: Branches, course (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn5_v3": [
+  {"q": "youtube", "id": "tnkEORRqFWQ", "titel": "Mandibular nerve: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn6": [
+  {"q": "youtube", "id": "w4D7ISERIXE", "titel": "Neurology | Abducens Nerve: Cranial Nerve VI", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn7": [
+  {"q": "youtube", "id": "q7qcQhR2M-Q", "titel": "Neurology | Facial Nerve: Cranial Nerve VII", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cn8": [
+  {"q": "youtube", "id": "_F5yvbCSIdQ", "titel": "Vestibulocochlear nerve: anatomy and function (preview) - Human Neuroanatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cn9": [
+  {"q": "youtube", "id": "3JRODlOMaWo", "titel": "Glossopharyngeal Nerve Overview in 5 minutes - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/cns": [
+  {"q": "youtube", "id": "Dn8MlIoalTo", "titel": "Central nervous system: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "nervous-system/cochlea": [
+  {"q": "youtube", "id": "x4ouSb-10C8", "titel": "Special Senses | Cochlea: Spiral Organ of Corti", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/cranial_nerves": [
+  {"q": "youtube", "id": "BKOcqlZnCIM", "titel": "Cranial Nerves Exam | Clinical Skills", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/dura_mater": [
+  {"q": "youtube", "id": "4dpJqGkoK9s", "titel": "Dura mater - Function, Location & Layers - Neuroanatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/enteric_nervous_system": [
+  {"q": "youtube", "id": "OMQY9t9eC4g", "titel": "Neurology | Enteric Nervous System", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/ependymal_cells": [
+  {"q": "youtube", "id": "PpvexFbd8e8", "titel": "Ependymal cells | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "nervous-system/fornix": [
+  {"q": "youtube", "id": "4owIaevWhc0", "titel": "Fornix of the Brain: Structure & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/frontal_lobe": [
+  {"q": "youtube", "id": "1CCNldjSEXs", "titel": "Neurology | Cerebrum: Frontal Lobe Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/glia": [
+  {"q": "youtube", "id": "64MgiEDWyRg", "titel": "Glial Cells - Neuroanatomy Basics - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/golgi_tendon_organ": [
+  {"q": "youtube", "id": "CzeAcc39Cyo", "titel": "Neurology | Spinal Cord: Golgi Tendon Organ Reflex (GTO)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/hypothalamus": [
+  {"q": "youtube", "id": "hgoa_ZxX5Sg", "titel": "Neurology | Hypothalamus Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/iliohypogastric_nerve": [
+  {"q": "youtube", "id": "9jLY627XU9E", "titel": "Iliohypogastric Nerve - Course & Innervation - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/ilioinguinal_nerve": [
+  {"q": "youtube", "id": "vL_px_7QDTg", "titel": "Ilioinguinal Nerve - Course & Innervation - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/lateral_ventricles": [
+  {"q": "youtube", "id": "r1PtCHzE6L4", "titel": "Lateral ventricles of the brain - Quick Anatomy", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/lumbar_plexus": [
+  {"q": "youtube", "id": "UmIDCHd0Ai4", "titel": "Lumbar Plexus - Structure and Branches - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/median_nerve": [
+  {"q": "youtube", "id": "LSls4MWv3MQ", "titel": "Median Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/medulla": [
+  {"q": "youtube", "id": "4GIcrYDnYiI", "titel": "Medulla Oblongata Anatomy", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "nervous-system/meninges": [
+  {"q": "youtube", "id": "XSMPB7y41E8", "titel": "Meninges of the Brain | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/microglia": [
+  {"q": "youtube", "id": "mw-rwhpAQe4", "titel": "Microglia | Nervous system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "nervous-system/midbrain": [
+  {"q": "youtube", "id": "t47ZbHh3Ytg", "titel": "Midbrain Lesions: Benedikt, Weber, Claude, Parinaud Syndrome", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/motor_unit": [
+  {"q": "youtube", "id": "wZj9_K5cfHE", "titel": "Motor unit - Anatomy & Physiology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/musculocutaneous_nerve": [
+  {"q": "youtube", "id": "Wru7UCHlbFU", "titel": "Musculocutaneous Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/nervous_system": [
+  {"q": "youtube", "id": "RNLceVI8jcc", "titel": "Nervous System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "nervous-system/neuromuscular_junction": [
+  {"q": "youtube", "id": "0mhAN4-8uWo", "titel": "Neuromuscular Junction", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "nervous-system/neuron": [
+  {"q": "youtube", "id": "BbUcWbtVjT4", "titel": "Neuron action potential - physiology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "nervous-system/neuron_types": [
+  {"q": "youtube", "id": "ZU0vpHaiPqc", "titel": "Types of neurons: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/occipital_lobe": [
+  {"q": "youtube", "id": "IBr5wCykSBE", "titel": "Neurology | Cerebrum: Occipital Lobe Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/olfactory_system": [
+  {"q": "youtube", "id": "wQJbsOWc344", "titel": "Olfactory System: Anatomy and Physiology, Pathways, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "nervous-system/oligodendrocyte": [
+  {"q": "youtube", "id": "wP-pfF-nT0w", "titel": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD)(Year of the Zebra 2026)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "nervous-system/parietal_lobe": [
+  {"q": "youtube", "id": "iWXSWTlgmJo", "titel": "Neurology | Cerebrum: Parietal Lobe Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/pia_mater": [
+  {"q": "youtube", "id": "vh4Vz-W35hs", "titel": "The Pia Mater (Meninges of the Brain) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/pineal_gland": [
+  {"q": "youtube", "id": "gIECXsJmY7A", "titel": "Pineal Gland - Definition, Location & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/pituitary_gland": [
+  {"q": "youtube", "id": "77KMlnsIqHk", "titel": "Pituitary gland: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "nervous-system/pns": [
+  {"q": "youtube", "id": "zvno6Mer-oE", "titel": "Peripheral nervous system: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "nervous-system/posterior_pituitary": [
+  {"q": "youtube", "id": "13yGwDAvbQI", "titel": "Endocrinology | Hypothalamus: Posterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/radial_nerve": [
+  {"q": "youtube", "id": "3M6dzH1i-GI", "titel": "Radial Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/retina": [
+  {"q": "youtube", "id": "Md5-kiJiPN0", "titel": "The Retina Explained: How Your Eyes Turn Light Into Vision", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/rubrospinal_tract": [
+  {"q": "youtube", "id": "nHkETLjPdrQ", "titel": "Neurology | Descending Tracts: Rubrospinal Tract", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/sacral_plexus": [
+  {"q": "youtube", "id": "DZ0IL1tHNxo", "titel": "Sacral Plexus | Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/sciatic_nerve": [
+  {"q": "youtube", "id": "dKsnNi2APDA", "titel": "Sciatic nerve: branches, course and clinical significance - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "nervous-system/semicircular_canals": [
+  {"q": "youtube", "id": "m10vi4liwgo", "titel": "Special Senses | Semicircular Canals: Cristae Ampullaris | BPPV", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/spinal_cord": [
+  {"q": "youtube", "id": "TBfsnFOdTHU", "titel": "Spinal Cord Injury, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "nervous-system/synapse": [
+  {"q": "youtube", "id": "i-XwPjN3ZtI", "titel": "Synapse Structure - Neuroanatomy Basics", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/temporal_lobe": [
+  {"q": "youtube", "id": "YevzCMVgO_w", "titel": "Neurology | Cerebrum: Temporal Lobe Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/thalamus": [
+  {"q": "youtube", "id": "L8SezbBHWJI", "titel": "Neurology | Thalamus Anatomy & Function", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/ulnar_nerve": [
+  {"q": "youtube", "id": "EoTfDy8T5vM", "titel": "Ulnar Nerve | 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "nervous-system/upper_motor_neuron": [
+  {"q": "youtube", "id": "lwTeoVZPuJM", "titel": "Neurology | Upper Motor Neuron vs Lower Motor Neuron Lesion | UMN vs LMN Lesion", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "nervous-system/white_matter": [
+  {"q": "youtube", "id": "TdE24ZXAok4", "titel": "Pyramidal tracts: White matter tracts - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "reproductive-system/breast": [
+  {"q": "youtube", "id": "iv28TEA99rg", "titel": "Breast Anatomy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/breast_cancer": [
+  {"q": "youtube", "id": "a1Ttvmt-NG8", "titel": "Breast Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/cervical_cancer": [
+  {"q": "youtube", "id": "9m-EpupYkRg", "titel": "Cervical Cancer, HPV, and Pap Test, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/cleavage": [
+  {"q": "youtube", "id": "P49nfNOzIy0", "titel": "Cleavage of Carbon-Carbon Bonds With Periodic Acid", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "reproductive-system/down_syndrome": [
+  {"q": "youtube", "id": "EKtO9DlEgjA", "titel": "Down syndrome (Trisomy 21) - causes, symptoms, diagnosis, & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/ductus_arteriosus": [
+  {"q": "youtube", "id": "3Z0npv4wzmM", "titel": "Patent ductus arteriosus - physiology, pathology, clinical manifestations, diagnosis, treatment", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/ectoderm": [
+  {"q": "youtube", "id": "u6203vWPFU0", "titel": "Embryology | Ectoderm", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/ectopic_pregnancy": [
+  {"q": "youtube", "id": "NPR1ocFayFc", "titel": "Ectopic Pregnancy, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/emission": [
+  {"q": "youtube", "id": "12yg1R0RtSk", "titel": "Emission spectrum of hydrogen | Physical Processes | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/endoderm": [
+  {"q": "youtube", "id": "1BlAplt6ydM", "titel": "Embryology | Endoderm", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/endometriosis": [
+  {"q": "youtube", "id": "LYdE-osNe84", "titel": "Endometriosis: Clinical Nursing Care", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/erection": [
+  {"q": "youtube", "id": "33m9pN_vAI4", "titel": "Male Reproductive System | Erection & Ejaculation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/fetal_circulation": [
+  {"q": "youtube", "id": "-IRkisEtzsk", "titel": "Fetal circulation right before birth | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/folic_acid": [
+  {"q": "youtube", "id": "Q2B35HB78bE", "titel": "Antibiotics: Folic Acid Pathway Inhibitors: Part 2", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/follicular_phase": [
+  {"q": "youtube", "id": "gmKAuceSf-s", "titel": "Reproductive cycle graph-Follicular phase | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/foramen_ovale": [
+  {"q": "youtube", "id": "cgccQVcFLi4", "titel": "Foramen ovale and ductus arteriosus | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/gastrulation": [
+  {"q": "youtube", "id": "7SK-WPnF1Dc", "titel": "Embryology | Gastrulation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/gestational_diabetes": [
+  {"q": "youtube", "id": "UIQgolIGQEU", "titel": "Gestational Diabetes, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/implantation": [
+  {"q": "youtube", "id": "1KL8HAm3uSY", "titel": "Implantation | Behavior | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/infertility": [
+  {"q": "youtube", "id": "0ZCEEY0cecA", "titel": "Understanding Infertility Causes and Investigations", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "reproductive-system/labour": [
+  {"q": "youtube", "id": "w0iDfcAYZWc", "titel": "Obstetrics - Stages of Labour", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "reproductive-system/lactation": [
+  {"q": "youtube", "id": "AFeiUyW1in4", "titel": "Physiology of lactation: Nursing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/luteal_phase": [
+  {"q": "youtube", "id": "uA7Xny276sk", "titel": "Reproductive cycle graph - Luteal phase | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/meiosis": [
+  {"q": "youtube", "id": "DnUgs16kyho", "titel": "Meiosis, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/menopause": [
+  {"q": "youtube", "id": "l49i60tFbkU", "titel": "Menopause", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "reproductive-system/menstrual_cycle": [
+  {"q": "youtube", "id": "h36poEtEbi4", "titel": "Menstrual Cycle Walkthrough: Phases & Hormonal Regulation", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "reproductive-system/menstruation": [
+  {"q": "youtube", "id": "QWvK7vnZ5gY", "titel": "Reconsidering Menstruation - Dr. Sophia Yen, CEO of Pandia Health", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/mesoderm": [
+  {"q": "youtube", "id": "Az6yzmeI4fU", "titel": "Embryology | Mesoderm", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/neural_crest": [
+  {"q": "youtube", "id": "BtLyik7oAxc", "titel": "Embryology | Neurulation, Vesiculation, Neural Crest Cell Migration", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/neural_tube": [
+  {"q": "youtube", "id": "w0pq5Qo5r4E", "titel": "Neural tube defects: Clinical Nursing Care", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/neurulation": [
+  {"q": "youtube", "id": "BtLyik7oAxc", "titel": "Embryology | Neurulation, Vesiculation, Neural Crest Cell Migration", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/ovarian_cancer": [
+  {"q": "youtube", "id": "vh56SbZoLLQ", "titel": "Ovarian cancer (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/ovarian_cycle": [
+  {"q": "youtube", "id": "VYSFNwTUkG0", "titel": "The ovarian cycle | Reproductive system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/ovulation": [
+  {"q": "youtube", "id": "pzgUbyD6mCM", "titel": "Female Reproductive Cycle | Ovulation", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/oxytocin": [
+  {"q": "youtube", "id": "dX1QsJ7e7LI", "titel": "Oxytocin and vasopressin/ADH (Posterior Pituitary Hormones) Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "reproductive-system/pcos": [
+  {"q": "youtube", "id": "OMTbHmLqm8M", "titel": "Polycystic Ovary Syndrome (PCOS) Pathology and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/pelvic_inflammatory_disease": [
+  {"q": "youtube", "id": "eYk3GdBw-28", "titel": "Pelvic inflammatory disease - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/perimenopause": [
+  {"q": "youtube", "id": "9XoI5jF1qoA", "titel": "Menopause, Perimenopause, Symptoms and Management, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "reproductive-system/pharyngeal_arches": [
+  {"q": "youtube", "id": "edkgQEqcmzg", "titel": "Pharyngeal arches, pouches, and clefts - embryology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/placenta": [
+  {"q": "youtube", "id": "xnRIF8SDYf8", "titel": "Placenta previa - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/placental_abruption": [
+  {"q": "youtube", "id": "79NnsYrAXz4", "titel": "Placental abruption | Reproductive system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/progesterone": [
+  {"q": "youtube", "id": "hW4XpW7LfIM", "titel": "Estrogen & progesterone", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/prolactin": [
+  {"q": "youtube", "id": "SN-bYAJQJ7Y", "titel": "Endocrinology | Prolactin", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/prostate": [
+  {"q": "youtube", "id": "8smY6v3y8oA", "titel": "Prostate Disorders | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/prostate_cancer": [
+  {"q": "youtube", "id": "YBcBOJbipgs", "titel": "Prostate Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/puberty": [
+  {"q": "youtube", "id": "oBubqC5mnFI", "titel": "Precocious puberty (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/reproductive_system": [
+  {"q": "youtube", "id": "H5hqwZRnBBw", "titel": "Reproductive System | Fertilization", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/spermatogenesis": [
+  {"q": "youtube", "id": "QUJ-xnv53UM", "titel": "Spermatogenesis | Reproductive system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/syphilis": [
+  {"q": "youtube", "id": "qL1T4_Dj6n8", "titel": "Syphilis: Treponema pallidum", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "reproductive-system/testicular_cancer": [
+  {"q": "youtube", "id": "AUkiaZU_ZdI", "titel": "Testicular Cancer | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "reproductive-system/testicular_torsion": [
+  {"q": "youtube", "id": "6EsE-vgtlGI", "titel": "Testicular torsion: causes, symptoms, diagnosis and treatment - Clinical Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "reproductive-system/testosterone": [
+  {"q": "youtube", "id": "k4e70nG3T8U", "titel": "Testosterone | Reproductive system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "reproductive-system/umbilical_cord": [
+  {"q": "youtube", "id": "ymKnClhP8uU", "titel": "Development of the umbilical cord", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "reproductive-system/uterus": [
+  {"q": "youtube", "id": "PMI-iJwNt3Y", "titel": "Uterus - Anatomy, Definition and Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "reproductive-system/vagina": [
+  {"q": "youtube", "id": "H2frmAhXLgk", "titel": "Cervix and vagina: Histology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/ace_lung": [
+  {"q": "youtube", "id": "4NYVBtt0ioI", "titel": "Angiotensin-Converting Enzyme Inhibitors (ACE Inhibitors)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "respiratory-system/airway_resistance": [
+  {"q": "youtube", "id": "EBmPGDJD1lM", "titel": "Respiratory | Airway Resistance", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/alveoli": [
+  {"q": "youtube", "id": "tQNspawXbEo", "titel": "Alveoli - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "respiratory-system/ards": [
+  {"q": "youtube", "id": "bXWksu3APic", "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/asthma": [
+  {"q": "youtube", "id": "xf4p8LqxYFY", "titel": "Asthma", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/bohr_effect": [
+  {"q": "youtube", "id": "dHi9ctwDUnc", "titel": "Bohr effect vs. Haldane effect | Human anatomy and physiology | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/boyles_law": [
+  {"q": "youtube", "id": "PIM4G3IZk5Y", "titel": "Boyle's law | Physical Processes | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/breathing_mechanics": [
+  {"q": "youtube", "id": "-oVL0CDduAY", "titel": "Respiratory | Mechanics of Breathing: Expiration | Part 3", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/bronchiectasis": [
+  {"q": "youtube", "id": "zI0A2rF8gbg", "titel": "Bronchiectasis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/bronchioles": [
+  {"q": "youtube", "id": "Rhf5woaE-Kc", "titel": "Bronchi and bronchioles - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "respiratory-system/central_chemoreceptors": [
+  {"q": "youtube", "id": "lVacrVMmJX8", "titel": "Central chemoreceptors | Respiratory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/chronic_bronchitis": [
+  {"q": "youtube", "id": "Y29bTzKK_P8", "titel": "Chronic bronchitis (COPD) - causes, symptoms, diagnosis, treatment & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/copd": [
+  {"q": "youtube", "id": "W45U1pslKVI", "titel": "Chronic Obstructive Pulmonary Disease (COPD) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/cystic_fibrosis": [
+  {"q": "youtube", "id": "Ihx19-56Kzc", "titel": "Cystic Fibrosis: Pathophysiology, Genetics, Symptoms, Diagnosis and Treatments, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/diaphragm_breathing": [
+  {"q": "youtube", "id": "6IK-YHK1ToM", "titel": "Diaphragm - Definition, Function, Muscle & Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "respiratory-system/diffusing_capacity": [
+  {"q": "youtube", "id": "oOkNS-vvnhQ", "titel": "Diffusing capacity of the lung for carbon monoxide (DLCO) | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/emphysema": [
+  {"q": "youtube", "id": "l_xZrdyK1-s", "titel": "Emphysema Treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "respiratory-system/ficks_law": [
+  {"q": "youtube", "id": "Cg4KlmI_acs", "titel": "Fick's law of diffusion | Respiratory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/function_tests": [
+  {"q": "youtube", "id": "wIehD382pkU", "titel": "Interpreting Lung Function Tests (Spirometry)", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "respiratory-system/glossopharyngeal_breathing": [
+  {"q": "youtube", "id": "3JRODlOMaWo", "titel": "Glossopharyngeal Nerve Overview in 5 minutes - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "respiratory-system/haldane_effect": [
+  {"q": "youtube", "id": "dHi9ctwDUnc", "titel": "Bohr effect vs. Haldane effect | Human anatomy and physiology | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/henrys_law": [
+  {"q": "youtube", "id": "Wiuat7KdMmA", "titel": "Henry's law | Respiratory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/hypoxic_vasoconstriction": [
+  {"q": "youtube", "id": "SJ1gu_WRx5o", "titel": "Hypoxic pulmonary vasoconstriction | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/larynx": [
+  {"q": "youtube", "id": "Z3S2dD9BrSY", "titel": "Larynx - Cartilages - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "respiratory-system/lung_cancer": [
+  {"q": "youtube", "id": "aFjGS_g2oaY", "titel": "Lung cancer: Nursing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/lung_compliance": [
+  {"q": "youtube", "id": "cGhKJYfXW-c", "titel": "Compliance and elastance | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/lung_volumes": [
+  {"q": "youtube", "id": "yJzbiVUL58Y", "titel": "Spirometry, Lung Volumes & Capacities, Restrictive & Obstructive Diseases, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/lungs_pleura": [
+  {"q": "youtube", "id": "hog2PeS3K5k", "titel": "Anatomy of the Lungs and Pleura", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/mediastinum": [
+  {"q": "youtube", "id": "Io4S7HmnNqE", "titel": "Mediastinum - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "respiratory-system/nasal_cavity": [
+  {"q": "youtube", "id": "iwwFPQk7SJU", "titel": "Clinical Anatomy  - Nasal Cavity and Sinuses", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "respiratory-system/oxygen": [
+  {"q": "youtube", "id": "a19T5CX2b-g", "titel": "Oxygen content | Human anatomy and physiology | Health & Medicine | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/partial_pressure": [
+  {"q": "youtube", "id": "ch61milcTUU", "titel": "Partial pressure | Physical Processes | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/peripheral_chemoreceptors": [
+  {"q": "youtube", "id": "cJXY3Cywrnc", "titel": "Peripheral chemoreceptors | Respiratory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/pharynx": [
+  {"q": "youtube", "id": "CDNjZo-raHM", "titel": "Muscles of the pharynx: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "respiratory-system/pleura": [
+  {"q": "youtube", "id": "qiZrjs8c2Ck", "titel": "Lung Pleura - Clinical Anatomy and Physiology", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "respiratory-system/pleural_effusion": [
+  {"q": "youtube", "id": "gASiQ2I_4KY", "titel": "Pleural Effusion - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/pneumonia": [
+  {"q": "youtube", "id": "lLWYU89bk2Y", "titel": "Pneumonia", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/pneumothorax": [
+  {"q": "youtube", "id": "M4D0I45_mQ0", "titel": "Pneumothorax", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "respiratory-system/pulmonary_embolism": [
+  {"q": "youtube", "id": "grY2AoAgI58", "titel": "Pulmonary Embolism, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/pulmonary_fibrosis": [
+  {"q": "youtube", "id": "UlIXdyW03Os", "titel": "Idiopathic Pulmonary Fibrosis - pathophysiology, signs and symptoms, investigation and treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "respiratory-system/pulmonary_hypertension": [
+  {"q": "youtube", "id": "LzlG_pxiKzY", "titel": "Pulmonary Hypertension, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/respiratory_acidosis": [
+  {"q": "youtube", "id": "AzayLen_WJE", "titel": "Respiratory acidosis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/respiratory_alkalosis": [
+  {"q": "youtube", "id": "30dwJd5k6vY", "titel": "Respiratory alkalosis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "respiratory-system/respiratory_failure": [
+  {"q": "youtube", "id": "Tz_kvGImCkI", "titel": "Respiratory Failure | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/respiratory_system": [
+  {"q": "youtube", "id": "v_j-LD2YEqg", "titel": "Respiratory System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "respiratory-system/restrictive_diseases": [
+  {"q": "youtube", "id": "lk79h6L_vUk", "titel": "Restrictive Lung Diseases | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/sleep_apnoea": [
+  {"q": "youtube", "id": "i5VWOUB0OP0", "titel": "Obstructive Sleep Apnoea", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "respiratory-system/spirometry": [
+  {"q": "youtube", "id": "yJzbiVUL58Y", "titel": "Spirometry, Lung Volumes & Capacities, Restrictive & Obstructive Diseases, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/surface_tension": [
+  {"q": "youtube", "id": "pmagWO-kQ0M", "titel": "Surface Tension and Adhesion | Fluids | Physics | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "respiratory-system/surfactant": [
+  {"q": "youtube", "id": "gjLCu8qe2nI", "titel": "Respiratory | Surface Tension & Surfactant in Alveoli", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/tuberculosis": [
+  {"q": "youtube", "id": "Qjo9F6Uuca8", "titel": "Tuberculosis | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "respiratory-system/vagus_breathing": [
+  {"q": "youtube", "id": "NSjHvaGnX5A", "titel": "Vagus Nerve - Neuroanatomy and Functions, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "respiratory-system/ventilation": [
+  {"q": "youtube", "id": "KITa-HNpJgU", "titel": "Control of Ventilation (Respiration), Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skeletal-system/ankle_joint": [
+  {"q": "youtube", "id": "lPLdoFQlZXQ", "titel": "Ankle Joint - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/calcitonin": [
+  {"q": "youtube", "id": "y64aXKCkHk4", "titel": "Endocrinology | Parathyroid Gland | Calcitonin", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skeletal-system/carpals": [
+  {"q": "youtube", "id": "zwWd-Fl8Q0Y", "titel": "Learn all 8 carpal bones in 12 minutes | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/cervical_vertebrae": [
+  {"q": "youtube", "id": "U3wx14CWPCQ", "titel": "Atlas & Axis Cervical Vertebrae (C1-C2) Anatomy", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skeletal-system/clavicle": [
+  {"q": "youtube", "id": "J7HfnAn_Rhc", "titel": "Clavicle and Scapula - Shoulder Girdle - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/costovertebral_joints": [
+  {"q": "youtube", "id": "nwmf-jV6N7Y", "titel": "Costovertebral joints and ligaments (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/elbow_joint": [
+  {"q": "youtube", "id": "S1Jo3Asc68g", "titel": "Elbow Joint - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/endochondral_ossification": [
+  {"q": "youtube", "id": "3WBz2S9_mn8", "titel": "Histology of endochondral ossification - Quick Histology | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/ethmoid_bone": [
+  {"q": "youtube", "id": "Nzt4QRWmr6U", "titel": "Ethmoid Bone of the Viscerocranium - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/facial_skeleton": [
+  {"q": "youtube", "id": "uMhQW1F78aA", "titel": "Facial Skeleton | Skull Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/fibula": [
+  {"q": "youtube", "id": "8Y4WZxDnEEM", "titel": "Tibia and Fibula: Skeletal Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/foot_skeleton": [
+  {"q": "youtube", "id": "BQTV-iUFAl0", "titel": "Bones of the Foot - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/foramen_ovale": [
+  {"q": "youtube", "id": "cgccQVcFLi4", "titel": "Foramen ovale and ductus arteriosus | Circulatory system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skeletal-system/glenohumeral_joint": [
+  {"q": "youtube", "id": "vG1XQkj3Yx0", "titel": "Shoulder Joint -  Glenohumeral Joint - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/hand_skeleton": [
+  {"q": "youtube", "id": "4amn0a_mGU0", "titel": "Bones of the Hand and Wrist - Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/hip_bone": [
+  {"q": "youtube", "id": "kewOSQYR5NE", "titel": "Pelvis (Hip bone) and Femur - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/hip_joint": [
+  {"q": "youtube", "id": "ZWcdMj8wRos", "titel": "Hip Joint - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/humerus": [
+  {"q": "youtube", "id": "GBg3aQ7B1QE", "titel": "Humerus Bone - Anatomy, Definition & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/intramembranous_ossification": [
+  {"q": "youtube", "id": "b3S39a_ESlE", "titel": "Histology of intramembranous ossification - Quick Histology", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/joints": [
+  {"q": "youtube", "id": "8hqyQIyenxA", "titel": "Joints: Structure and Types of Motion", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "skeletal-system/knee_joint": [
+  {"q": "youtube", "id": "v4RUqVQFJew", "titel": "Knee joint: Anatomy and functions", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/lumbar_vertebrae": [
+  {"q": "youtube", "id": "PM8-C6Lzpso", "titel": "Thoracic vertebrae vs. Lumbar vertebrae - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/mandible": [
+  {"q": "youtube", "id": "_lHosB-c_fQ", "titel": "Mandible | Skull Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/meniscus": [
+  {"q": "youtube", "id": "TOpzgwNWiq4", "titel": "Clinical Anatomy - Meniscus", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skeletal-system/metacarpals": [
+  {"q": "youtube", "id": "FA1hVBCHvug", "titel": "Hand bones: Phalanges, metacarpals, and more (preview) - Human anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/patella": [
+  {"q": "youtube", "id": "3dogdMCSR2Q", "titel": "Nail-Patella syndrome (Year of the Zebra)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "skeletal-system/pectoral_girdle": [
+  {"q": "youtube", "id": "f3I0288WoDM", "titel": "Shoulder (Pectoral) Girdle - Muscles and Movements - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/pelvis": [
+  {"q": "youtube", "id": "kewOSQYR5NE", "titel": "Pelvis (Hip bone) and Femur - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/radius": [
+  {"q": "youtube", "id": "h2ZdM1RmhLQ", "titel": "Radius and Ulna Anatomy", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skeletal-system/sacrum": [
+  {"q": "youtube", "id": "93c9nlxbMUw", "titel": "Landmarks of the sacrum and coccyx (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/scapula": [
+  {"q": "youtube", "id": "70j06vbmclM", "titel": "Scapula Anatomy", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skeletal-system/skeletal_system": [
+  {"q": "youtube", "id": "m26gr04HIVE", "titel": "Skeletal System", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "skeletal-system/sphenoid_bone": [
+  {"q": "youtube", "id": "juQY6VLtV54", "titel": "Sphenoid Bone - Definition, Location & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/sternal_angle": [
+  {"q": "youtube", "id": "qT2pagw-EjE", "titel": "Sternal Angle - Angle of Louis - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/sternoclavicular_joint": [
+  {"q": "youtube", "id": "CXAIhJPJVgI", "titel": "Sternoclavicular Joint - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/sternum": [
+  {"q": "youtube", "id": "711l2AJ6-Rc", "titel": "Sternum - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skeletal-system/synovial_joints": [
+  {"q": "youtube", "id": "S3pdFxXQNiY", "titel": "Types of synovial joints (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/temporal_bone": [
+  {"q": "youtube", "id": "puforvGUiSY", "titel": "Temporal Bone - Definition, Location & Parts - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/temporomandibular_joint": [
+  {"q": "youtube", "id": "mB468Jh9aAY", "titel": "Temporomandibular Joint (TMJ) Anatomy and Disc Displacement Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skeletal-system/thoracic_vertebrae": [
+  {"q": "youtube", "id": "PM8-C6Lzpso", "titel": "Thoracic vertebrae vs. Lumbar vertebrae - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/vertebral_column": [
+  {"q": "youtube", "id": "hruccsw8nQE", "titel": "Vertebral column: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skeletal-system/vitamin_d": [
+  {"q": "youtube", "id": "hHFD62SqJ9M", "titel": "Vitamin D for respiratory infections: Coronavirus Pandemic—Daily Report with Rishi Desai, MD, MPH", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "skin-and-senses/accommodation": [
+  {"q": "youtube", "id": "xoAUMmZ0pzc", "titel": "Schemas, assimilation, and accommodation | Processing the Environment | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/astigmatism": [
+  {"q": "youtube", "id": "38EORCNMSUw", "titel": "Astigmatism: Types, Causes, Symptoms and Treatment Options, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/atopic_dermatitis": [
+  {"q": "youtube", "id": "HSHMqVyiAnc", "titel": "Atopic dermatitis (eczema) - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "skin-and-senses/bitemporal_hemianopia": [
+  {"q": "youtube", "id": "alii0GcqUnM", "titel": "Understanding Bitemporal Hemianopia", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "skin-and-senses/ciliary_body": [
+  {"q": "youtube", "id": "RALa0spXy_Q", "titel": "Lens and ciliary body: anatomy, histology and action (preview) | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/cochlea": [
+  {"q": "youtube", "id": "x4ouSb-10C8", "titel": "Special Senses | Cochlea: Spiral Organ of Corti", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skin-and-senses/conjunctiva": [
+  {"q": "youtube", "id": "lFKF-swdmnI", "titel": "Eyelids and tunica conjunctiva (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/decibel": [
+  {"q": "youtube", "id": "_p-WyPg1sbU", "titel": "Decibel Scale | Mechanical waves and sound | Physics | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/diabetic_retinopathy": [
+  {"q": "youtube", "id": "VIrkurR446s", "titel": "Diabetic retinopathy | Endocrine system diseases | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/epidermis": [
+  {"q": "youtube", "id": "TjYbFdSY0LA", "titel": "What is skin? (Epidermis) | Integumentary system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/extraocular_muscles": [
+  {"q": "youtube", "id": "f_rb6FMVHPk", "titel": "Extraocular Muscles | Eye Anatomy", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "skin-and-senses/eyelids": [
+  {"q": "youtube", "id": "lFKF-swdmnI", "titel": "Eyelids and tunica conjunctiva (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/glaucoma": [
+  {"q": "youtube", "id": "TgjdPgSxeYg", "titel": "Development of Glaucoma Animation, Open Angle vs Angle Closure Glaucoma.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/golgi_tendon_organ": [
+  {"q": "youtube", "id": "CzeAcc39Cyo", "titel": "Neurology | Spinal Cord: Golgi Tendon Organ Reflex (GTO)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skin-and-senses/hearing": [
+  {"q": "youtube", "id": "m_9SqIQ0BQQ", "titel": "Mechanism of Hearing, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/hyperopia": [
+  {"q": "youtube", "id": "zCy3-mjWEYI", "titel": "Farsightedness (Hyperopia): Definition, causes, symptoms, diagnosis and treatment | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/impetigo": [
+  {"q": "youtube", "id": "wCxPy6BRC-g", "titel": "Impetigo Bacterial Skin Infection - Overview (Clinical Presentation, Pathophysiology, Treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/inner_ear": [
+  {"q": "youtube", "id": "zW1f5wk5PNc", "titel": "Special Senses | Inner Ear Anatomy", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skin-and-senses/lacrimal_apparatus": [
+  {"q": "youtube", "id": "iCsPrmhx37E", "titel": "Bones of the lacrimal apparatus - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/melanoma": [
+  {"q": "youtube", "id": "mkYBxfKDyv0", "titel": "Melanoma - Overview (signs and symptoms, pathology, risk factors, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/menieres_disease": [
+  {"q": "youtube", "id": "4YVfa1JFhu0", "titel": "Understanding Ménière’s Disease", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "skin-and-senses/middle_ear": [
+  {"q": "youtube", "id": "-OuFKmZSZoY", "titel": "Anatomy - Middle Ear", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/nociceptors": [
+  {"q": "youtube", "id": "fUKlpuz2VTs", "titel": "Nociceptors - An Introduction to Pain", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/olfactory_nerve": [
+  {"q": "youtube", "id": "VoZ4oyikyUs", "titel": "Neurology | Olfactory Nerve: Cranial Nerve I", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skin-and-senses/optic_nerve": [
+  {"q": "youtube", "id": "YTSLMCa-dQQ", "titel": "Optic nerve: branches and path (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/otitis_media": [
+  {"q": "youtube", "id": "rPGUFaKqL4Y", "titel": "Otitis Media: Anatomy, Pathophysiology, Risk Factors, Types of OM, Symptoms and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/otosclerosis": [
+  {"q": "youtube", "id": "yDNUmlwtDNg", "titel": "Understanding Otosclerosis", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "skin-and-senses/photoreceptors": [
+  {"q": "youtube", "id": "_ElAuQyw4uA", "titel": "Photoreceptors (rods vs cones) | Processing the Environment | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/phototransduction": [
+  {"q": "youtube", "id": "t0gnWvOYROI", "titel": "The Phototransduction Cascade Explained (Rods & Rhodopsin)", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/presbycusis": [
+  {"q": "youtube", "id": "dA9H8yRv0Pg", "titel": "Understanding Presbycusis: Age-Related Hearing Loss", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "skin-and-senses/proprioception": [
+  {"q": "youtube", "id": "yKfpBGicqNQ", "titel": "Proprioception and kinesthesia | Processing the Environment | MCAT | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "skin-and-senses/psoriasis": [
+  {"q": "youtube", "id": "MbmizU2O1XY", "titel": "Psoriasis: Types, Symptoms, Causes, Pathology, and Treatment, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/retina": [
+  {"q": "youtube", "id": "Md5-kiJiPN0", "titel": "The Retina Explained: How Your Eyes Turn Light Into Vision", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/semicircular_canals": [
+  {"q": "youtube", "id": "m10vi4liwgo", "titel": "Special Senses | Semicircular Canals: Cristae Ampullaris | BPPV", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "skin-and-senses/shingles": [
+  {"q": "youtube", "id": "eujuPbnVb1w", "titel": "Shingles: Pathophysiology, Symptoms, 3 stages of Infection, Complications, Management, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "skin-and-senses/taste_pathway": [
+  {"q": "youtube", "id": "Iey59AEZBoo", "titel": "Taste pathway: innervation of the tongue - Quick Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/urticaria": [
+  {"q": "youtube", "id": "80qhby6ZsSw", "titel": "Aquagenic urticaria (Year of the Zebra 2025)", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "skin-and-senses/vestibulocochlear_nerve": [
+  {"q": "youtube", "id": "_F5yvbCSIdQ", "titel": "Vestibulocochlear nerve: anatomy and function (preview) - Human Neuroanatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "skin-and-senses/vision": [
+  {"q": "youtube", "id": "kQjiO3tmk0w", "titel": "Vision Physiology Introduction", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/visual_field": [
+  {"q": "youtube", "id": "cG5ZuK0_qtc", "titel": "Visual Field Pathway and Defects", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "skin-and-senses/wound_healing": [
+  {"q": "youtube", "id": "azP3llKmEjo", "titel": "Wound Healing", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/ace": [
+  {"q": "youtube", "id": "4NYVBtt0ioI", "titel": "Angiotensin-Converting Enzyme Inhibitors (ACE Inhibitors)", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "urinary-system/acid_base": [
+  {"q": "youtube", "id": "VzEEs00v-JU", "titel": "Acid Base Balance, Animation.", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "urinary-system/acute_kidney_injury": [
+  {"q": "youtube", "id": "EgGOwekD1O8", "titel": "Acute Kidney Injury (AKI) | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/adh": [
+  {"q": "youtube", "id": "HL89x3BTnmY", "titel": "Endocrinology | Antidiuretic Hormone (ADH)", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/aldosterone": [
+  {"q": "youtube", "id": "Z0XPMFL45oo", "titel": "Aldosterone and ADH | Renal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "urinary-system/anion_gap": [
+  {"q": "youtube", "id": "G2NFzqdRWcU", "titel": "Plasma anion gap", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/bladder": [
+  {"q": "youtube", "id": "z9j0RSjqmOs", "titel": "Urinary bladder: Anatomy and function", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "urinary-system/bladder_cancer": [
+  {"q": "youtube", "id": "FtZNN5PNLlA", "titel": "Bladder Cancer - Overview (types, pathophysiology, diagnosis, treatment)", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/chronic_kidney_disease": [
+  {"q": "youtube", "id": "G3_iuZTgKoQ", "titel": "Chronic Kidney Disease, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "urinary-system/clearance": [
+  {"q": "youtube", "id": "m07ON7VA7VE", "titel": "Pharmacokinetics | Drug Clearance", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/collecting_duct": [
+  {"q": "youtube", "id": "PAIFAf8aZ8I", "titel": "Renal | The Collecting Duct", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/diabetes_insipidus": [
+  {"q": "youtube", "id": "KvSMOPK44Tk", "titel": "Diabetes Insipidus", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/distal_tubule": [
+  {"q": "youtube", "id": "66iJfFevuRY", "titel": "Renal | Distal Convoluted Tubule", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/diuretics": [
+  {"q": "youtube", "id": "1MLUQPS_71A", "titel": "Diuretics", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/erythropoietin": [
+  {"q": "youtube", "id": "wqMQjsf1YD4", "titel": "Erythropoietin", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/filtration_topic": [
+  {"q": "youtube", "id": "wWsdcfGta4k", "titel": "Glomerular filtration in the nephron | Renal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "urinary-system/gfr": [
+  {"q": "youtube", "id": "x0pFo1RxTzM", "titel": "Changing glomerular filtration rate | Renal system physiology | NCLEX-RN | Khan Academy", "von": "khanacademymedicine", "sprache": "en"}
+ ],
+ "urinary-system/haematuria": [
+  {"q": "youtube", "id": "uZfRLuAgvYw", "titel": "Causes of Haematuria", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/hyperkalaemia": [
+  {"q": "youtube", "id": "wrij_7e5OrQ", "titel": "Understanding Hyperkalaemia (High Potassium)", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "urinary-system/iga_nephropathy": [
+  {"q": "youtube", "id": "TvSdcqZLdbk", "titel": "IgA nephropathy - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/incontinence": [
+  {"q": "youtube", "id": "zomALMpv2A4", "titel": "Urinary Incontinence | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/inferior_vena_cava": [
+  {"q": "youtube", "id": "cUjCXeHrXws", "titel": "Inferior vena cava - Anatomy, Branches & Function - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "urinary-system/kidney": [
+  {"q": "youtube", "id": "iKusxCtH62c", "titel": "Kidney Homeostatic Functions, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "urinary-system/kidney_tests": [
+  {"q": "youtube", "id": "zVXY7xLwNJQ", "titel": "Kidney Function Tests, Animation", "von": "Alila Medical Media", "sprache": "en"}
+ ],
+ "urinary-system/loop_diuretics": [
+  {"q": "youtube", "id": "71486mXiTxI", "titel": "Loop Diuretics | Mechanism of Action, Indications, Adverse Reactions, Contraindications", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/loop_of_henle": [
+  {"q": "youtube", "id": "uYu-zvCXiV4", "titel": "Renal | Loop of Henle", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/metabolic_acidosis": [
+  {"q": "youtube", "id": "2gui6XodFhY", "titel": "Metabolic acidosis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/metabolic_alkalosis": [
+  {"q": "youtube", "id": "2vBNPG_QeZk", "titel": "Metabolic alkalosis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/micturition": [
+  {"q": "youtube", "id": "JwaeWXhklio", "titel": "Physiology of Micturition", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/micturition_reflex": [
+  {"q": "youtube", "id": "RLK9RiotyyQ", "titel": "Renal | Micturition Reflex", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/nephritic_syndrome": [
+  {"q": "youtube", "id": "nPAcMkwzN78", "titel": "Nephritic Syndrome", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/nephrolithiasis": [
+  {"q": "youtube", "id": "DK9AkAVDoho", "titel": "Understanding Kidney Stones", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "urinary-system/nephron": [
+  {"q": "youtube", "id": "Ioir82UA9x4", "titel": "Nephrology - Kidney and Nephron Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/nephrotic_syndrome": [
+  {"q": "youtube", "id": "I1hoGGWx_Hk", "titel": "Nephrotic Syndrome", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/pelvic_floor": [
+  {"q": "youtube", "id": "P3BBAMWm2Eo", "titel": "Pelvic Floor Part 1 - The Pelvic Diaphragm - 3D Anatomy Tutorial", "von": "AnatomyZone", "sprache": "en"}
+ ],
+ "urinary-system/polycystic_kidney": [
+  {"q": "youtube", "id": "_F9600s_yBU", "titel": "Polycystic kidney disease - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/posterior_pituitary": [
+  {"q": "youtube", "id": "13yGwDAvbQI", "titel": "Endocrinology | Hypothalamus: Posterior Pituitary Connection", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/potassium_sparing": [
+  {"q": "youtube", "id": "CBw63TO-iSw", "titel": "Potassium Sparing Diuretics | Mechanism of Action, Indications, Adverse Reactions, Contraindications", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/proximal_convoluted": [
+  {"q": "youtube", "id": "ISpVjQSlml4", "titel": "Renal | Proximal Convoluted Tubule", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/pyelonephritis": [
+  {"q": "youtube", "id": "LTLKh1CTbhI", "titel": "Understanding Pyelonephritis (Kidney Infections)", "von": "Zero To Finals", "sprache": "en"}
+ ],
+ "urinary-system/raas": [
+  {"q": "youtube", "id": "PEVE4ZR66V0", "titel": "Renin-Angiotensin-Aldosterone System Overview", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/renal_agenesis": [
+  {"q": "youtube", "id": "HIgpfTaUt94", "titel": "Renal agenesis (unilateral, bilateral, oligohydramnios) - causes, symptoms & pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/renal_artery": [
+  {"q": "youtube", "id": "Chw9h6bBXiU", "titel": "Renal artery stenosis - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/renal_cortex": [
+  {"q": "youtube", "id": "9-bNe-7aPdA", "titel": "Renal cortex: structure and function (preview) - Human Anatomy | Kenhub", "von": "Kenhub - Learn Human Anatomy", "sprache": "en"}
+ ],
+ "urinary-system/renal_na_k_atpase": [
+  {"q": "youtube", "id": "7NY6XdPBhxo", "titel": "Sodium Potassium Pump", "von": "Amoeba Sisters", "sprache": "en"}
+ ],
+ "urinary-system/siadh": [
+  {"q": "youtube", "id": "qlur2m72Pmc", "titel": "SIADH (Syndrome of Inappropriate ADH secretion) - mechanism, pathophysiology, treatment", "von": "Armando Hasudungan", "sprache": "en"}
+ ],
+ "urinary-system/tubular_reabsorption": [
+  {"q": "youtube", "id": "MePBpMhVUQ4", "titel": "Tubular reabsorption of glucose - renal physiology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ],
+ "urinary-system/urinary_development": [
+  {"q": "youtube", "id": "wiRes2-in0E", "titel": "Embryology | Development of the Urinary System", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/urinary_system": [
+  {"q": "youtube", "id": "fEUndCU6uLk", "titel": "The Urinary System", "von": "Professor Dave Explains", "sprache": "en"}
+ ],
+ "urinary-system/urinary_tract": [
+  {"q": "youtube", "id": "9U2sD00Oc1w", "titel": "Urinary Tract Malignancies | Clinical Medicine", "von": "Ninja Nerd", "sprache": "en"}
+ ],
+ "urinary-system/vesicoureteral_reflux": [
+  {"q": "youtube", "id": "sW0AbXLqFNY", "titel": "Vesicoureteral reflux - causes, symptoms, diagnosis, treatment, pathology", "von": "Osmosis from Elsevier", "sprache": "en"}
+ ]
+}

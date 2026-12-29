@@ -4,7 +4,7 @@ python3 tools/baue_programm.py          holt den Stand der Nachbarn von GitHub
 python3 tools/baue_programm.py --hier   nimmt die Ordner neben diesem
 
 Namen und Jahre kommen von den Nachbarn: Geschichte aus ChronoGlobe, Medizin aus dem gemeinsamen Regal (colab-knowledge-graph, buecher/).
-Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py)."""
+Alle Videos stehen hier, je Kennung: videos.json (von Hand) und videos_gefunden.json (von tools/suche_videos.py), für die Medizin videos_medizin.json (tools/suche_medizin.py)."""
 import json, os, sys, urllib.request
 HIER, WURZEL = '--hier' in sys.argv, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -25,7 +25,7 @@ def gruppe(ident, name):
 
 def videos_aus(datei):
     return json.load(open(os.path.join(WURZEL, datei), encoding='utf-8'))
-hand, gefunden = videos_aus('videos.json'), videos_aus('videos_gefunden.json')
+hand, gefunden, medizin = (videos_aus(n) for n in ('videos.json', 'videos_gefunden.json', 'videos_medizin.json'))
 
 # ---- Geschichte: die ausgewählten Ereignisse, wie ChronoGlobe sie baut
 seite = lies('chronoglobe', 'index.html')
@@ -52,10 +52,9 @@ for kat, name in {'macht': 'Macht & Krieg', 'freiheit': 'Freiheit & Rechte', 'en
 
 # ---- Medizin: Jedes Buch des Fachs im gemeinsamen Regal wird ein Sender (Videos sucht die App selbst)
 ORT = 'buecher/'
-OHNE = {'biochemistry'}      # hat im Fernseher noch keinen Sender
 for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['datasets']:
     paket = eintrag['file'][:-5]
-    if eintrag['subject'] != 'koerper' or paket in OHNE:
+    if eintrag['subject'] != 'koerper':
         continue
     gruppe(paket, eintrag['de']['short'])
     deutsch = json.loads(lies('colab-knowledge-graph', ORT + eintrag['de']['file']))['nodes']
@@ -71,7 +70,7 @@ for ident in hand:
     if ident not in nach:
         sys.exit(f'videos.json: {ident} gibt es nicht')
 for ident, s in nach.items():
-    s['videos'] = hand.get(ident) or gefunden.get(ident) or gefunden.get(auch.get(ident)) or []
+    s['videos'] = hand.get(ident) or gefunden.get(ident) or gefunden.get(auch.get(ident)) or medizin.get(ident) or []
 
 with open(os.path.join(WURZEL, 'programm.json'), 'w', encoding='utf-8') as f:
     json.dump({'gruppen': gruppen, 'sendungen': sendungen}, f, ensure_ascii=False, separators=(',', ':'))
