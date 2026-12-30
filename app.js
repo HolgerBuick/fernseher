@@ -96,7 +96,7 @@ function spiele(v, los) {
   if (v && !navigator.onLine && !eigen) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Dieses Video braucht Internet. Alles zum Nachlesen steht unter „Info“.'));
   } else if (!v) {
-    e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Mehr“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
+    e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Videos“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
   } else if (eigen || ['datei', 'commons', 'mediathek'].includes(v.q)) {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, poster: v.vorschau || '' });
     if (!v.vorschau || !navigator.onLine) e.removeAttribute('poster');
