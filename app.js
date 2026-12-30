@@ -103,7 +103,7 @@ function spiele(v, los) {
     if (eigen) Filme.hole(v).then(u => { if (u && e.isConnected) e.src = u; else if (u) URL.revokeObjectURL(u); else if (laeuft === v) spiele(v, los); });
     else {
       e.src = v.url;
-      const ding = jetzt;
+      const ding = v.frei ? null : jetzt;
       e.onplaying = () => { if (Filme.auto() && !Filme.mobil()) Filme.lade(v, ding, true).catch(() => {}); };
     }
     e.onended = () => { maleBehalten(true); zuEnde(); };
@@ -132,7 +132,7 @@ const knopf = (text, onclick) => el('button', { type: 'button', textContent: tex
 const speichern = (v, ding) => Filme.lade(v, ding).catch(() => { $('behalten').replaceChildren(el('span', {}, 'Das Speichern hat nicht geklappt.'), knopf('Noch einmal', () => speichern(v, ding))); });
 /** Die Zeile unter dem Gerät zum laufenden Video. zuEndeGesehen: dann fragen, ob es bleiben soll. */
 function maleBehalten(zuEndeGesehen) {
-  const v = laeuft, box = $('behalten'), ding = jetzt;
+  const v = laeuft, box = $('behalten'), ding = v?.frei ? null : jetzt;
   if (zuEndeGesehen) fertigGesehen = v && Filme.kennung(v);
   box.hidden = !Filme.kann(v);
   if (box.hidden) return;
@@ -170,8 +170,8 @@ function zeige(s, { los = false, melden = false } = {}) {
   $('titel').textContent = s.name;
   $('chips').textContent = [s.thema, gruppenname(s.gruppe)].filter(Boolean).join(' · ');
   $('text').textContent = s.text || '';
-  $('funde').replaceChildren(); $('stand').textContent = ''; $('suchen').hidden = false; $('ytsuche').hidden = !youtube;
-  $('ytsuche').href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + (s.jahr == null ? ' erklärt' : ' Doku'));
+  $('funde').replaceChildren(); $('stand').textContent = '';
+  $('wort').value = ohneKlammer(s.name); aussen();
   $('link').value = '';
   const l = videos(s);
   if (!navigator.onLine) nummer = Math.max(0, l.findIndex(v => Filme.da(v)));
@@ -296,32 +296,57 @@ async function archiv(wort) {
   return (j.response?.docs || []).map(d => ({ q: 'archive', id: d.identifier, vorschau: `https://archive.org/services/img/${encodeURIComponent(d.identifier)}`, titel: String(d.title), von: String(d.creator || '') }));
 }
 const passtReihe = (thema, muster) => muster.endsWith('*') ? thema.startsWith(muster.slice(0, -1)) : thema === muster;
-async function mediathek(wort) {
-  // Gesucht wird im Titel aller Sender; gezeigt werden nur die Wissensreihen
-  const j = await (await fetch('https://mediathekviewweb.de/api/query', { method: 'POST', headers: { 'content-type': 'text/plain' },
-    body: JSON.stringify({ queries: [{ fields: ['title'], query: wort }], sortBy: 'timestamp', sortOrder: 'desc', future: false, offset: 0, size: 300, duration_min: 150 }) })).json();
+/** Eine Anfrage an die Mediatheken. thema: nur Reihen, in deren Namen das steht. */
+async function mediathek(wort, { thema = '', art, dauer = 150 } = {}) {
+  const queries = thema ? [{ fields: ['topic'], query: thema }, { fields: ['title', 'description'], query: wort }] : [{ fields: ['title'], query: wort }];
+  const r = await fetch('https://mediathekviewweb.de/api/query', { method: 'POST', headers: { 'content-type': 'text/plain' },
+    body: JSON.stringify({ queries, sortBy: 'timestamp', sortOrder: 'desc', future: false, offset: 0, size: 300, duration_min: dauer }) });
+  if (!r.ok) throw Error(r.status);
   const schon = new Set();
-  return (j.result?.results || []).filter(x => MEDIATHEK_REIHEN.some(m => passtReihe(x.topic, m)) && !/audiodeskription|gebärden|hörfassung|klare sprache|trailer/i.test(x.title) && !['ORF', 'SRF'].includes(x.channel) && !schon.has(x.title) && schon.add(x.title))
+  // Gezeigt werden nur die ausgesuchten Reihen
+  return ((await r.json()).result?.results || []).filter(x => MEDIATHEK_REIHEN.some(m => passtReihe(x.topic, m)) && !/audiodeskription|gebärden|hörfassung|klare sprache|einfache[rn]? sprache|trailer/i.test(x.title) && !['ORF', 'SRF'].includes(x.channel) && !schon.has(x.title) && schon.add(x.title))
     .flatMap(x => {
       const url = (x.url_video || x.url_video_low || '').replace('http://', 'https://'); if (!/^https:\/\/[^?]+\.mp4(\?|$)/.test(url)) return [];
-      return [{ q: 'mediathek', url, titel: x.title, von: `${x.topic} · ${x.channel.replace('.DE', '')}`, seite: x.url_website?.startsWith('http') ? x.url_website : undefined }];
+      return [{ q: 'mediathek', art, url, titel: x.title, von: `${x.topic} · ${x.channel.replace('.DE', '')}`, seite: x.url_website?.startsWith('http') ? x.url_website : undefined }];
     }).slice(0, 8);
 }
+const ohneKlammer = t => (t || '').replace(/\s*\(.*?\)/g, '').trim();
+/** Alle Quellen, die die App selbst fragen kann. Wer sucht, muss keine auswählen. en: der englische Name, wenn bekannt. */
+const QUELLEN = [
+  ['Wissenssendungen', de => [mediathek(de)]],
+  ['Fernseharchiv', de => [mediathek(de, { thema: 'Retro', art: 'Fernseharchiv', dauer: 40 })]],
+  ['Nachrichten', de => ['tagesschau', 'heute journal', 'logo!'].map(thema => mediathek(de, { thema, art: 'Nachrichten' }))],
+  ['Wikimedia Commons', (de, en) => [commons(de), ...(en ? [commons(en)] : [])]],
+  ['Internet Archive', (de, en) => [archiv(en || de), ...(en ? [archiv(de)] : [])]],
+];
+/** Wo man selbst weitersuchen kann: Das öffnet die Seite dort, weil die App diese Quellen nicht fragen kann. */
+const AUSSEN = [['ARD Mediathek', w => 'https://www.ardmediathek.de/suche/' + w], ['ZDF', w => 'https://www.zdf.de/suche?q=' + w],
+  ['CCC-Vorträge', w => 'https://media.ccc.de/search?q=' + w], ['NASA', w => `https://images.nasa.gov/search?q=${w}&media=video`],
+  ['Europeana', w => 'https://www.europeana.eu/de/search?qf=TYPE%3A%22VIDEO%22&query=' + w], ['YouTube', w => 'https://www.youtube.com/results?search_query=' + w]];
+function aussen() {
+  const w = encodeURIComponent($('wort').value.trim());
+  $('aussen').hidden = !w;
+  $('aussen').replaceChildren('Dort selbst weitersuchen: ', ...AUSSEN.filter(([n]) => youtube || n !== 'YouTube').flatMap(([n, u], i) => [i ? ' · ' : '', el('a', { href: u(w), target: '_blank', rel: 'noopener' }, n)]));
+}
 async function suche() {
-  if (!jetzt) return;
-  const lauf = ++suchlauf, s = jetzt, ohneKlammer = t => (t || '').replace(/\s*\(.*?\)/g, '').trim();
-  const de = ohneKlammer(s.name), en = ohneKlammer(s.en);
-  $('suchen').hidden = true; $('stand').textContent = 'Suche …';
-  const anfragen = [mediathek(de), commons(de), ...(en && en !== de ? [commons(en)] : []), archiv(en || de)];
-  const antworten = await Promise.allSettled(anfragen);
+  const wort = $('wort').value.trim();
+  if (!wort) { $('stand').textContent = 'Gib ein Suchwort ein.'; return; }
+  const lauf = ++suchlauf, s = jetzt;
+  // Ein eigenes Wort gehört nicht zur laufenden Sendung: Was man davon speichert, wird nicht bei ihr abgelegt
+  const eigenes = !s || wort !== ohneKlammer(s.name), en = eigenes ? '' : ohneKlammer(s.en);
+  $('stand').textContent = 'Suche überall …'; $('funde').replaceChildren(); aussen();
+  const antworten = await Promise.all(QUELLEN.map(async ([name, fragen]) => ({ name, teile: await Promise.allSettled(fragen(wort, en !== wort ? en : '')) })));
   if (lauf !== suchlauf) return;
-  const da = new Set(), funde = antworten.flatMap(a => a.value || []).filter(v => !da.has(v.url || v.id) && da.add(v.url || v.id));
-  const fehler = antworten.filter(a => a.status === 'rejected').length;
-  $('stand').textContent = funde.length ? 'Automatisch gefunden, nicht geprüft.' : fehler ? 'Die Suche hat nicht geantwortet. Später noch einmal.' : 'Dort gibt es dazu nichts.';
-  $('suchen').hidden = !fehler;
+  const da = new Set(), funde = [], bilanz = [];
+  for (const { name, teile } of antworten) {
+    const neu = teile.flatMap(a => a.value || []).filter(v => !da.has(v.url || v.id) && da.add(v.url || v.id)).slice(0, 8);
+    funde.push(...neu);
+    bilanz.push(`${name} ${neu.length || (teile.some(a => a.status === 'rejected') ? '(antwortet nicht)' : 0)}`);
+  }
+  $('stand').textContent = (funde.length ? 'Automatisch gefunden, nicht geprüft. ' : 'Nichts gefunden. ') + bilanz.join(' · ');
   $('funde').replaceChildren(...funde.map(v => {
-    const b = el('button', {}, v.vorschau ? el('img', { src: v.vorschau, alt: '', loading: 'lazy' }) : null, el('span', {}, el('small', {}, QUELLE[v.q]), v.titel));
-    b.onclick = () => spiele(v, true);
+    const b = el('button', {}, v.vorschau ? el('img', { src: v.vorschau, alt: '', loading: 'lazy' }) : null, el('span', {}, el('small', {}, v.art || QUELLE[v.q]), v.titel));
+    b.onclick = () => { if (eigenes) v.frei = true; spiele(v, true); };
     return b;
   }));
 }
@@ -335,7 +360,8 @@ $('teilen').onclick = async () => {
   const url = location.href;
   try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); hbZeige($('teilen'), 'haken', 'Kopiert'); setTimeout(() => hbZeige($('teilen'), 'teilen'), 2000); } } catch { /* abgebrochen */ }
 };
-$('suchen').onclick = suche;
+$('wortsuche').onsubmit = e => { e.preventDefault(); $('wort').blur(); suche(); };
+$('wort').oninput = aussen;
 $('eigen').onsubmit = e => {
   e.preventDefault();
   const v = ausAdresse($('link').value);
@@ -364,7 +390,7 @@ $('ytwahl').setAttribute('aria-pressed', youtube);
 $('ytwahl').onclick = () => {
   youtube = !youtube; $('ytwahl').setAttribute('aria-pressed', youtube);
   try { localStorage.setItem('fernseher:youtube', youtube ? 'an' : 'aus'); } catch { /* gilt bis zum Schließen */ }
-  klappe(false); liste();
+  klappe(false); liste(); aussen();
   if (jetzt) zeige(jetzt);
 };
 

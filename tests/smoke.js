@@ -17,7 +17,8 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.route(/^https:/, r => { const u = r.request().url();
       if (u.endsWith('probe.webm')) return r.fulfill({ body: Buffer.alloc(5000), contentType: 'video/webm', headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('commons.wikimedia.org/w/api')) return r.fulfill({ json: COMMONS, headers: { 'access-control-allow-origin': '*' } });
-      if (u.includes('mediathekviewweb')) return r.fulfill({ json: { result: { results: [{ topic: 'Visite', channel: 'NDR', title: 'Probe', url_video: 'https://x.test/probe.mp4' }] } }, headers: { 'access-control-allow-origin': '*' } });
+      if (u.includes('mediathekviewweb')) { const thema = JSON.parse(r.request().postData() || '{}').queries?.[0].query;   // je Quelle ein eigener Film
+          return r.fulfill({ json: { result: { results: [{ topic: 'Visite', channel: 'NDR', title: 'Probe', url_video: `https://x.test/probe${['Retro', 'tagesschau'].includes(thema) ? thema : ''}.mp4` }] } }, headers: { 'access-control-allow-origin': '*' } }); }
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
     await p.goto(ort); await p.waitForSelector('#liste button');
@@ -29,7 +30,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.click('#ytwahl');
     assert.strictEqual(await p.locator('#bild iframe[src*="youtube"]').count(), 0, 'kein YouTube');
     const rest = await p.locator('#liste em').count(); assert(rest > 0 && rest < ohneYt, `ohne YouTube bleiben Videos (${rest} von ${ohneYt})`);
-    assert(await p.locator('#ytsuche').isHidden(), 'keine YouTube-Suche');
+    assert(!(await p.textContent('#aussen')).includes('YouTube'), 'keine YouTube-Suche');
     await p.click('#ytwahl');
     // „Mit Video“ und die Unterauswahl machen lange Listen kurz
     await p.click('#gruppe'); await p.click('#themen button:text("Nerven")');
@@ -60,6 +61,11 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.locator('#funde button:has-text("Wikimedia")').first().click();
     assert.strictEqual(await p.locator('#bild video').getAttribute('src'), 'https://upload.wikimedia.org/probe.webm');
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
+    // Selbst suchen: ein eigenes Wort, alle Quellen auf einmal
+    await p.fill('#wort', 'Mondlandung'); await p.press('#wort', 'Enter');
+    for (const q of ['Fernseharchiv', 'Nachrichten', 'Internet Archive']) await p.locator(`#funde button:has-text("${q}")`).first().waitFor();
+    assert((await p.getAttribute('#aussen a', 'href')).includes('Mondlandung'), 'draußen weitersuchen');
+    await p.locator('#funde button:has-text("Wikimedia")').first().click();
     // Freier Film: beim Ansehen behalten, ohne Netz abspielen, löschen
     await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('playing')));
     await p.waitForSelector('#filme li'); assert((await p.textContent('#behalten')).includes('Auf dem Gerät'), 'behalten');

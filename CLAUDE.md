@@ -8,6 +8,7 @@
 - Bei Änderungen an App-Dateien oder am Programm die Version erhöhen (`?v=` in `index.html`, `SHELL` und Liste in `sw.js`).
 - Am Handy passt alles auf einen Bildschirm: Das Gerät steht oben, nur der Bereich darunter rollt. Design (Rahmen, Schild, Schrift) wählt man in der App (`DESIGN` in `app.js`).
 - Allgemein bleiben: Die App kennt Dinge nur als `paket/kennung` und Namen. Nichts fest auf Geschichte oder Medizin einbauen.
+- Selbst suchen fragt immer alle Quellen (`QUELLEN` in `app.js`), ohne Auswahl. Eine neue Quelle kommt dort dazu.
 - Werbefreie Quellen haben Vorrang, Deutsch vor Englisch. YouTube lässt sich über der Programmliste abschalten: Jede neue Funktion muss dann ohne YouTube gehen.
 - Im Baukasten ist die Leiste oben ausgeblendet; das Menü ⋯ rückt neben die Reiter. Was das Programm filtert, steht sichtbar beim Programm, nicht im ⋯.
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.

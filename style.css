@@ -44,7 +44,7 @@ h2{margin:2px 0;font-size:clamp(21px,2.4vw,30px);line-height:1.2;text-wrap:balan
 #app h3{margin-top:16px}#appwort{color:var(--leise);font-size:13px;margin:0 0 8px}
 #quelle{color:var(--leise);font-size:12px}
 .karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.karten button{display:block;padding:0;overflow:hidden;text-align:left;font-size:12px;line-height:1.35}.karten img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}.karten span{display:block;padding:6px 8px}.karten small{display:block;color:var(--akzent)}
-#eigen{display:flex;gap:6px}#eigen input{flex:1;min-width:0}
+#eigen,#wortsuche{display:flex;gap:6px}#eigen input,#wortsuche input{flex:1;min-width:0}#aussen{font-size:13px;color:var(--leise);line-height:1.8}
 #programm{flex-direction:column;padding:8px 8px 4px}
 #wahl{display:flex;gap:6px}:is(#gruppe,#bereich){flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}:is(#gruppenwort,#bereichwort){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}:is(#gruppe,#bereich)::after{content:"";flex:none;width:7px;height:7px;margin-top:-4px;border:solid var(--akzent);border-width:0 2px 2px 0;transform:rotate(45deg)}:is(#gruppe,#bereich)[aria-expanded=true]{border-color:var(--akzent)}:is(#gruppe,#bereich)[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* Das Aufklappfeld nimmt den Platz der Liste, so bleibt alles auf einem Bildschirm */

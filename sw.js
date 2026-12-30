@@ -1,5 +1,5 @@
 // Netz zuerst, damit neue Stände sofort ankommen; ohne Netz aus dem Speicher. Gespeicherte Filme verwaltet speicher.js.
-const SHELL = 'fernseher-34', DATEIEN = ['./', 'style.css?v=34', 'aussehen.js?v=34', 'menue.js?v=34', 'app.js?v=34', 'speicher.js?v=34', 'programm.json', 'reihen.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const SHELL = 'fernseher-35', DATEIEN = ['./', 'style.css?v=35', 'aussehen.js?v=35', 'menue.js?v=35', 'app.js?v=35', 'speicher.js?v=35', 'programm.json', 'reihen.json', 'hinweise.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(SHELL).then(c => c.addAll(DATEIEN))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('fernseher-') && k !== SHELL).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
