@@ -80,7 +80,7 @@ function ausAdresse(text) {
 
 const jahrText = j => j == null ? '' : j < 0 ? `${-j} v. Chr.` : String(j);
 const zeitstil = j => j == null || j >= 1990 ? 'heute' : j < 1890 ? 'gemaelde' : j < 1930 ? 'stummfilm' : j < 1968 ? 'roehre' : 'farbe';
-const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', nasa: 'NASA', mediathek: 'Mediathek', datei: 'Videodatei' };
+const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', nasa: 'NASA', tagesschau: 'tagesschau.de', mediathek: 'Mediathek', datei: 'Videodatei' };
 const seite = v => v.seite || (v.q === 'youtube' ? `https://www.youtube.com/watch?v=${v.id}` : v.q === 'vimeo' ? `https://vimeo.com/${v.id}` : v.q === 'archive' ? `https://archive.org/details/${v.id}` : v.url);
 
 function el(tag, eigenschaften = {}, ...kinder) {
@@ -97,7 +97,7 @@ function spiele(v, los) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Dieses Video braucht Internet. Alles zum Nachlesen steht unter „Info“.'));
   } else if (!v) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Videos“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
-  } else if (eigen || ['datei', 'commons', 'nasa', 'mediathek'].includes(v.q)) {
+  } else if (eigen || ['datei', 'commons', 'nasa', 'tagesschau', 'mediathek'].includes(v.q)) {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, poster: v.vorschau || '' });
     if (!v.vorschau || !navigator.onLine) e.removeAttribute('poster');
     if (eigen) Filme.hole(v).then(u => { if (u && e.isConnected) e.src = u; else if (u) URL.revokeObjectURL(u); else if (laeuft === v) spiele(v, los); });
@@ -309,6 +309,22 @@ async function nasa(wort) {
   }));
   return l.map(a => a.value).filter(Boolean);
 }
+/** Die offene Schnittstelle von tagesschau.de: höchstens 60 Abrufe in der Stunde, darum nur bei eigener Suche und mit Gedächtnis für einen Tag.
+ *  Nur zum privaten Ansehen: nichts davon ins Programm übernehmen oder aufs Gerät laden. */
+async function tagesschau(wort) {
+  const merk = 'fernseher:ts:' + wort.toLowerCase();
+  try { const m = JSON.parse(sessionStorage.getItem(merk)); if (m && Date.now() - m.zeit < 864e5) return m.l; } catch { /* dann neu fragen */ }
+  const j = await holen('https://www.tagesschau.de/api2u/search/?' + new URLSearchParams({ searchText: wort, resultPage: 1 }));
+  const l = (j.searchResults || []).flatMap(x => {
+    // Die Namen der Fassungen sind nicht festgeschrieben: die erste mittlere MP4-Adresse nehmen, sonst irgendeine
+    const mp4 = Object.values(x.streams || {}).filter(u => typeof u === 'string' && /^https:\/\/[^?]+\.mp4(\?|$)/.test(u));
+    const url = mp4.find(u => /webl|h264m/i.test(u)) || mp4[0]; if (!url || /gebärden|einfache[rn]? sprache/i.test(x.title)) return [];
+    const link = x.shareURL || x.detailsweb;
+    return [{ q: 'tagesschau', art: 'tagesschau.de', url, titel: x.title, von: ['tagesschau.de', x.date?.slice(0, 10).split('-').reverse().join('.')].filter(Boolean).join(' · '), seite: link?.startsWith('https://') ? link : undefined }];
+  }).slice(0, 8);
+  try { sessionStorage.setItem(merk, JSON.stringify({ zeit: Date.now(), l })); } catch { /* dann ohne Gedächtnis */ }
+  return l;
+}
 const passtReihe = (thema, muster) => muster.endsWith('*') ? thema.startsWith(muster.slice(0, -1)) : thema === muster;
 /** Eine Anfrage an die Mediatheken. thema: nur Reihen, in deren Namen das steht. */
 async function mediathek(wort, { thema = '', art, dauer = 150 } = {}) {
@@ -333,29 +349,32 @@ const QUELLEN = [
   ['Wikimedia Commons', (de, en) => [commons(de), ...(en ? [commons(en)] : [])]],
   ['Internet Archive', (de, en) => [archiv(en || de), ...(en ? [archiv(de)] : [])]],
   ['NASA', (de, en) => [nasa(en || de)]],
+  // selbst: nur wenn jemand den Knopf drückt, nicht beim Durchblättern
+  ['tagesschau.de', (de, en, selbst) => selbst ? [tagesschau(de)] : []],
 ];
 /** Wo man selbst weitersuchen kann: Das öffnet die Seite dort, weil die App diese Quellen nicht fragen kann. */
 const AUSSEN = [['ARD Mediathek', w => 'https://www.ardmediathek.de/suche/' + w], ['ZDF', w => 'https://www.zdf.de/suche?q=' + w],
-  ['CCC-Vorträge', w => 'https://media.ccc.de/search?q=' + w], ['TIB AV-Portal (Wissenschaft)', w => 'https://av.tib.eu/search?q=' + w],
+  ['tagesschau.de', w => 'https://www.tagesschau.de/suche2.html?searchText=' + w], ['CCC-Vorträge', w => 'https://media.ccc.de/search?q=' + w], ['TIB AV-Portal (Wissenschaft)', w => 'https://av.tib.eu/search?q=' + w],
   ['Europeana', w => 'https://www.europeana.eu/de/search?qf=TYPE%3A%22VIDEO%22&query=' + w], ['YouTube', w => 'https://www.youtube.com/results?search_query=' + w]];
 function aussen() {
   const w = encodeURIComponent($('wort').value.trim());
   $('aussen').hidden = !w;
   $('aussen').replaceChildren('Dort selbst weitersuchen: ', ...AUSSEN.filter(([n]) => youtube || n !== 'YouTube').flatMap(([n, u], i) => [i ? ' · ' : '', el('a', { href: u(w), target: '_blank', rel: 'noopener' }, n)]));
 }
-async function suche() {
+async function suche(selbst = false) {
   const wort = $('wort').value.trim();
   if (!wort) { $('stand').textContent = 'Gib ein Suchwort ein.'; return; }
   const lauf = ++suchlauf, s = jetzt;
   // Ein eigenes Wort gehört nicht zur laufenden Sendung: Was man davon speichert, wird nicht bei ihr abgelegt
   const eigenes = !s || wort !== ohneKlammer(s.name), en = eigenes ? '' : ohneKlammer(s.en);
   $('stand').textContent = 'Suche überall …'; $('funde').replaceChildren(); aussen();
-  const antworten = await Promise.all(QUELLEN.map(async ([name, fragen]) => ({ name, teile: await Promise.allSettled(fragen(wort, en !== wort ? en : '')) })));
+  const antworten = await Promise.all(QUELLEN.map(async ([name, fragen]) => ({ name, teile: await Promise.allSettled(fragen(wort, en !== wort ? en : '', selbst)) })));
   if (lauf !== suchlauf) return;
   const da = new Set(), funde = [], bilanz = [];
   for (const { name, teile } of antworten) {
     const neu = teile.flatMap(a => a.value || []).filter(v => !da.has(v.url || v.id) && da.add(v.url || v.id)).slice(0, 8);
     funde.push(...neu);
+    if (!teile.length) continue;
     bilanz.push(`${name} ${neu.length || (teile.some(a => a.status === 'rejected') ? '(antwortet nicht)' : 0)}`);
   }
   $('stand').textContent = (funde.length ? 'Automatisch gefunden, nicht geprüft. ' : 'Nichts gefunden. ') + bilanz.join(' · ');
@@ -375,7 +394,7 @@ $('teilen').onclick = async () => {
   const url = location.href;
   try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); hbZeige($('teilen'), 'haken', 'Kopiert'); setTimeout(() => hbZeige($('teilen'), 'teilen'), 2000); } } catch { /* abgebrochen */ }
 };
-$('wortsuche').onsubmit = e => { e.preventDefault(); $('wort').blur(); suche(); };
+$('wortsuche').onsubmit = e => { e.preventDefault(); $('wort').blur(); suche(true); };
 $('wort').oninput = aussen;
 $('eigen').onsubmit = e => {
   e.preventDefault();

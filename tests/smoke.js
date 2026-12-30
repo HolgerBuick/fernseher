@@ -21,6 +21,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
           return r.fulfill({ json: { result: { results: [{ topic: 'Visite', channel: 'NDR', title: 'Probe', url_video: `https://x.test/probe${['Retro', 'tagesschau'].includes(thema) ? thema : ''}.mp4` }] } }, headers: { 'access-control-allow-origin': '*' } }); }
       if (u.includes('images-api.nasa.gov/search')) return r.fulfill({ json: { collection: { items: [{ data: [{ nasa_id: 'Mond 1', title: 'Moon' }] }] } }, headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('images-api.nasa.gov/asset')) return r.fulfill({ json: { collection: { items: [{ href: 'http://images-assets.nasa.gov/video/Mond 1/Mond 1~mobile.mp4' }] } }, headers: { 'access-control-allow-origin': '*' } });
+      if (u.includes('tagesschau.de/api2u/search')) return r.fulfill({ json: { searchResults: [{ title: 'Beitrag', date: '2026-12-30T20:00:00', streams: { h264s: 'https://x.test/ts.mp4' } }] }, headers: { 'access-control-allow-origin': '*' } });
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
     await p.goto(ort); await p.waitForSelector('#liste button');
@@ -65,7 +66,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     assert((await p.locator('#quelle').textContent()).includes('CC BY 4.0'), 'Lizenz genannt');
     // Selbst suchen: ein eigenes Wort, alle Quellen auf einmal
     await p.fill('#wort', 'Mondlandung'); await p.press('#wort', 'Enter');
-    for (const q of ['Fernseharchiv', 'Nachrichten', 'Internet Archive', 'NASA']) await p.locator(`#funde button:has-text("${q}")`).first().waitFor();
+    for (const q of ['Fernseharchiv', 'Nachrichten', 'Internet Archive', 'NASA', 'tagesschau.de']) await p.locator(`#funde button:has-text("${q}")`).first().waitFor();
     assert((await p.getAttribute('#aussen a', 'href')).includes('Mondlandung'), 'draußen weitersuchen');
     await p.locator('#funde button:has-text("Wikimedia")').first().click();
     // Freier Film: beim Ansehen behalten, ohne Netz abspielen, löschen
