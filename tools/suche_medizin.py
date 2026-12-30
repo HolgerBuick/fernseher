@@ -6,7 +6,7 @@ import json, pathlib, re, unicodedata, urllib.error, urllib.parse, urllib.reques
 root = pathlib.Path(__file__).resolve().parent.parent; regal = root.parent/"colab-knowledge-graph"/"buecher"; cache = root/".cache"; cache.mkdir(exist_ok=True)
 KANAELE = {  # Reihenfolge = Vorrang
  "en": "osmosis NinjaNerdOfficial AlilaMedicalMedia armandohasudungan NucleusMedicalMedia khanacademymedicine zerotofinals Anatomyzone kenhub SpeedPharmacology amoebasisters professordaveexplains",
- "de": "Studyflix DieMerkhilfe"}
+ "de": "ambossdach kenhubde Studyflix einfach.medizin drjanis anatomiemitcarina medartonline pflegerelevant simpleclub_biologie simpleclub_chemie studyrunner BiochemieNow thomasschwenke3d medi-know lecturio_medizin ziel-gesundheit stiftunggesundheitswissen DieMerkhilfe"}
 # Namen, die für sich allein in Titeln zu oft etwas anderes meinen
 ZU_ALLGEMEIN = set("""anatomy physiology system nervous muscle muscles nerve nerves tissue artery arteries vein veins disease diseases syndrome membrane receptor receptors protein proteins
  function structure process energy signal signals transport pressure volume growth repair control response chapter diagnosis therapy treatment symptoms medicine
@@ -45,9 +45,12 @@ def namen(sprache):
     for e in json.loads((regal/"index.json").read_text(encoding="utf-8"))["datasets"]:
         if e["subject"] != "koerper": continue
         for n in json.loads((regal/(e["file"] if sprache == "en" else e["de"]["file"])).read_text(encoding="utf-8"))["nodes"]:
-            w = tuple(worte(re.sub(r"\(.*?\)", "", n["name"])))
-            if not w or (len(w) == 1 and (len(w[0]) < 6 or w[0] in ZU_ALLGEMEIN)): continue
-            aus.setdefault(w, []).append(f"{e['file'][:-5]}/{n['id']}")
+            # auch unter den anderen Namen aus dem Buch (nicht Abkürzungen)
+            for name in [n["name"]] + [s for s in n.get("synonyms", []) if len(s) >= 6]:
+                w = tuple(worte(re.sub(r"\(.*?\)", "", name)))
+                if not w or (len(w) == 1 and (len(w[0]) < 6 or w[0] in ZU_ALLGEMEIN)): continue
+                k = f"{e['file'][:-5]}/{n['id']}"
+                if k not in aus.setdefault(w, []): aus[w].append(k)
     return aus
 
 kandidaten = {}  # (sprache, wortfolge) -> [(wert, id, titel, kanal)]
