@@ -80,7 +80,7 @@ function ausAdresse(text) {
 
 const jahrText = j => j == null ? '' : j < 0 ? `${-j} v. Chr.` : String(j);
 const zeitstil = j => j == null || j >= 1990 ? 'heute' : j < 1890 ? 'gemaelde' : j < 1930 ? 'stummfilm' : j < 1968 ? 'roehre' : 'farbe';
-const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', mediathek: 'Mediathek', datei: 'Videodatei' };
+const QUELLE = { youtube: 'YouTube', vimeo: 'Vimeo', archive: 'Internet Archive', commons: 'Wikimedia Commons', nasa: 'NASA', mediathek: 'Mediathek', datei: 'Videodatei' };
 const seite = v => v.seite || (v.q === 'youtube' ? `https://www.youtube.com/watch?v=${v.id}` : v.q === 'vimeo' ? `https://vimeo.com/${v.id}` : v.q === 'archive' ? `https://archive.org/details/${v.id}` : v.url);
 
 function el(tag, eigenschaften = {}, ...kinder) {
@@ -97,7 +97,7 @@ function spiele(v, los) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt?.name || v.titel), el('span', {}, 'Dieses Video braucht Internet. Alles zum Nachlesen steht unter „Info“.'));
   } else if (!v) {
     e = el('div', { className: 'leer' }, el('b', {}, jetzt ? jetzt.name : 'Was läuft?'), el('span', {}, jetzt ? 'Noch kein Video ausgesucht. Unter „Videos“ findest du welche.' : 'Wähl etwas aus dem Programm.'));
-  } else if (eigen || ['datei', 'commons', 'mediathek'].includes(v.q)) {
+  } else if (eigen || ['datei', 'commons', 'nasa', 'mediathek'].includes(v.q)) {
     e = el('video', { controls: true, playsInline: true, preload: 'metadata', autoplay: los, poster: v.vorschau || '' });
     if (!v.vorschau || !navigator.onLine) e.removeAttribute('poster');
     if (eigen) Filme.hole(v).then(u => { if (u && e.isConnected) e.src = u; else if (u) URL.revokeObjectURL(u); else if (laeuft === v) spiele(v, los); });
@@ -295,6 +295,20 @@ async function archiv(wort) {
   const j = await holen('https://archive.org/advancedsearch.php?' + p);
   return (j.response?.docs || []).map(d => ({ q: 'archive', id: d.identifier, vorschau: `https://archive.org/services/img/${encodeURIComponent(d.identifier)}`, titel: String(d.title), von: String(d.creator || '') }));
 }
+/** NASA: Videos aus Raumfahrt und Erdforschung. Die Suche kennt nur Englisch; die Dateien nennt je Video eine zweite Anfrage. */
+async function nasa(wort) {
+  const j = await holen('https://images-api.nasa.gov/search?' + new URLSearchParams({ q: wort, media_type: 'video', page_size: 6 }));
+  const l = await Promise.allSettled((j.collection?.items || []).slice(0, 6).map(async i => {
+    const d = i.data[0], id = encodeURIComponent(d.nasa_id);
+    const dateien = (await holen('https://images-api.nasa.gov/asset/' + id)).collection.items.map(x => x.href);
+    // eine mittlere Fassung reicht; das Original ist oft riesig
+    const url = ['~medium.mp4', '~mobile.mp4', '~small.mp4'].map(e => dateien.find(x => x.endsWith(e))).find(Boolean);
+    if (!url) return null;
+    return { q: 'nasa', url: encodeURI(url.replace('http://', 'https://')), vorschau: i.links?.find(x => x.rel === 'preview')?.href, seite: 'https://images.nasa.gov/details/' + id,
+      titel: d.title, von: d.center ? `NASA ${d.center}` : 'NASA', lizenz: 'meist gemeinfrei, NASA-Nutzungsregeln' };
+  }));
+  return l.map(a => a.value).filter(Boolean);
+}
 const passtReihe = (thema, muster) => muster.endsWith('*') ? thema.startsWith(muster.slice(0, -1)) : thema === muster;
 /** Eine Anfrage an die Mediatheken. thema: nur Reihen, in deren Namen das steht. */
 async function mediathek(wort, { thema = '', art, dauer = 150 } = {}) {
@@ -318,10 +332,11 @@ const QUELLEN = [
   ['Nachrichten', de => ['tagesschau', 'heute journal', 'logo!'].map(thema => mediathek(de, { thema, art: 'Nachrichten' }))],
   ['Wikimedia Commons', (de, en) => [commons(de), ...(en ? [commons(en)] : [])]],
   ['Internet Archive', (de, en) => [archiv(en || de), ...(en ? [archiv(de)] : [])]],
+  ['NASA', (de, en) => [nasa(en || de)]],
 ];
 /** Wo man selbst weitersuchen kann: Das öffnet die Seite dort, weil die App diese Quellen nicht fragen kann. */
 const AUSSEN = [['ARD Mediathek', w => 'https://www.ardmediathek.de/suche/' + w], ['ZDF', w => 'https://www.zdf.de/suche?q=' + w],
-  ['CCC-Vorträge', w => 'https://media.ccc.de/search?q=' + w], ['NASA', w => `https://images.nasa.gov/search?q=${w}&media=video`],
+  ['CCC-Vorträge', w => 'https://media.ccc.de/search?q=' + w], ['TIB AV-Portal (Wissenschaft)', w => 'https://av.tib.eu/search?q=' + w],
   ['Europeana', w => 'https://www.europeana.eu/de/search?qf=TYPE%3A%22VIDEO%22&query=' + w], ['YouTube', w => 'https://www.youtube.com/results?search_query=' + w]];
 function aussen() {
   const w = encodeURIComponent($('wort').value.trim());
