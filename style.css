@@ -31,7 +31,7 @@ body[data-reiter=programm] #programm{display:flex}body[data-reiter=info] #info,b
 [data-rahmen=ohne] #gehaeuse{padding:0;border-radius:8px;background:#000;box-shadow:none}[data-rahmen=ohne] #leiste{display:none}
 body[data-knoepfe=aus] #leiste i{visibility:hidden}
 body[data-schild=aus] #marke{visibility:hidden}body[data-schild=aus][data-knoepfe=aus] #leiste{height:8px}
-#tasten{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:8px}#folge[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#1a1204;font-weight:600}
+#tasten{display:flex;justify-content:center;gap:6px;margin-top:8px}#tasten button{white-space:nowrap;min-width:0}@media(max-width:430px){#tasten{gap:4px}#tasten button{padding-inline:9px}}@media(max-width:359px){#tasten button{padding-inline:6px;font-size:14px}}#folge[aria-pressed=true]{background:var(--akzent);border-color:var(--akzent);color:#1a1204;font-weight:600}
 #jahr{margin:0;font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.1;color:var(--akzent);font-variant-numeric:tabular-nums}
 h2{margin:2px 0;font-size:clamp(21px,2.4vw,30px);line-height:1.2;text-wrap:balance}h3{margin:14px 0 6px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--leise)}h3:first-child{margin-top:0}
 #chips{margin:6px 0;color:var(--leise);font-size:13px}#text{font-size:16px;margin:8px 0}#text:empty{display:none}#nichts,#stand{color:var(--leise)}#nichts{margin:0}#stand{margin:8px 0}#stand:empty{display:none}
