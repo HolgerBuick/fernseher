@@ -5,9 +5,9 @@
 <title>Fernseher</title>
 <meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte, Medizin und Wissen aus den Mediatheken, von Wikimedia Commons, dem Internet Archive und YouTube.">
 <meta name="theme-color" content="#0c0d12">
-<script src="aussehen.js?v=26"></script>
-<script src="menue.js?v=26"></script>
-<link rel="stylesheet" href="style.css?v=26"><link rel="manifest" href="manifest.webmanifest">
+<script src="aussehen.js?v=27"></script>
+<script src="menue.js?v=27"></script>
+<link rel="stylesheet" href="style.css?v=27"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body data-rahmen="heute" data-reiter="programm">
 <header><h1 class="hb-name">Fernseher</h1>
@@ -20,7 +20,7 @@
 <main>
 <section id="geraet">
  <div id="gehaeuse"><div id="bild"></div><div id="leiste"><i></i><span id="marke"></span><i></i></div></div>
- <div id="tasten"><button id="davor" aria-label="Voriges Programm" title="Voriges Programm">‹</button><button id="weiter" aria-label="Nächstes Programm" title="Nächstes Programm">›</button><button id="folge" aria-pressed="false">▶▶ Nacheinander</button><button id="voll" aria-label="Vollbild" title="Vollbild">⛶</button><button id="teilen">Teilen</button></div>
+ <div id="tasten"><button id="davor" aria-label="Voriges Programm" title="Voriges Programm"><hb-z n="links"></hb-z></button><button id="weiter" aria-label="Nächstes Programm" title="Nächstes Programm"><hb-z n="rechts"></hb-z></button><button id="folge" aria-pressed="false"><hb-z n="vorspulen"></hb-z> Nacheinander</button><button id="voll" aria-label="Vollbild" title="Vollbild"><hb-z n="vollbild"></hb-z></button><button id="teilen">Teilen</button></div>
  <div id="behalten" hidden></div>
 </section>
 <nav id="reiter" aria-label="Bereiche"><button data-reiter="programm">Programm</button><button data-reiter="info">Info</button><button data-reiter="mehr">Videos</button><button data-reiter="design">Design</button></nav>
@@ -47,5 +47,5 @@
 </section>
 <section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><button type="button" id="bereich" aria-haspopup="true" aria-expanded="false" aria-controls="bereiche" hidden><span id="bereichwort">Alles</span></button></div><div id="filter" role="group" aria-label="Filter"><button type="button" id="nurvideo" aria-pressed="false">Nur mit Video</button><button type="button" id="ytwahl" aria-pressed="true" title="YouTube bringt Werbung mit">YouTube zeigen</button></div><div id="themen" role="group" aria-label="Thema" hidden></div><div id="bereiche" role="group" aria-label="Bereich" hidden></div><ol id="liste"></ol></section>
 </main>
-<script src="speicher.js?v=26"></script><script src="app.js?v=26"></script>
+<script src="speicher.js?v=27"></script><script src="app.js?v=27"></script>
 </body></html>

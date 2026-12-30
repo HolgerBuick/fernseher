@@ -7,14 +7,14 @@ header{display:flex;align-items:center;justify-content:space-between;gap:10px;pa
 .bk-knopf{border:1px solid var(--rand);background:var(--flaeche)}
 #oben{display:flex;align-items:center;gap:8px;margin-left:auto}
 #menuAuf{width:44px;height:44px;min-height:0;padding:0;border-radius:50%;font-size:20px;line-height:1;flex:none}
-#menue{width:min(520px,100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:0 14px 14px;border:1px solid var(--rand);border-radius:20px;background:var(--flaeche);color:var(--text)}#menue::backdrop{background:#000a}
+#menue{width:min(520px,100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:0 14px 14px;border:1px solid var(--rand);border-radius:12px;background:var(--flaeche);color:var(--text)}#menue::backdrop{background:#000a}
 #menue .kopf{display:flex;align-items:center;justify-content:space-between;padding:10px 0}#menue .kopf h2{margin:0;font-size:19px}
 /* Alles passt auf einen Bildschirm: oben das Gerät, darunter ein Bereich, der in sich rollt */
 body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
 header{flex:none}
 main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"geraet" "reiter" "blatt";gap:8px;padding:4px 10px calc(8px + env(safe-area-inset-bottom));width:100%;max-width:1500px;margin:0 auto}
 #geraet{grid-area:geraet;min-width:0}#reiter{grid-area:reiter}
-.blatt{grid-area:blatt;min-height:0;min-width:0;overflow:auto;background:#181a23cc;border:1px solid var(--rand);border-radius:16px;padding:10px 12px;display:none}
+.blatt{grid-area:blatt;min-height:0;min-width:0;overflow:auto;background:#181a23cc;border:1px solid var(--rand);border-radius:12px;padding:10px 12px;display:none}
 body[data-reiter=programm] #programm{display:flex}body[data-reiter=info] #info,body[data-reiter=mehr] #mehr,body[data-reiter=design] #design{display:block}
 #reiter{display:flex;gap:4px}#reiter button{flex:1;min-width:0;padding:6px 4px;font-size:13px;white-space:nowrap}#reiter button[aria-pressed=true]{background:#2b3046;border-color:var(--akzent)}
 #gehaeuse{width:min(100%,calc((100dvh - 390px)*16/9));min-width:min(100%,280px);margin:0 auto;padding:8px 8px 0;border-radius:18px;background:linear-gradient(#22242d,#101117);box-shadow:0 0 0 1px #ffffff1a,0 26px 70px #000b,0 0 90px -30px var(--akzent)}
@@ -35,7 +35,7 @@ body[data-schild=aus] #marke{visibility:hidden}body[data-schild=aus][data-knoepf
 #jahr{margin:0;font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.1;color:var(--akzent);font-variant-numeric:tabular-nums}
 h2{margin:2px 0;font-size:clamp(21px,2.4vw,30px);line-height:1.2;text-wrap:balance}h3{margin:14px 0 6px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--leise)}h3:first-child{margin-top:0}
 #chips{margin:6px 0;color:var(--leise);font-size:13px}#text{font-size:16px;margin:8px 0}#text:empty{display:none}#nichts,#stand{color:var(--leise)}#nichts{margin:0}#stand{margin:8px 0}#stand:empty{display:none}
-#kanaele,.wahlen{display:flex;flex-wrap:wrap;gap:6px}#kanaele button,.wahlen button{font-size:13px;border-radius:99px}#kanaele button[aria-pressed=true],.wahlen button[aria-pressed=true]{background:var(--text);color:var(--grund)}
+#kanaele,.wahlen{display:flex;flex-wrap:wrap;gap:6px}#kanaele button,.wahlen button{font-size:13px;border-radius:8px}#kanaele button[aria-pressed=true],.wahlen button[aria-pressed=true]{background:var(--text);color:var(--grund)}
 #d-text{width:100%;margin-top:8px}
 #app h3{margin-top:16px}#appwort{color:var(--leise);font-size:13px;margin:0 0 8px}
 #quelle{color:var(--leise);font-size:12px}
@@ -45,7 +45,7 @@ h2{margin:2px 0;font-size:clamp(21px,2.4vw,30px);line-height:1.2;text-wrap:balan
 #wahl{display:flex;gap:6px}:is(#gruppe,#bereich){flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}:is(#gruppenwort,#bereichwort){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}:is(#gruppe,#bereich)::after{content:"";flex:none;width:7px;height:7px;margin-top:-4px;border:solid var(--akzent);border-width:0 2px 2px 0;transform:rotate(45deg)}:is(#gruppe,#bereich)[aria-expanded=true]{border-color:var(--akzent)}:is(#gruppe,#bereich)[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* Das Aufklappfeld nimmt den Platz der Liste, so bleibt alles auf einem Bildschirm */
 #themen{flex:1;min-height:0;overflow:auto;margin-top:6px;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));grid-auto-rows:max-content;gap:6px;align-content:start;padding:3px}#themen button{text-align:left;font-size:14px;line-height:1.25}#themen button[aria-current=true]{background:#2b3046;border-color:var(--akzent);color:var(--akzent)}#wahl input{flex:1;min-width:0}
-#filter{display:flex;gap:6px;margin-top:6px}#filter button{flex:1;min-width:0;min-height:34px;padding:4px 8px;font-size:13px;white-space:nowrap}#filter button::before{content:"○ ";color:var(--leise)}#filter button[aria-pressed=true]{border-color:var(--akzent)}#filter button[aria-pressed=true]::before{content:"✓ ";color:var(--akzent);font-weight:700}
+#filter{display:flex;gap:6px;margin-top:6px}#filter button{flex:1;min-width:0;min-height:34px;padding:4px 8px;font-size:13px;white-space:nowrap}#filter button::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border:1.5px solid var(--leise);border-radius:50%}#filter button[aria-pressed=true]{border-color:var(--akzent)}#filter button[aria-pressed=true]::before{border-color:var(--akzent);background:var(--akzent)}
 #bereiche{flex:1;min-height:0;overflow:auto;margin-top:6px;display:flex;flex-direction:column;gap:4px;padding:3px}#bereiche button{flex:none;display:flex;justify-content:space-between;gap:10px;text-align:left;font-size:14px;line-height:1.25}#bereiche small{color:var(--leise)}#bereiche .tief{margin-left:18px}#bereiche button[aria-current=true]{background:#2b3046;border-color:var(--akzent);color:var(--akzent)}
 #liste p{margin:8px 4px;color:var(--leise)}
 #liste{list-style:none;margin:6px 0 0;padding:0;overflow:auto;flex:1;min-height:0;position:relative}#liste button{display:flex;gap:10px;width:100%;text-align:left;background:none;border-color:transparent}#liste button[aria-current=true]{background:#2b3046;border-color:var(--akzent)}#liste small{flex:none;min-width:4.4em;color:var(--leise)}#liste span{flex:1}#liste em{font-style:normal;color:var(--akzent)}

@@ -138,9 +138,9 @@ function maleBehalten(zuEndeGesehen) {
   if (box.hidden) return;
   const k = Filme.kennung(v), f = Filme.da(v), anteil = Filme.laufend.get(k);
   if (anteil !== undefined) box.replaceChildren(el('span', { role: 'status' }, `Wird gespeichert … ${Math.round(anteil * 100)} %`), knopf('Abbrechen', () => Filme.loesche(k)));
-  else if (!f) box.replaceChildren(knopf('⤓ Aufs Gerät', () => speichern(v, ding)));
+  else if (!f) box.replaceChildren(hbZeige(knopf('', () => speichern(v, ding)), 'laden', 'Aufs Gerät'));
   else if (f.neu && fertigGesehen === k) box.replaceChildren(el('span', {}, `Film liegt auf dem Gerät (${mb(f.groesse)}).`), knopf('Behalten', () => Filme.behalte(k)), knopf('Löschen', () => Filme.loesche(k)));
-  else box.replaceChildren(el('span', {}, `✓ Auf dem Gerät (${mb(f.groesse)})`), knopf('Löschen', () => Filme.loesche(k)));
+  else box.replaceChildren(hbZeige(el('span'), 'haken', `Auf dem Gerät (${mb(f.groesse)})`), knopf('Löschen', () => Filme.loesche(k)));
 }
 function maleFilme() {
   const l = Filme.alle();
@@ -239,7 +239,7 @@ function liste() {
   $('bereich').hidden = !gruppe.some(s => pfad(s).length);
   sichtbar = gruppe.filter(s => imBereich(s) && (!nurVideo || videos(s).length));
   $('liste').replaceChildren(...sichtbar.map(s => {
-    const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? el('em', { title: 'auf dem Gerät' }, '⤓') : videos(s).length ? el('em', {}, '▶') : null);
+    const b = el('button', {}, s.jahr == null ? null : el('small', {}, jahrText(s.jahr)), el('span', {}, s.name), videos(s).some(v => Filme.da(v)) ? hbZeige(el('em', { title: 'auf dem Gerät' }), 'laden') : videos(s).length ? hbZeige(el('em'), 'start') : null);
     b.onclick = () => { zeige(s, { los: true, melden: true }); };
     return el('li', {}, b);
   }));
