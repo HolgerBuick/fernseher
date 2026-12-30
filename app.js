@@ -333,7 +333,7 @@ $('folge').onclick = () => $('folge').setAttribute('aria-pressed', $('folge').ge
 $('voll').onclick = () => document.fullscreenElement ? document.exitFullscreen() : $('gehaeuse').requestFullscreen?.().catch(() => {});
 $('teilen').onclick = async () => {
   const url = location.href;
-  try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); $('teilen').textContent = 'Kopiert'; setTimeout(() => $('teilen').textContent = 'Teilen', 2000); } } catch { /* abgebrochen */ }
+  try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); hbZeige($('teilen'), 'haken', 'Kopiert'); setTimeout(() => hbZeige($('teilen'), 'teilen'), 2000); } } catch { /* abgebrochen */ }
 };
 $('suchen').onclick = suche;
 $('eigen').onsubmit = e => {
