@@ -74,7 +74,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     // Menü: der gemeinsame Block (menue.js); ohne Angebot des Browsers sagt der Knopf den Weg, mit Angebot fragt er
     await p.click('#menuAuf'); await p.click('hb-menue .hb-inst'); assert((await p.textContent('hb-menue .hb-melde')).length > 10, 'Anleitung');
     await p.evaluate(() => dispatchEvent(Object.assign(new Event('beforeinstallprompt'), { prompt: async () => { window.gefragt = true; }, userChoice: Promise.resolve({ outcome: 'accepted' }) })));
-    await p.click('hb-menue .hb-inst'); await p.waitForFunction(() => window.gefragt && document.querySelector('hb-menue .hb-inst').hidden);
+    await p.click('hb-menue .hb-inst'); await p.waitForFunction(() => window.gefragt && document.querySelector('hb-menue .hb-ist'));
     await p.click('#menuZu');
     // Eigenes Video merken
     await p.click('#reiter [data-reiter=mehr]');
