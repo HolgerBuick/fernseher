@@ -12,6 +12,7 @@
 - Werbefreie Quellen haben Vorrang, Deutsch vor Englisch. YouTube lässt sich über der Programmliste abschalten: Jede neue Funktion muss dann ohne YouTube gehen.
 - Im Baukasten ist die Leiste oben ausgeblendet; das Menü ⋯ rückt neben die Reiter. Was das Programm filtert, steht sichtbar beim Programm, nicht im ⋯.
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
+- `aussehen.js`, `menue.js`, `stand.js` werden nicht kopiert, sondern aus `/baukasten/` geladen (Tests: Ordner `../baukasten`). Was auf alle Geräte mitgeht, steht in `baukasten/stand.js` im Verzeichnis; jeden neuen `localStorage`-Schlüssel dort eintragen. Kommt etwas von außen, meldet das Fenster `hb-stand`: dann neu lesen.
 
 ## Gehört zum Baukasten
 Auch **Neues** zählt: Neue Ereignisse in ChronoGlobe und neue Begriffe oder Bücher im Regal kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
@@ -21,4 +22,4 @@ Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren�
 Von hier nutzt er die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.
 
 ## Suche
-Die Lupe oben (`<hb-suche>` aus `menue.js`) und das Suchfeld des Baukastens fragen beide `window.hbSuche` und finden dasselbe. Die Namen darin baut `python3 tools/baue_programm.py` mit (`auch` in `programm.json`) aus den Büchern in `colab-knowledge-graph/buecher`; dort werden andere Namen gepflegt, nicht hier. Regeln: im Baukasten `VERTRAG.md`, „Ein Suchfeld für alles“.
+Die Lupe oben (`<hb-suche>` aus `/baukasten/menue.js`) und das Suchfeld des Baukastens fragen beide `window.hbSuche` und finden dasselbe. Die Namen darin baut `python3 tools/baue_programm.py` mit (`auch` in `programm.json`) aus den Büchern in `colab-knowledge-graph/buecher`; dort werden andere Namen gepflegt, nicht hier. Regeln: im Baukasten `VERTRAG.md`, „Ein Suchfeld für alles“.

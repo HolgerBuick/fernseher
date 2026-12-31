@@ -54,7 +54,7 @@ function reiter(name) {
   if (name === 'programm') markiere();
 }
 
-/** Selbst gemerkte Videos, je Ding, nur auf diesem Gerät. */
+/** Selbst gemerkte Videos, je Ding. */
 const gemerkt = (() => { try { return JSON.parse(localStorage.getItem('fernseher:eigen')) || {}; } catch { return {}; } })();
 const schluessel = s => s.id || s.name;
 function videos(s) {
@@ -383,8 +383,15 @@ $('eigen').onsubmit = e => {
   if (!v || !jetzt) { $('stand').textContent = 'Diese Adresse kann ich nicht abspielen. Es gehen YouTube, Vimeo, Internet Archive und Videodateien (mp4, webm).'; return; }
   (gemerkt[schluessel(jetzt)] ||= []).unshift(v);
   try { localStorage.setItem('fernseher:eigen', JSON.stringify(gemerkt)); } catch { /* ohne Speicher gilt es bis zum Schließen */ }
-  nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt, auf diesem Gerät.';
+  nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt.';
 };
+// Von einem anderen Gerät kam Neues (stand.js aus dem Baukasten)
+addEventListener('hb-stand', e => {
+  const da = k => e.detail.keys.includes(k), lies = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
+  if (da('fernseher:eigen')) { for (const k of Object.keys(gemerkt)) delete gemerkt[k]; Object.assign(gemerkt, lies('fernseher:eigen')); kanaele(); liste(); }
+  if (da('fernseher:design')) { Object.assign(design, lies('fernseher:design')); $('d-text').value = design.text; schmuecke(); }
+  if (da('fernseher:youtube')) { youtube = localStorage.getItem('fernseher:youtube') !== 'aus'; $('ytwahl').setAttribute('aria-pressed', youtube); liste(); }
+});
 $('gruppe').onclick = () => klappe($('themen').hidden);
 $('bereich').onclick = () => { const auf = $('bereiche').hidden; if (auf) baueBereiche(); klappe(auf, 'bereiche'); };
 $('nurvideo').setAttribute('aria-pressed', nurVideo);

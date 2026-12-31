@@ -17,7 +17,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: npm install --no-save --no-package-lock playwright && npx playwright install --with-deps chromium
-      - run: node tests/smoke.js
+      # Menü, Farben und Abgleich kommen aus dem Baukasten (auf GitHub Pages /baukasten/)
+      - uses: actions/checkout@v4
+        with: { repository: holgerbuick/baukasten, path: _baukasten }
+      - run: BAUKASTEN=_baukasten node tests/smoke.js
       - name: Speichern
         run: |
           git config user.name "github-actions[bot]"

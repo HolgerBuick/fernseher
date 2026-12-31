@@ -4,7 +4,9 @@ const WURZEL = path.dirname(__dirname);
 const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 const server = http.createServer((q, a) => {
   let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
-  fs.readFile(path.join(WURZEL, p), (f, d) => { if (f) { a.writeHead(404); return a.end(); } a.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'text/plain' }); a.end(d); });
+  // Wie auf GitHub Pages: /baukasten/ ist das Nachbarprojekt (Menü, Farben, Abgleich)
+  const ort = p.startsWith('/baukasten/') ? path.resolve(WURZEL, process.env.BAUKASTEN || '../baukasten', p.slice(11)) : path.join(WURZEL, p);
+  fs.readFile(ort, (f, d) => { if (f) { a.writeHead(404); return a.end(); } a.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'text/plain' }); a.end(d); });
 });
 const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', videoinfo: [{ url: 'https://upload.wikimedia.org/probe.webm', mime: 'video/webm', thumburl: 'https://upload.wikimedia.org/probe.jpg', descriptionurl: 'https://commons.wikimedia.org/wiki/File:Probe.webm', extmetadata: { Artist: { value: '<a>Terra X</a>' }, LicenseShortName: { value: 'CC BY 4.0' } } }] } } } };
 
