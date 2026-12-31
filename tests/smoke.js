@@ -82,9 +82,9 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.click('#reiter [data-reiter=design]'); await p.click('#d-rahmen button:text("Holz")'); await p.click('#d-schild button:text("Eigener Text")'); await p.fill('#d-text', 'Opas Fernseher'); await p.click('#d-schrift button:text("Schreibschrift")');
     await p.reload(); await p.waitForSelector('#liste button', { state: 'attached' }); assert.strictEqual(await p.getAttribute('body', 'data-rahmen'), 'roehre'); assert.strictEqual(await p.textContent('#marke'), 'Opas Fernseher');
     // Menü: der gemeinsame Block (menue.js); ohne Angebot des Browsers sagt der Knopf den Weg, mit Angebot fragt er
-    await p.click('#menuAuf'); await p.click('hb-menue .hb-inst'); assert((await p.textContent('hb-menue .hb-melde')).length > 10, 'Anleitung');
+    await p.click('#menuAuf'); await p.click('.hb-inst'); assert((await p.textContent('.hb-oben .hb-melde')).length > 10, 'Anleitung');
     await p.evaluate(() => dispatchEvent(Object.assign(new Event('beforeinstallprompt'), { prompt: async () => { window.gefragt = true; }, userChoice: Promise.resolve({ outcome: 'accepted' }) })));
-    await p.click('hb-menue .hb-inst'); await p.waitForFunction(() => window.gefragt && document.querySelector('hb-menue .hb-ist'));
+    await p.click('.hb-inst'); await p.waitForFunction(() => window.gefragt && document.querySelector('.hb-ist'));
     await p.click('#menuZu');
     // Eigenes Video merken
     await p.click('#reiter [data-reiter=mehr]');
