@@ -1,11 +1,11 @@
 "use strict";
-// Der Fernseher: zeigt zu einem Ding „paket/kennung“ sein Video. Er läuft allein und im Baukasten (dort VERTRAG.md, „Fremde Seiten“).
+// Der Fernseher: zeigt zu einem Ding „paket/kennung“ sein Video. Er läuft allein und in der Konsole (dort VERTRAG.md, „Fremde Seiten“).
 const $ = id => document.getElementById(id);
 const DRIN = parent !== window;
 const anSeite = (method, params = {}) => { if (DRIN) parent.postMessage({ jsonrpc: '2.0', method, params }, '*'); };
 document.body.classList.toggle('drin', DRIN);
 $('kasten').hidden = DRIN;
-// Im Baukasten fehlt die Leiste; das Menü ⋯ bleibt und rückt neben die Reiter (dort VERTRAG.md, „Gemeinsame Bedienung“)
+// In der Konsole fehlt die Leiste; das Menü ⋯ bleibt und rückt neben die Reiter (dort VERTRAG.md, „Gemeinsame Bedienung“)
 if (DRIN) $('reiter').append($('menuAuf'));
 const REITER = document.querySelectorAll('#reiter [data-reiter]');
 
@@ -227,7 +227,7 @@ function baueBereiche() {
 // ---- Programm (die Liste)
 let gruppen = [], sichtbar = [];
 const gruppenname = g => gruppen.find(x => x.id === g)?.name;
-// Suche (Lupe oben, menue.js; im Baukasten fragt dessen Suchfeld dasselbe): Name, englischer Name und die anderen Namen aus den Büchern
+// Suche (Lupe oben, menue.js; in der Konsole fragt dessen Suchfeld dasselbe): Name, englischer Name und die anderen Namen aus den Büchern
 const finde = hbRegister(() => DRIN ? SENDUNGEN.filter(s => !s.id.startsWith('mediathek/')) : SENDUNGEN, s => [s.name, s.en, ...s.auch ?? []]);
 let geladen = false;
 window.hbSuche = text => Object.assign(finde(text).map(({ ding: s, guete, auch }) => ({ name: s.name, id: s.id, guete, auch,
@@ -385,7 +385,7 @@ $('eigen').onsubmit = e => {
   try { localStorage.setItem('fernseher:eigen', JSON.stringify(gemerkt)); } catch { /* ohne Speicher gilt es bis zum Schließen */ }
   nummer = 0; spiele(v, true); schmuecke(); kanaele(); liste(); $('link').value = ''; $('stand').textContent = 'Gemerkt.';
 };
-// Von einem anderen Gerät kam Neues (stand.js aus dem Baukasten)
+// Von einem anderen Gerät kam Neues (stand.js aus der Konsole)
 addEventListener('hb-stand', e => {
   const da = k => e.detail.keys.includes(k), lies = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
   if (da('fernseher:eigen')) { for (const k of Object.keys(gemerkt)) delete gemerkt[k]; Object.assign(gemerkt, lies('fernseher:eigen')); kanaele(); liste(); }

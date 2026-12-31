@@ -9,7 +9,7 @@ Ein Fernseher zum Lernen: **https://holgerbuick.github.io/fernseher/**
 - **Ohne Internet:** Freie Filme (Wikimedia Commons, Internet Archive, Videodateien) lassen sich aufs Gerät laden und dort wieder löschen; auf Wunsch geschieht das beim Ansehen. YouTube und Vimeo erlauben das nicht (`speicher.js`).
 - **Automatische Funde** sind als „nicht geprüft“ gekennzeichnet. Beim Internet Archive wird nur in ausgesuchten Sammlungen gesucht.
 - Das Gerät sieht je nach Jahr anders aus: Gemälderahmen, Stummfilmkino, Röhre, Farbfernseher, Bildschirm.
-- Läuft allein oder im [Baukasten](https://holgerbuick.github.io/baukasten/?apps=fernseher).
+- Läuft allein oder in der [Konsole](https://holgerbuick.github.io/baukasten/?apps=fernseher).
 
 ## Videos eintragen
 In `videos.json` unter `paket/kennung` (Ereignisse ohne Lernpaket: `chronoglobe/…`, wie in ChronoGlobe hinter `#`), dann `python3 tools/baue_programm.py`. In der App selbst gemerkte Videos bleiben auf dem jeweiligen Gerät.

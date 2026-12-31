@@ -10,16 +10,17 @@
 - Allgemein bleiben: Die App kennt Dinge nur als `paket/kennung` und Namen. Nichts fest auf Geschichte oder Medizin einbauen.
 - Selbst suchen fragt immer alle Quellen (`QUELLEN` in `app.js`), ohne Auswahl. Eine neue Quelle kommt dort dazu.
 - Werbefreie Quellen haben Vorrang, Deutsch vor Englisch. YouTube lässt sich über der Programmliste abschalten: Jede neue Funktion muss dann ohne YouTube gehen.
-- Im Baukasten ist die Leiste oben ausgeblendet; das Menü ⋯ rückt neben die Reiter. Was das Programm filtert, steht sichtbar beim Programm, nicht im ⋯.
+- In der Konsole ist die Leiste oben ausgeblendet; das Menü ⋯ rückt neben die Reiter. Was das Programm filtert, steht sichtbar beim Programm, nicht im ⋯.
 - Automatische Suche nur in Quellen, in denen nichts Ungeeignetes zu erwarten ist (`ARCHIVE_SAMMLUNGEN`). Freie Videos immer mit Urheber und Lizenz zeigen. Neue Quelle: auch die CSP in `index.html` und `ausAdresse` anpassen.
 - `aussehen.js`, `menue.js`, `stand.js` werden nicht kopiert, sondern aus `/baukasten/` geladen (Tests: Ordner `../baukasten`). Was auf alle Geräte mitgeht, steht in `baukasten/stand.js` im Verzeichnis; jeden neuen `localStorage`-Schlüssel dort eintragen. Kommt etwas von außen, meldet das Fenster `hb-stand`: dann neu lesen.
 
-## Gehört zum Baukasten
-Auch **Neues** zählt: Neue Ereignisse in ChronoGlobe und neue Begriffe oder Bücher im Regal kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (im Baukasten; mit `--hier` schon vor dem Hochladen).
-Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren“, hell/dunkel): Sie sehen gleich aus und verhalten sich gleich, so auch der Lego-Knopf oben rechts (Klasse `bk-knopf`): dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
+## Gehört zur Konsole
+**Vertrag** (Konsole, `VERTRAG.md`, „Die Konsole und ihre Apps“): Diese App läuft auch allein, wird aber zuerst für die Konsole entworfen und geprüft. Fertig ist sie erst, wenn sie dort läuft.
+Auch **Neues** zählt: Neue Ereignisse in ChronoGlobe und neue Begriffe oder Bücher im Regal kommen erst nach dem Neubauen des Programms hier an. Danach `python3 tests/bezuege.py` (in der Konsole; mit `--hier` schon vor dem Hochladen).
+Alle Apps sind ein System (Zeichen, Knöpfe, Menü ⋯, „Als App installieren“, hell/dunkel): Sie sehen gleich aus und verhalten sich gleich, so auch der Konsolen-Knopf oben rechts (Klasse `bk-knopf`): dort `VERTRAG.md`, „Gemeinsame Bedienung“. Nicht nur hier ändern.
 
-`HolgerBuick/baukasten` verbindet die Apps (welche: dort `katalog.json`); Module sprechen nur mit ihm, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
-Von hier nutzt er die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.
+`HolgerBuick/baukasten` verbindet die Apps (welche: dort `katalog.json`); Module sprechen nur mit ihr, nie miteinander. Architektur und Schnittstelle: dort `VERTRAG.md` (Regeln) und `UEBERGABE.md` (Gründe, Offenes); vor Änderungen am Zusammenspiel lesen.
+Von hier nutzt sie die Adresse `#paket/kennung?name=…` und die Meldungen `bereit` und `gewaehlt {id}`: nicht umbenennen, ohne dort mitzuändern.
 
 ## Suche
-Die Lupe oben (`<hb-suche>` aus `/baukasten/menue.js`) und das Suchfeld des Baukastens fragen beide `window.hbSuche` und finden dasselbe. Die Namen darin baut `python3 tools/baue_programm.py` mit (`auch` in `programm.json`) aus den Büchern in `colab-knowledge-graph/buecher`; dort werden andere Namen gepflegt, nicht hier. Regeln: im Baukasten `VERTRAG.md`, „Ein Suchfeld für alles“.
+Die Lupe oben (`<hb-suche>` aus `/baukasten/menue.js`) und das Suchfeld der Konsole fragen beide `window.hbSuche` und finden dasselbe. Die Namen darin baut `python3 tools/baue_programm.py` mit (`auch` in `programm.json`) aus den Büchern in `colab-knowledge-graph/buecher`; dort werden andere Namen gepflegt, nicht hier. Regeln: in der Konsole `VERTRAG.md`, „Ein Suchfeld für alles“.

@@ -26,7 +26,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
       if (u.includes('advancedsearch')) return r.fulfill({ json: { response: { docs: [{ identifier: 'x1', title: 'Ein Lehrfilm' }] } }, headers: { 'access-control-allow-origin': '*' } });
       return r.fulfill({ body: '<body style="background:#222"></body>', contentType: 'text/html' }); });
     await p.goto(ort); await p.waitForSelector('#liste button');
-    assert(await p.locator("#kasten").isVisible(), "Baukasten-Knopf");
+    assert(await p.locator("#kasten").isVisible(), "Konsolen-Knopf");
     await p.locator('#liste button:has(em)').first().click();
     assert(await p.locator('#bild iframe[src^="https://www.youtube-nocookie.com/embed/"], #bild video').count(), 'Video im Gerät');
     // YouTube abschaltbar: dann nirgends ein YouTube-Spieler, die anderen Videos bleiben
@@ -76,7 +76,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.locator('#bild video').evaluate(v => v.dispatchEvent(new Event('ended'))); assert((await p.textContent('#behalten')).includes('Behalten'), 'Frage nach dem Film');
     await p.context().setOffline(true); await p.locator('#filme .film').click(); await p.waitForFunction(() => document.querySelector('#bild video')?.src.startsWith('blob:')); await p.context().setOffline(false);
     await p.locator('#filme li button:text("Löschen")').click(); await p.waitForSelector('#filme li', { state: 'detached' });
-    // Unbekanntes Ding aus dem Baukasten: Name genügt
+    // Unbekanntes Ding aus der Konsole: Name genügt
     await p.goto(ort + '#molekuele/atp?name=ATP'); await p.waitForFunction(() => document.getElementById('titel').textContent === 'ATP'); assert(p.url().includes('name=ATP'));
     // Design: Rahmen und eigener Text, bleibt nach dem Neuladen
     await p.click('#reiter [data-reiter=design]'); await p.click('#d-rahmen button:text("Holz")'); await p.click('#d-schild button:text("Eigener Text")'); await p.fill('#d-text', 'Opas Fernseher'); await p.click('#d-schrift button:text("Schreibschrift")');
@@ -97,7 +97,7 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
       await p.click('#reiter [data-reiter=design]'); await p.screenshot({ path: `${process.argv[2]}/design-${breite}.png` }); }
     await p.close();
   }
-  // Im Baukasten fehlt die Leiste samt Menü ⋯: Die Schalter müssen trotzdem da und bedienbar sein
+  // In der Konsole fehlt die Leiste samt Menü ⋯: Die Schalter müssen trotzdem da und bedienbar sein
   {
     const p = await browser.newPage({ viewport: { width: 390, height: 700 }, serviceWorkers: 'block' });
     p.on('pageerror', e => fehler.push(e.message));
@@ -105,9 +105,9 @@ const COMMONS = { query: { pages: { 1: { index: 1, title: 'File:Probe.webm', vid
     await p.route(ort + 'rahmen.html', r => r.fulfill({ body: '<body style="margin:0"><iframe src="./" style="border:0;width:390px;height:700px"></iframe>', contentType: 'text/html' }));
     await p.goto(ort + 'rahmen.html');
     const f = p.frameLocator('iframe'); await f.locator('#liste button').first().waitFor();
-    assert(await f.locator('header').isHidden(), 'keine Leiste im Baukasten');
-    await f.locator('#menuAuf').click(); assert(await f.locator('#menue').isVisible() && await f.locator('hb-menue .hb-recht').isVisible(), 'Menü ⋯ im Baukasten'); await f.locator('#menuZu').click();
-    for (const s of ['#ytwahl', '#nurvideo']) { assert(await f.locator(s).isVisible(), `${s} im Baukasten`); await f.locator(s).click(); }
+    assert(await f.locator('header').isHidden(), 'keine Leiste in der Konsole');
+    await f.locator('#menuAuf').click(); assert(await f.locator('#menue').isVisible() && await f.locator('hb-menue .hb-recht').isVisible(), 'Menü ⋯ in der Konsole'); await f.locator('#menuZu').click();
+    for (const s of ['#ytwahl', '#nurvideo']) { assert(await f.locator(s).isVisible(), `${s} in der Konsole`); await f.locator(s).click(); }
     assert.strictEqual(await f.locator('#ytwahl').getAttribute('aria-pressed'), 'false');
     if (process.argv[2]) await p.screenshot({ path: `${process.argv[2]}/baukasten.png` });
     await p.close();
