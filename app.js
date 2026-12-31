@@ -28,7 +28,7 @@ try { Object.assign(design, JSON.parse(localStorage.getItem('fernseher:design'))
 
 function schild() {
   const t = design.schild === 'eigen' ? design.text : design.schild === 'titel' ? jetzt?.name : laeuft && QUELLE[laeuft.q];
-  $('marke').textContent = t || 'Fernseher';
+  $('marke').textContent = t || 'Television';
 }
 function schmuecke() {
   const b = document.body;
@@ -373,7 +373,7 @@ $('folge').onclick = () => $('folge').setAttribute('aria-pressed', $('folge').ge
 $('voll').onclick = () => document.fullscreenElement ? document.exitFullscreen() : $('gehaeuse').requestFullscreen?.().catch(() => {});
 $('teilen').onclick = async () => {
   const url = location.href;
-  try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Fernseher', url }); else { await navigator.clipboard.writeText(url); hbZeige($('teilen'), 'haken', 'Kopiert'); setTimeout(() => hbZeige($('teilen'), 'teilen'), 2000); } } catch { /* abgebrochen */ }
+  try { if (navigator.share) await navigator.share({ title: jetzt?.name || 'Television', url }); else { await navigator.clipboard.writeText(url); hbZeige($('teilen'), 'haken', 'Kopiert'); setTimeout(() => hbZeige($('teilen'), 'teilen'), 2000); } } catch { /* abgebrochen */ }
 };
 $('wortsuche').onsubmit = e => { e.preventDefault(); $('wort').blur(); suche(); };
 $('wort').oninput = aussen;

@@ -2,20 +2,20 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; media-src https: blob:; frame-src https://www.youtube-nocookie.com https://archive.org https://player.vimeo.com; connect-src 'self' https://images-api.nasa.gov https://mediathekviewweb.de https://commons.wikimedia.org https://upload.wikimedia.org https://archive.org https://*.archive.org; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fernseher</title>
-<meta name="description" content="Ein Fernseher zum Lernen: Videos zu Geschichte, Medizin und Wissen aus den Mediatheken, von Wikimedia Commons, dem Internet Archive und YouTube.">
+<title>Television</title>
+<meta name="description" content="Television zum Lernen: Videos zu Geschichte, Medizin und Wissen aus den Mediatheken, von Wikimedia Commons, dem Internet Archive und YouTube.">
 <meta name="theme-color" content="#0c0d12">
 <script src="/baukasten/aussehen.js"></script>
 <script src="/baukasten/stand.js" data-app="fernseher"></script>
 <script src="/baukasten/menue.js"></script>
-<link rel="stylesheet" href="style.css?v=39"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css?v=40"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body data-rahmen="heute" data-reiter="programm">
-<header><h1 class="hb-name">Fernseher</h1>
-<span id="oben"><hb-suche platz="Im Programm suchen …"></hb-suche><a class="bk-knopf" id="kasten" target="_blank" rel="noopener" aria-label="In der Konsole öffnen" title="In der Konsole öffnen" href="https://holgerbuick.github.io/baukasten/?apps=fernseher"><svg viewBox="0 0 512 512" aria-hidden="true" style="width:28px;height:28px;flex:none;stroke:none"><rect width="512" height="512" rx="112" fill="#1f5fbf"/><rect x="80" y="100" width="164" height="224" rx="30" fill="#fff"/><rect x="268" y="100" width="164" height="224" rx="30" fill="#ffc93c"/><rect x="80" y="356" width="236" height="60" rx="30" fill="#fff"/><circle cx="390" cy="386" r="42" fill="#c8302b"/></svg></a><button class="hb-rund hb-mehr" id="menuAuf" aria-label="Menü" title="Menü" aria-haspopup="dialog">⋯</button></span></header>
+<header><h1 class="hb-name">Television</h1>
+<span id="oben"><hb-suche platz="Im Programm suchen …"></hb-suche><a class="bk-knopf" id="kasten" target="_blank" rel="noopener" aria-label="In der Console öffnen" title="In der Console öffnen" href="https://holgerbuick.github.io/baukasten/?apps=fernseher"><svg viewBox="0 0 500 500" aria-hidden="true" style="width:28px;height:28px;flex:none;stroke:none;fill:none"><rect width="500" height="500" rx="112" fill="#223249"/><g fill="#6f88a8"><rect x="80" y="108" width="92" height="150" rx="18"/><rect x="204" y="108" width="92" height="150" rx="18"/><rect x="328" y="108" width="92" height="150" rx="18"/></g><path d="M126 262V330Q126 376 172 376H328Q374 376 374 330V262M250 262V376M160 184H216M284 184H340" fill="none" style="stroke:#45dcf5;stroke-width:22;stroke-linecap:round"/><circle cx="250" cy="376" r="40" fill="#45dcf5"/><circle cx="250" cy="376" r="15" fill="#0c3a55"/></svg></a><button class="hb-rund hb-mehr" id="menuAuf" aria-label="Menü" title="Menü" aria-haspopup="dialog">⋯</button></span></header>
 <dialog id="menue" aria-label="Menü">
- <div class="kopf"><h2>Fernseher</h2><button type="button" class="hb-zu" id="menuZu" aria-label="Schließen">✕</button></div>
- <hb-menue name="Fernseher" recht="hinweise.html"></hb-menue>
+ <div class="kopf"><h2>Television</h2><button type="button" class="hb-zu" id="menuZu" aria-label="Schließen">✕</button></div>
+ <hb-menue name="Television" recht="hinweise.html"></hb-menue>
  <p>Programm und Infos gehen auch ohne Internet, gespeicherte Filme auch (unter „Videos“). YouTube braucht eine Verbindung.</p>
 </dialog>
 <main>
@@ -49,5 +49,5 @@
 </section>
 <section id="programm" class="blatt"><div id="wahl"><button type="button" id="gruppe" aria-haspopup="true" aria-expanded="false" aria-controls="themen"><span id="gruppenwort">Thema</span></button><button type="button" id="bereich" aria-haspopup="true" aria-expanded="false" aria-controls="bereiche" hidden><span id="bereichwort">Alles</span></button></div><div id="filter" role="group" aria-label="Filter"><button type="button" id="nurvideo" aria-pressed="false">Nur mit Video</button><button type="button" id="ytwahl" aria-pressed="true" title="YouTube bringt Werbung mit">YouTube zeigen</button></div><div id="themen" role="group" aria-label="Thema" hidden></div><div id="bereiche" role="group" aria-label="Bereich" hidden></div><ol id="liste"></ol></section>
 </main>
-<script src="speicher.js?v=39"></script><script src="app.js?v=39"></script>
+<script src="speicher.js?v=40"></script><script src="app.js?v=40"></script>
 </body></html>
