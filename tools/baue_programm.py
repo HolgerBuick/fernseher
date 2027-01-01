@@ -51,11 +51,11 @@ for kat, name in {'macht': 'Macht & Krieg', 'freiheit': 'Freiheit & Rechte', 'en
         gruppe(kat, name)
         sendungen += sorted(neu, key=lambda s: s['jahr'])
 
-# ---- Medizin: Jedes Buch des Fachs im gemeinsamen Regal wird ein Sender (Videos sucht die App selbst)
+# ---- Medizin und Astronomie: Jedes Buch dieser Fächer im gemeinsamen Regal wird ein Sender (Videos sucht die App selbst)
 ORT = 'buecher/'
 for eintrag in json.loads(lies('colab-knowledge-graph', ORT + 'index.json'))['datasets']:
     paket = eintrag['file'][:-5]
-    if eintrag['subject'] != 'koerper':
+    if eintrag['subject'] not in ('koerper', 'astronomie'):
         continue
     gruppe(paket, eintrag['de']['short'])
     deutsch = json.loads(lies('colab-knowledge-graph', ORT + eintrag['de']['file']))['nodes']

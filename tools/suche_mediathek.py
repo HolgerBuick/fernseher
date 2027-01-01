@@ -23,6 +23,9 @@ MEHR = {'damals': 360}                # das Archiv ist zum Stöbern da, es darf 
 KURZ = {'damals': 40}                 # Mindestlänge in Sekunden (sonst 150): Die alten Filmberichte sind oft kurz
 MEDIZIN = ('gesundheit', 'wissen', 'schule')
 GESCHICHTE = ('dokus', 'wissen', 'schule', 'kinder')
+WELTALL = ('wissen', 'schule', 'natur', 'kinder', 'dokus')
+# Namen aus dem Weltall, die in Titeln meist etwas anderes meinen
+NICHT_WELTALL = set('europa titan orion juice rover phoenix spirit galileo magellan psyche insight pioneer mariner hellas kopernikus sirius opportunity curiosity pathfinder beobachtung missionen raumfahrzeuge korona phobos lichtjahr schwerkraft polarstern polarlicht satellit raumfahrt'.split())
 AUSLAND = ('ORF', 'SRF')              # in Deutschland oft gesperrt
 WEG = re.compile(r'audiodeskription|gebärden|hörfassung|klare sprache|einfache sprache|trailer|teaser|\(omu\)|\(originalversion\)', re.I)
 # Namen, die in Titeln meist etwas anderes meinen
@@ -88,17 +91,17 @@ def main():
 
     # Einträge des Programms: Der Name (oder ein anderer Name) steht als eigenes Wort im Titel
     programm = json.loads((root/'programm.json').read_text(encoding='utf-8'))['sendungen']
-    register = {'medizin': {}, 'geschichte': {}}
+    register = {'medizin': {}, 'geschichte': {}, 'weltall': {}}
     for s in programm:
-        art = 'geschichte' if s.get('jahr') is not None else 'medizin'
+        art = 'geschichte' if s.get('jahr') is not None else 'weltall' if s['id'].startswith('astronomy/') else 'medizin'
         namen = [s['name']] + ([n for n in s.get('auch', []) if n != s.get('en')] if art == 'geschichte' else [])
         for n in namen:
             w = tuple(worte(re.sub(r'\(.*?\)', '', n)))
-            if not w or (len(w) == 1 and (len(w[0]) < (5 if art == 'medizin' else 7) or w[0] in ZU_ALLGEMEIN)): continue
+            if not w or (len(w) == 1 and (len(w[0]) < (7 if art == 'geschichte' else 5) or w[0] in ZU_ALLGEMEIN or (art == 'weltall' and w[0] in NICHT_WELTALL))): continue
             register[art].setdefault(w, set()).add(s['id'])
     jahre = {s['id']: s.get('jahr') for s in programm}
     treffer = {}
-    for art, sender in (('medizin', MEDIZIN), ('geschichte', GESCHICHTE + ('damals',))):
+    for art, sender in (('medizin', MEDIZIN), ('weltall', WELTALL), ('geschichte', GESCHICHTE + ('damals',))):
         reg = register[art]; laengste = max(map(len, reg), default=0)
         for rang, sid in enumerate(sender):
             for x, v in alle[sid]:

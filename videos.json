@@ -1548,5 +1548,162 @@
   "weltgeschichte-seit-1991/myanmar-beben": [{"q": "youtube", "id": "CLE9hqUY2jQ", "titel": "Myanmar: Erdbeben und Bürgerkrieg | Mit offenen Karten - Im Fokus | ARTE", "von": "ARTEde", "sprache": "de"}],
   "weltgeschichte-seit-1991/irankrieg": [{"q": "youtube", "id": "fvMbJHASc5o", "titel": "Israel & USA greifen Iran an! Und jetzt? | #analyse", "von": "MrWissen2go", "sprache": "de"}],
   "weltgeschichte-seit-1991/maduro": [{"q": "youtube", "id": "rDMlDbEGTs0", "titel": "USA greifen Venezuela an! Warum? | #analyse", "von": "MrWissen2go", "sprache": "de"}],
-  "weltgeschichte-seit-1991/artemis": [{"q": "youtube", "id": "8GTRp5XcYxk", "titel": "Artemis II: So gelang die Rückkehr zur Erde | ARTE #artemis", "von": "ARTEde", "sprache": "de"}]
+  "weltgeschichte-seit-1991/artemis": [{"q": "youtube", "id": "8GTRp5XcYxk", "titel": "Artemis II: So gelang die Rückkehr zur Erde | ARTE #artemis", "von": "ARTEde", "sprache": "de"}],
+ "astronomy/mond": [
+  {"q": "youtube", "id": "LDg2Ty40r-Y", "titel": "Der Mond - Mythen & Fakten | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "hzHMlrXDJuU", "titel": "Brauchen wir den Mond? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/mars": [
+  {"q": "youtube", "id": "WfU24GCIA5I", "titel": "Leben auf dem Mars - Geht das?", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "b-DUg-TK9Y8", "titel": "In 100 Jahren zum Mars? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/venus": [
+  {"q": "youtube", "id": "g8_STeIv18Y", "titel": "Leben auf der Venus? Was die Phosphan-Spuren bedeuten | Suzanna Randall", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "Ei86F-HVYoQ", "titel": "Merkur und Venus • Planetare Geologie (8) | Christian Köberl", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/merkur": [
+  {"q": "youtube", "id": "Ei86F-HVYoQ", "titel": "Merkur und Venus • Planetare Geologie (8) | Christian Köberl", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "lE4Tuu6FhCQ", "titel": "Rätselhafter Merkur • Mission zum innersten Planeten • BepiColombo | Harald Krüger", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/jupiter": [
+  {"q": "youtube", "id": "i_A_vMWYbkw", "titel": "Wird Jupiter zum Stern? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "vf_xFWYiv2A", "titel": "Juno-Mission zum Jupiter • Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/saturn": [
+  {"q": "youtube", "id": "Hg3bWiLrAaE", "titel": "Saturn - Der Retter des Sonnensystems | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/saturnringe": [
+  {"q": "youtube", "id": "nBJUdHVbkwo", "titel": "Saturns Ringe sind weg?! | Harald Lesch | Terra X Lesch & Co", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/uranus": [
+  {"q": "youtube", "id": "ICdLFswbR0A", "titel": "Faszinierende Monde von Jupiter, Saturn, Uranus, Neptun • Planetare Geologie (11) | Christian Köberl", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "pZh5BWCNmmE", "titel": "Uranus: The Weirdest Planet in the Solar System", "von": "Astrum", "sprache": "en"}
+ ],
+ "astronomy/neptun": [
+  {"q": "youtube", "id": "ps-xFsB0uJU", "titel": "Entdeckung des Planeten Neptun | Matthias Steinmetz", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/pluto": [
+  {"q": "youtube", "id": "TKEQEpQzvBw", "titel": "New Horizons - Mission zum Pluto | Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/sonne": [
+  {"q": "youtube", "id": "fkyVcAxQy4o", "titel": "Die Sonne - Mythen & Fakten (Teil 1) | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "6xvG2my5Q-k", "titel": "Die Sonne - Mythen & Fakten (Teil 2) | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/erde": [
+  {"q": "youtube", "id": "1h1f_gYNujg", "titel": "Ist die Erde wirklich rund? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/io": [
+  {"q": "youtube", "id": "DC8TuK_neeA", "titel": "Geheimnisse der Jupitermonde • Kallisto, Ganymed, Io & Europa | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "98iCzrNRWmQ", "titel": "The Bizarre Characteristics of Io | Our Solar System's Moons", "von": "Astrum", "sprache": "en"}
+ ],
+ "astronomy/europa-mond": [
+  {"q": "youtube", "id": "DC8TuK_neeA", "titel": "Geheimnisse der Jupitermonde • Kallisto, Ganymed, Io & Europa | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "lQToTWKwtuw", "titel": "NASA's Europa Clipper Launch", "von": "NASA", "sprache": "en"}
+ ],
+ "astronomy/ganymed": [
+  {"q": "youtube", "id": "DC8TuK_neeA", "titel": "Geheimnisse der Jupitermonde • Kallisto, Ganymed, Io & Europa | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/kallisto": [
+  {"q": "youtube", "id": "DC8TuK_neeA", "titel": "Geheimnisse der Jupitermonde • Kallisto, Ganymed, Io & Europa | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/titan": [
+  {"q": "youtube", "id": "_RHZnQOBqdU", "titel": "Titan, Io & Co. • Eisvulkane, Ozeane & Lava-Welten • Monde im Sonnensystem | René Heller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/enceladus": [
+  {"q": "youtube", "id": "_RHZnQOBqdU", "titel": "Titan, Io & Co. • Eisvulkane, Ozeane & Lava-Welten • Monde im Sonnensystem | René Heller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/triton": [
+  {"q": "youtube", "id": "qGy4uyHVUYA", "titel": "The Bizarre Characteristics of Triton", "von": "Astrum", "sprache": "en"}
+ ],
+ "astronomy/komet": [
+  {"q": "youtube", "id": "QGCX6mVuQe0", "titel": "Komet C/2020 F3 (NEOWISE) am Nachthimmel sichtbar | Peter Kroll", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "BUvrwPBSo3A", "titel": "The Rosetta Mission Asks: What is a Comet?", "von": "NASA Jet Propulsion Laboratory", "sprache": "en"}
+ ],
+ "astronomy/asteroid": [
+  {"q": "youtube", "id": "4pd7fKjAMvk", "titel": "Apophis: Asteroid doch auf Kollisionskurs? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "TKnPmwfgqv4", "titel": "Asteroiden im Sonnensystem • Trojaner • Planetare Geologie | Christian Köberl", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/schwarzes-loch": [
+  {"q": "youtube", "id": "EzXKlg0EmN8", "titel": "Kann man ein schwarzes Loch zerstören?", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"},
+  {"q": "youtube", "id": "hYNUdjEQAvI", "titel": "Sturz ins Schwarze Loch • Faktencheck | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/urknall": [
+  {"q": "youtube", "id": "wNDGgL73ihY", "titel": "The Beginning of Everything -- The Big Bang", "von": "Kurzgesagt – In a Nutshell", "sprache": "en"}
+ ],
+ "astronomy/milchstrasse": [
+  {"q": "youtube", "id": "gTCiVlAdKC4", "titel": "Lebt die Milchstraße? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "qS-A_NayqIY", "titel": "Milchstraße • die Erforschung unserer Heimatgalaxie | Joachim Block", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/exoplanet": [
+  {"q": "youtube", "id": "b_8JrimNl80", "titel": "Exoplaneten | Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "0ZOhJe_7GrE", "titel": "What Is an Exoplanet?", "von": "NASA", "sprache": "en"}
+ ],
+ "astronomy/neutronenstern": [
+  {"q": "youtube", "id": "bRu7i011Fxo", "titel": "Neutronensterne: Fast so krass wie schwarze Löcher", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"},
+  {"q": "youtube", "id": "GXLLXS93WXI", "titel": "Neutronensterne und Pulsare | Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/galaxie": [
+  {"q": "youtube", "id": "4jvImvw1sQI", "titel": "Galaxien | Harald Lesch", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/andromeda": [
+  {"q": "youtube", "id": "U3EOTNY9YI8", "titel": "Andromedagalaxie (M31) am Nachthimmel | Peter Kroll", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/sonnenfinsternis": [
+  {"q": "youtube", "id": "_VSDjceJesg", "titel": "Sonnenfinsternis 12. August 2026: Erklärung und Sichtbarkeit in Deutschland | planet schule | ARD", "von": "planet schule", "sprache": "de"},
+  {"q": "youtube", "id": "jP84qOF77S0", "titel": "Die totale Sonnenfinsternis kommt! | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/polarlicht": [
+  {"q": "youtube", "id": "UBaeS76m9II", "titel": "Wie entstehen Polarlichter? | Spickzettel | planet schule | ARD", "von": "planet schule", "sprache": "de"}
+ ],
+ "astronomy/gezeiten": [
+  {"q": "youtube", "id": "2DflvFKXTAA", "titel": "Gezeitenkraft • Gravitative Wechselwirkung zwischen Sternen und Planeten | Nikoleta Ilic", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/hubble": [
+  {"q": "youtube", "id": "FVv4xKo-IWA", "titel": "Hubble-Weltraumteleskop | Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/james-webb": [
+  {"q": "youtube", "id": "Ibm7tn8KIpM", "titel": "James Webb Weltraumteleskop • Analyse des neuen Bildes | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/iss": [
+  {"q": "youtube", "id": "0fFpzNlfchY", "titel": "Astronaut auf der Internationalen Raumstation ISS | Europäisches Astronautenzentrum (EAC)", "von": "Urknall, Weltall und das Leben", "sprache": "de"},
+  {"q": "youtube", "id": "k_1-vP3TFWw", "titel": "Ohne Russland: Stürzt die ISS ab? | Suzanna Randall | Terra X Lesch & Co", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/apollo-11": [
+  {"q": "youtube", "id": "pskmen9v5hQ", "titel": "War die Mondlandung ein Fake? | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"},
+  {"q": "youtube", "id": "nOcDftgR5UQ", "titel": "Apollo 11: Landing on the Moon", "von": "NASA", "sprache": "en"}
+ ],
+ "astronomy/artemis-2": [
+  {"q": "youtube", "id": "NCh_RwrdIEQ", "titel": "Die größte Reise seit Apollo • Artemis II: Flug um den Mond | Mirko Krumpe", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/voyager-1": [
+  {"q": "youtube", "id": "YjHoztHwF3M", "titel": "Wo endet unser Sonnensystem? Das Voyager-Update! | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/voyager-2": [
+  {"q": "youtube", "id": "YjHoztHwF3M", "titel": "Wo endet unser Sonnensystem? Das Voyager-Update! | Harald Lesch", "von": "Terra X Lesch & Co", "sprache": "de"}
+ ],
+ "astronomy/rosetta": [
+  {"q": "youtube", "id": "vl8XhN3icDg", "titel": "Rosetta - Mission  | Harald Lesch & Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/new-horizons": [
+  {"q": "youtube", "id": "TKEQEpQzvBw", "titel": "New Horizons - Mission zum Pluto | Josef M. Gaßner", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/perseverance": [
+  {"q": "youtube", "id": "WNX801ILNUM", "titel": "Marsmission • Perseverance und Ingenuity | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/curiosity": [
+  {"q": "youtube", "id": "N9hXqzkH7YA", "titel": "Curiosity Has Landed", "von": "NASA Jet Propulsion Laboratory", "sprache": "en"}
+ ],
+ "astronomy/juice": [
+  {"q": "youtube", "id": "Aiu_VhPC__c", "titel": "JUICE Weltraummission (Jupiter Icy Moons Explorer) • Galileische Monde • SWI | Paul Hartogh", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/meteorit": [
+  {"q": "youtube", "id": "gHOwxU4wIGw", "titel": "Meteoritenfall in Baden-Württemberg • Feuerkugel-Netz | Dieter Heinlein", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/sternschnuppe": [
+  {"q": "youtube", "id": "SP5DDKa3AWs", "titel": "Sternschnuppennacht der Perseiden am 12. August | Andreas Müller", "von": "Urknall, Weltall und das Leben", "sprache": "de"}
+ ],
+ "astronomy/weltall": [
+  {"q": "youtube", "id": "86MUyplj7ZE", "titel": "Ist das Universum unendlich?", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"},
+  {"q": "youtube", "id": "RM84VMW-_3Q", "titel": "Wie endet das Universum?", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"}
+ ]
 }
