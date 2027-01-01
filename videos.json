@@ -1705,5 +1705,12 @@
  "astronomy/weltall": [
   {"q": "youtube", "id": "86MUyplj7ZE", "titel": "Ist das Universum unendlich?", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"},
   {"q": "youtube", "id": "RM84VMW-_3Q", "titel": "Wie endet das Universum?", "von": "Dinge Erklärt – Kurzgesagt", "sprache": "de"}
+ ],
+ "weltgeschichte-seit-1991/nato-nordeuropa": [
+  {"q": "mediathek", "url": "https://nrodlzdf-a.akamaihd.net/none/phoenix/23/04/230404_phx_zeremonie_finnland_beitritt/1/230404_phx_zeremonie_finnland_beitritt_1628k_p13v15.mp4", "titel": "Zeremonie zum NATO-Beitritt von Finnland", "von": "phoenix vor ort · ARD", "sprache": "de", "seite": "https://www.ardmediathek.de/video/Y3JpZDovL3Bob2VuaXguZGUvMzEwMjgzMA"},
+  {"q": "mediathek", "url": "https://nrodlzdf-a.akamaihd.net/de/phoenix/24/03/240311_phx_nato/1/240311_phx_nato_1496k_p13v13.mp4", "titel": "Statements zum NATO-Beitritt Schwedens", "von": "phoenix vor ort · ARD", "sprache": "de", "seite": "https://www.ardmediathek.de/video/Y3JpZDovL3Bob2VuaXguZGUvNDM2ODgzMg"}
+ ],
+ "weltgeschichte-seit-1991/pakistan-flut": [
+  {"q": "mediathek", "url": "https://rodlzdf-a.akamaihd.net/none/3sat/22/09/220914_sendung_nano/1/220914_sendung_nano_2360k_p35v15.mp4", "titel": "NANO vom 14. September 2022: Leid und Not - Flutkatastrophe in Pakistan", "von": "NANO · 3Sat", "sprache": "de", "seite": "https://www.3sat.de/wissen/nano/220914-sendung-nano-100.html"}
  ]
 }
